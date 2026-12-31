@@ -2,6 +2,13 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.2.1 - 2026-12-31
+
+### Fixed
+
+- **Artist pictures** show up again. Wikimedia had moved its small pictures to a new address.
+- When Wikipedia is busy, Isai now says so and tries again, instead of saying nothing was found.
+
 ## 15.2.0 - 2026-12-31
 
 Playlists that make themselves, and pictures of your artists.
