@@ -2,6 +2,20 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.2.0 - 2026-12-31
+
+Playlists that make themselves, and pictures of your artists.
+
+### New
+
+- **Playlists made by Isai.** By genre, artist and decade, plus Just added, Most played and Never played. They update on their own. Hide any you don't want, or keep a copy to change.
+- **Artist pictures.** Tap the camera on an artist's page and pick a picture from Wikipedia or Wikimedia Commons. Isai asks first, and sends only the name.
+
+### Better
+
+- **Letters under your albums** are bigger and darker, and show from 6 albums.
+- **Your artists** is the new name for Your people.
+
 ## 15.1.0 - 2026-12-31
 
 Truer colors, a proper desktop layout and a friendlier desk clock.
