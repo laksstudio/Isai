@@ -2,6 +2,24 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.1.0 - 2026-12-31
+
+Truer colors, a proper desktop layout and a friendlier desk clock.
+
+### New
+
+- **A layout made for Mac and PC.** Your playlists on the left, your music in the middle, and a player with Up next on the right.
+- **Search from anywhere** on a computer. Start typing on any page.
+- **Songs as a table** on a computer, with singers, album, year and time.
+- **AM and PM** on the desk clock.
+
+### Better
+
+- **Colors match the cover.** Deep reds stay red instead of turning pink.
+- **Soft glow** under the cover in the player, instead of an upside-down reflection.
+- **Desk clock controls** sit under the album art and stay on screen. Drag the bar to move through the song, or tap the heart.
+- **Lists line up** with their headings on a computer.
+
 ## 15.0.0 - 2026-12-31
 
 A calmer look, and albums that fill in their own details.
