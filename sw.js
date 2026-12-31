@@ -1,30 +1,40 @@
 // Keeps the app itself on the phone so it opens with no signal.
 // Songs live in the browser's database, not here.
-const CACHE = 'isai-14.2';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'font.woff2', 'icon-180.png', 'icon-512.png'];
+// You don't need to edit this file for a new version: add an entry at the top of CHANGELOG.md instead.
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'font.woff2', 'icon-180.png', 'icon-512.png', 'CHANGELOG.md'];
+const POINT = 'isai-now';                       // remembers which complete copy is in use
+const topVersion = t => t.match(/^##\s*\[?v?(\d+\.\d+\.\d+)/m)?.[1];
 
-self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+let now;
+const current = async () => now ||= await (await (await caches.open(POINT)).match('now'))?.text();
+
+// Download a whole version first, and only switch to it when every file has arrived.
+const fill = async want => {
+  const tag = '?v=' + (want || Date.now()), got = await Promise.all(FILES.map(async f => {
+    const r = await fetch(f + tag, { cache: 'no-store' }); if (!r.ok || r.redirected) throw new Error(f + ' ' + r.status); return [f, r];
+  }));
+  const log = got.find(g => g[0] === 'CHANGELOG.md')[1], v = topVersion(await log.clone().text());
+  if (!v || (want && v !== want)) throw new Error('That version isn’t complete yet');
+  const c = await caches.open('isai-' + v); for (const [f, r] of got) await c.put(f, r);
+  await (await caches.open(POINT)).put('now', new Response(v)); now = v; return v;
+};
+const tidy = async () => { const v = await current(); if (!v) return; for (const k of await caches.keys()) if (/^(sleeve|isai)-/.test(k) && k !== POINT && k !== 'isai-' + v) await caches.delete(k); };
+
+self.addEventListener('install', e => e.waitUntil(fill().then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(tidy().then(() => self.clients.claim())));
+
+// The app asks for a new version only after you tap Update.
+self.addEventListener('message', e => {
+  if (!e.data?.update) return; const back = m => e.ports[0]?.postMessage(m);
+  e.waitUntil(fill(e.data.update).then(tidy).then(() => back({ ok: true }), x => back({ ok: false, why: String(x.message || x) })));
 });
 
-self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => /^(sleeve|isai)-/.test(k) && k !== CACHE).map(k => caches.delete(k))))
-    .then(() => self.clients.claim()));
-});
-
-// Answer from the saved copy at once, then refresh it in the background for next time.
+// Open from the saved copy. Anything that isn't part of the app goes to the network.
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  e.respondWith(caches.open(CACHE).then(async cache => {
-    const saved = await cache.match(e.request, { ignoreSearch: true });
-    const fresh = fetch(e.request.url, { cache: 'no-cache' }).then(r => {
-      if (r.ok && !r.redirected) cache.put(e.request.url.split('?')[0], r.clone());
-      return r;
-    });
-    if (!saved) return fresh;
-    e.waitUntil(fresh.catch(() => {}));
-    return saved;
-  }));
+  if (e.request.method !== 'GET' || url.origin !== location.origin || /[?&](v|fresh)=/.test(url.search)) return;
+  e.respondWith((async () => {
+    const v = await current(), hit = v && await (await caches.open('isai-' + v)).match(e.request, { ignoreSearch: true });
+    return hit || fetch(e.request);
+  })());
 });

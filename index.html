@@ -20,8 +20,8 @@
 
 /* The Paper look: ink on paper, or white on black at night. --key fills main buttons and draws the played line.
    --acc is the one color, the red dot. With "Album cover" chosen in Settings, both come from the current cover. */
-:root{color-scheme:dark;--glow:#17171a;--bg:#000;--ink:#f4f4f5;--acc:#ff5f48;--key:#f4f4f5;--on:#141417;--glass:rgba(44,44,50,.42);--bar:rgba(26,26,30,.58);--pop:rgba(26,26,30,.84);--pane:rgba(40,40,46,.5);--g-a:rgba(255,255,255,.2);--g-b:rgba(255,255,255,.07);--g-c:rgba(255,255,255,.05);--g-d:rgba(255,255,255,.13);--b-a:rgba(70,70,80,.72);--b-b:rgba(34,34,40,.66);--b-c:rgba(30,30,36,.66);--b-d:rgba(56,56,66,.7);--s-a:rgba(60,60,70,.62);--s-b:rgba(22,22,28,.6);--s-c:rgba(20,20,26,.62);--s-d:rgba(40,40,50,.7);--rim:rgba(255,255,255,.14);--cast:rgba(0,0,0,.5);--edge:rgba(255,255,255,.4);--shine:rgba(255,255,255,.62);--dim:rgba(255,255,255,.07);--glint:rgba(255,255,255,.16);--drop:rgba(0,0,0,.42);--line:rgba(255,255,255,.1);--fill:rgba(255,255,255,.1);--sel:rgba(255,255,255,.06);--lift:#4a4a50;--air:0px;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
-[data-look=light]{color-scheme:light;--bg:#ededf1;--ink:#141417;--glass:rgba(255,255,255,.34);--bar:rgba(255,255,255,.52);--pop:rgba(248,248,251,.84);--pane:rgba(255,255,255,.46);--g-a:rgba(255,255,255,.62);--g-b:rgba(255,255,255,.26);--g-c:rgba(255,255,255,.2);--g-d:rgba(255,255,255,.42);--b-a:rgba(255,255,255,.76);--b-b:rgba(255,255,255,.54);--b-c:rgba(255,255,255,.5);--b-d:rgba(255,255,255,.66);--s-a:rgba(255,255,255,.7);--s-b:rgba(255,255,255,.5);--s-c:rgba(255,255,255,.5);--s-d:rgba(255,255,255,.7);--rim:rgba(255,255,255,.6);--cast:rgba(40,40,70,.3);--edge:rgba(255,255,255,.95);--shine:#fff;--dim:rgba(255,255,255,.22);--glint:rgba(255,255,255,.75);--drop:rgba(40,40,70,.17);--line:rgba(0,0,0,.09);--fill:rgba(0,0,0,.075);--sel:rgba(0,0,0,.05);--lift:#fff}
+:root{color-scheme:dark;--glow:#17171a;--bg:#000;--ink:#f4f4f5;--acc:#ff5f48;--key:#f4f4f5;--on:#141417;--glass:rgba(44,44,50,.42);--bar:rgba(26,26,30,.58);--pop:rgba(26,26,30,.84);--pane:rgba(40,40,46,.5);--g-a:rgba(255,255,255,.1);--g-b:rgba(16,16,26,.16);--g-c:rgba(16,16,26,.16);--g-d:rgba(255,255,255,.06);--b-a:rgba(22,22,32,.42);--b-b:rgba(12,12,20,.5);--b-c:rgba(12,12,20,.5);--b-d:rgba(22,22,32,.42);--s-a:rgba(12,12,20,.3);--s-b:rgba(12,12,20,.38);--s-c:rgba(12,12,20,.38);--s-d:rgba(12,12,20,.26);--rim:rgba(255,255,255,.12);--cast:rgba(0,0,0,.5);--edge:rgba(255,255,255,.3);--shine:rgba(255,255,255,.62);--dim:rgba(255,255,255,.07);--glint:rgba(255,255,255,.16);--drop:rgba(0,0,0,.42);--line:rgba(255,255,255,.1);--fill:rgba(255,255,255,.1);--sel:rgba(255,255,255,.06);--lift:#4a4a50;--air:0px;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+[data-look=light]{color-scheme:light;--bg:#ededf1;--ink:#141417;--glass:rgba(255,255,255,.34);--bar:rgba(255,255,255,.52);--pop:rgba(248,248,251,.84);--pane:rgba(255,255,255,.46);--g-a:rgba(255,255,255,.46);--g-b:rgba(255,255,255,.28);--g-c:rgba(255,255,255,.28);--g-d:rgba(255,255,255,.4);--b-a:rgba(255,255,255,.54);--b-b:rgba(255,255,255,.44);--b-c:rgba(255,255,255,.44);--b-d:rgba(255,255,255,.5);--s-a:rgba(255,255,255,.3);--s-b:rgba(255,255,255,.3);--s-c:rgba(255,255,255,.3);--s-d:rgba(255,255,255,.24);--rim:rgba(255,255,255,.6);--cast:rgba(40,40,70,.3);--edge:rgba(255,255,255,.95);--shine:#fff;--dim:rgba(255,255,255,.22);--glint:rgba(255,255,255,.75);--drop:rgba(40,40,70,.17);--line:rgba(0,0,0,.09);--fill:rgba(0,0,0,.075);--sel:rgba(0,0,0,.05);--lift:#fff}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}
@@ -37,15 +37,22 @@ button:not(.card):active{transform:scale(.94);opacity:.85;transition-duration:.1
 svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
 svg.f{fill:currentColor;stroke:none}
 h1,h2,p{margin:0}
-[data-glass=frost],[data-lite]{--g-a:rgba(58,58,66,.9);--g-b:rgba(40,40,46,.88);--g-c:rgba(38,38,44,.88);--g-d:rgba(48,48,56,.9);--b-a:rgba(52,52,60,.97);--b-b:rgba(34,34,40,.96);--b-c:rgba(34,34,40,.96);--b-d:rgba(44,44,52,.97);--s-a:rgba(50,50,58,.94);--s-b:rgba(30,30,36,.92);--s-c:rgba(30,30,36,.92);--s-d:rgba(40,40,48,.94);--glass:rgba(38,38,41,.8);--bar:rgba(24,24,26,.88);--pop:rgba(24,24,26,.92);--pane:rgba(34,34,38,.8)}
-[data-look=light][data-glass=frost],[data-look=light][data-lite]{--g-a:rgba(255,255,255,.86);--g-b:rgba(255,255,255,.74);--g-c:rgba(255,255,255,.72);--g-d:rgba(255,255,255,.82);--b-a:rgba(255,255,255,.97);--b-b:rgba(252,252,254,.95);--b-c:rgba(252,252,254,.95);--b-d:rgba(255,255,255,.97);--s-a:rgba(255,255,255,.92);--s-b:rgba(255,255,255,.86);--s-c:rgba(255,255,255,.86);--s-d:rgba(255,255,255,.92);--glass:rgba(255,255,255,.76);--bar:rgba(255,255,255,.86);--pop:rgba(250,250,252,.92);--pane:rgba(255,255,255,.76)}
-/* Real glass: mostly clear, blurring what is behind it. ::before is the bright rim that catches the light, ::after the glow under a finger. */
-.glass{position:relative;background:linear-gradient(158deg,var(--g-a),var(--g-b) 36%,var(--g-c) 64%,var(--g-d));box-shadow:inset 0 0 0 .75px var(--rim),inset 1.5px 2px 1.5px -.5px var(--edge),inset -1.5px -2px 1.5px -.5px var(--rim),inset 0 0 16px var(--dim),inset 0 -16px 22px -16px var(--glint),0 1px 2px rgba(20,20,40,.08),0 16px 32px -14px var(--cast)}
-.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from calc(var(--ang,125deg) + 80deg),var(--shine),rgba(255,196,224,.8),var(--dim) 18%,rgba(160,226,255,.8) 34%,var(--shine) 48%,rgba(255,236,170,.75) 60%,var(--dim) 74%,var(--shine) 92%,var(--shine));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
-[data-look=dark] .glass::before{opacity:.5}
+[data-lite]{--g-a:rgba(58,58,66,.9);--g-b:rgba(40,40,46,.88);--g-c:rgba(38,38,44,.88);--g-d:rgba(48,48,56,.9);--b-a:rgba(52,52,60,.97);--b-b:rgba(34,34,40,.96);--b-c:rgba(34,34,40,.96);--b-d:rgba(44,44,52,.97);--s-a:rgba(50,50,58,.94);--s-b:rgba(30,30,36,.92);--s-c:rgba(30,30,36,.92);--s-d:rgba(40,40,48,.94);--glass:rgba(38,38,41,.8);--bar:rgba(24,24,26,.88);--pop:rgba(24,24,26,.92);--pane:rgba(34,34,38,.8)}
+[data-look=light][data-lite]{--g-a:rgba(255,255,255,.86);--g-b:rgba(255,255,255,.74);--g-c:rgba(255,255,255,.72);--g-d:rgba(255,255,255,.82);--b-a:rgba(255,255,255,.97);--b-b:rgba(252,252,254,.95);--b-c:rgba(252,252,254,.95);--b-d:rgba(255,255,255,.97);--s-a:rgba(255,255,255,.92);--s-b:rgba(255,255,255,.86);--s-c:rgba(255,255,255,.86);--s-d:rgba(255,255,255,.92);--glass:rgba(255,255,255,.76);--bar:rgba(255,255,255,.86);--pop:rgba(250,250,252,.92);--pane:rgba(255,255,255,.76)}
+/* Glass has no outline. Its edge shows only where it catches the light: bright on the side the light comes from (--la), softer across from it, gone in between. */
+@property --la{syntax:"<angle>";inherits:true;initial-value:-45deg}
+.glass{--hi:1;--lo:.12;position:relative;background:linear-gradient(180deg,var(--g-a),var(--g-b) 50%,var(--g-d));box-shadow:inset calc(var(--lx,.7)*5px) calc(var(--ly,.7)*5px) 9px -5px var(--edge),inset calc(var(--lx,.7)*-4px) calc(var(--ly,.7)*-4px) 9px -6px var(--rim),inset 0 -10px 16px -12px rgba(30,30,70,.2),0 1px 2px rgba(20,20,40,.08),0 14px 30px -14px var(--cast)}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from calc(var(--la) - 50deg),rgba(255,255,255,var(--lo)),rgba(255,255,255,.55) 25deg,rgba(255,255,255,var(--hi)) 50deg,rgba(255,255,255,.55) 80deg,rgba(255,255,255,var(--lo)) 125deg 185deg,rgba(255,255,255,.42) 212deg,rgba(255,255,255,.75) 230deg,rgba(255,255,255,.4) 255deg,rgba(255,255,255,var(--lo)) 300deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+[data-look=dark] .glass::before{opacity:.7}
 /* Live blur only where something really passes behind: the tab bar, the mini player, the Home banner, sheets and messages. */
-nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass{--g-a:var(--b-a);--g-b:var(--b-b);--g-c:var(--b-c);--g-d:var(--b-d);-webkit-backdrop-filter:blur(12px) saturate(180%);backdrop-filter:blur(12px) saturate(180%)}
-[data-glass=frost] .glass,[data-lite] .glass{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass{--g-a:var(--b-a);--g-b:var(--b-b);--g-c:var(--b-c);--g-d:var(--b-d);}
+/* Liquid lifts the darkest (or dims the brightest) things behind it just enough that words on it always read. */
+:root{--la:-45deg}:is(nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass){-webkit-backdrop-filter:blur(3px) saturate(170%) contrast(.7) brightness(.62);backdrop-filter:blur(3px) saturate(170%) contrast(.7) brightness(.62)}[data-look=light] :is(nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass){-webkit-backdrop-filter:blur(3px) saturate(180%) contrast(.62) brightness(1.28);backdrop-filter:blur(3px) saturate(180%) contrast(.62) brightness(1.28)}
+/* Frosted: matte and milky, with a fine grain, a quiet edge and nothing readable behind it. */
+[data-glass=frost] :is(nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass){-webkit-backdrop-filter:blur(26px) saturate(160%) brightness(.7);backdrop-filter:blur(26px) saturate(160%) brightness(.7)}[data-look=light][data-glass=frost] :is(nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass){-webkit-backdrop-filter:blur(26px) saturate(150%) brightness(1.05);backdrop-filter:blur(26px) saturate(150%) brightness(1.05)}
+[data-glass=frost]:not([data-lite]) .glass{background:var(--grain) 0 0/100px,var(--fr);box-shadow:inset 0 0 0 .75px var(--rim),0 1px 2px rgba(20,20,40,.08),0 14px 30px -16px var(--cast)}[data-glass=frost]:not([data-lite]) .glass::before{display:none}
+[data-glass=frost]:not([data-lite]) #shell.glass{background:var(--bg);box-shadow:none}[data-glass=frost]:not([data-lite]) .pane{background:var(--fr)}
+[data-lite] .glass{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .glow{position:relative}
 .glow::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(90px circle at var(--x,50%) var(--y,50%),var(--shine),transparent);opacity:0;transition:opacity .6s;pointer-events:none}
 .glow.lit::after{opacity:.55;transition-duration:.08s}
@@ -64,7 +71,7 @@ nav.glass,.mini.glass,.hbar.glass,.tst.glass,.dtp .glass,#np.vis .top .glass{--g
 #bg{position:fixed;inset:0;overflow:hidden;background:var(--bg)}
 #bgc{position:absolute;inset:-9% -14%;will-change:transform;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}#bgc canvas,#wash canvas{position:absolute;inset:0;width:100%;height:100%}
 #clock{position:fixed;inset:0 0 auto;height:calc(var(--st) + 6px);background:linear-gradient(var(--bg),transparent);opacity:.6;z-index:15;pointer-events:none}
-#main{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:calc(var(--st) + 14px + var(--air)) 0 calc(var(--sb) + 178px)}
+#main{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:calc(var(--st) + 14px + var(--air)) 0 calc(var(--sb) + 186px)}
 #main>*{max-width:640px;margin-inline:auto}
 header{display:flex;align-items:center;gap:10px;padding:0 20px 6px}
 header h1{flex:1;font-size:38px;line-height:1.2;white-space:nowrap;font-weight:800;letter-spacing:-1.2px}
@@ -108,7 +115,7 @@ a.pill{text-decoration:none;flex:1 1 auto;padding:0 14px;white-space:nowrap}a.pi
 <div id="intro" aria-hidden="true"><div id="ib"></div><svg id="im" viewBox="78 44 296 376" fill="none" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"><path d="M206 191C228 188 244 202 244 219C244 236 231 246 216 246C198 246 186 231 186 211C186 182 208 161 239 161C278 161 301 190 301 230C301 300 236 403 137 403C108 403 93 393 93 374C93 330 150 286 235 286C296 286 338 316 338 357C338 386 317 398 285 398C190 398 119 300 119 200C119 120 172 62 247 62C318 62 358 110 358 183V300" stroke="currentColor" stroke-opacity=".12"/><path id="il" d="M206 191C228 188 244 202 244 219C244 236 231 246 216 246C198 246 186 231 186 211C186 182 208 161 239 161C278 161 301 190 301 230C301 300 236 403 137 403C108 403 93 393 93 374C93 330 150 286 235 286C296 286 338 316 338 357C338 386 317 398 285 398C190 398 119 300 119 200C119 120 172 62 247 62C318 62 358 110 358 183V300" stroke="currentColor" stroke-dasharray="0 9999"/><g id="id" transform="translate(206 191)"><circle r="27" fill="url(#bead)"/><ellipse cx="-7" cy="-11" rx="9" ry="5.500" fill="#fff" opacity=".6" transform="rotate(-28 -7 -11)"/></g></svg><div id="ih"></div></div>
 <div id="bg" aria-hidden="true"><div id="bgc"></div></div>
 <main id="main">
-<header><button class="ib glass" data-a="pback" aria-label="Back" id="bk" hidden><svg class="i"><use href="#back"/></svg></button><h1 id="ttl">Albums</h1><button class="flip2" id="net" role="switch" data-a="net" aria-label="Online music"><i></i></button><button class="ib glass" data-a="layout" id="lay"></button><button class="ib glass" data-a="more" aria-label="Settings"><svg class="i"><use href="#gear"/></svg></button><button class="ib glass" data-a="add" id="addb"><svg class="i"><use href="#plus"/></svg></button></header>
+<header><button class="ib glass" data-a="pback" aria-label="Back" id="bk" hidden><svg class="i"><use href="#back"/></svg></button><h1 id="ttl">Albums</h1><button class="flip2" id="net" role="switch" data-a="net" aria-label="Online music"><i></i></button><button class="ib glass" data-a="layout" id="lay"></button><button class="ib glass" data-a="more" id="morb" aria-label="Settings"><svg class="i"><use href="#gear"/></svg></button><button class="ib glass" data-a="add" id="addb"><svg class="i"><use href="#plus"/></svg></button></header>
 <div id="install" class="glass" hidden></div>
 
 <style>
@@ -160,7 +167,7 @@ input::placeholder{color:inherit;opacity:.75}
 <section id="page" hidden></section>
 <div id="deck" tabindex="0" role="group" aria-label="Cover deck, use left and right arrows"></div>
 <div id="abh" hidden></div><div id="grid" hidden></div>
-<section id="info"><h2></h2><p class="sub"></p><div id="acts"></div></section>
+<section id="info"><h2></h2><p class="sub"></p><div id="acts"></div><div id="about" hidden></div></section>
 <div id="list" class="pane"></div>
 <p id="foot" class="note sub"></p>
 <section id="ppl" hidden></section>
@@ -168,8 +175,8 @@ input::placeholder{color:inherit;opacity:.75}
 <div id="abc" class="abc" role="slider" tabindex="0" aria-label="Jump to a letter" aria-orientation="vertical" hidden></div><div id="abp" aria-hidden="true"></div>
 
 <style>
-#dock{--glass:var(--bar);position:fixed;left:12px;right:12px;bottom:max(var(--sb) - 8px,10px);z-index:20;max-width:616px;margin:auto;display:grid;gap:8px}
-#dock::before{content:"";position:absolute;z-index:-1;inset:-34px -12px calc(-1*max(var(--sb) - 8px,10px));background:linear-gradient(transparent,var(--bg) 88%);opacity:.72;pointer-events:none}
+#dock{--glass:var(--bar);position:fixed;left:16px;right:16px;bottom:max(var(--sb) - 8px,12px);z-index:20;max-width:608px;margin:auto;display:grid;gap:12px}
+#dock::before{content:"";position:absolute;z-index:-1;inset:-34px -16px calc(-1*max(var(--sb) - 8px,12px));background:linear-gradient(transparent,var(--bg) 88%);opacity:.72;pointer-events:none}
 .mini{touch-action:none;border-radius:26px;height:66px;display:flex;align-items:center;padding:0 8px 0 9px;gap:2px}
 .mini .go{flex:1;display:flex;align-items:center;gap:12px;height:100%}
 .mini img{width:48px;height:48px;border-radius:14px;object-fit:cover}
@@ -186,7 +193,7 @@ nav button[aria-current=page] svg{color:var(--acc)}
 #dimr{position:absolute;inset:0;background:#000;opacity:0;will-change:opacity;pointer-events:none}
 /* The pane itself. Still, it fills the screen. Moving, its color clears and it turns to glass, shrinking into the mini player. */
 #shell.glass{position:absolute;inset:0;overflow:hidden;pointer-events:none;transform-origin:0 0;background:var(--bg);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-#np.moving #shell{border-radius:44px}#np:not(.moving) #shell::before{display:none}
+#np.moving #shell{border-radius:30px}#np.moving #art{z-index:2}#np:not(.moving) #shell::before{display:none}
 #shell::before{z-index:1}#skin{position:absolute;inset:0}
 #shell,#cov,#sheet,.top,.mg,nav{will-change:transform}
 .moving:not(.open) #sheet,.moving:not(.open) .top{pointer-events:none}
@@ -196,13 +203,14 @@ nav button[aria-current=page] svg{color:var(--acc)}
 #cov{position:absolute;display:block;pointer-events:none;object-fit:cover;border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.32);transform-origin:0 0}#np.vis:not(.moving) #cov{opacity:0}
 #haze{position:absolute;display:block;object-fit:cover;inset:-12%;width:124%;height:124%;opacity:.6}
 #wash{position:absolute;inset:0;background:var(--bg)}
-#refl{position:absolute;display:block;transform:scaleY(-1);border-radius:22px;-webkit-mask-image:linear-gradient(transparent 4%,#000 42%);mask-image:linear-gradient(transparent 4%,#000 42%);opacity:.95}#np.vis #refl,.wide #refl{opacity:0}
+#refl{position:absolute;display:block;pointer-events:none;border-radius:22px;transform-origin:0 0;will-change:transform}#np.vis #refl,.wide #refl{opacity:0}
 .top{position:absolute;top:calc(var(--st) + 10px);left:16px;right:16px;display:flex;justify-content:space-between;pointer-events:none}
 .top>*{pointer-events:auto}
 .tr{display:flex;gap:7px}.top [aria-pressed=true]{color:var(--acc)}
 #nv{position:absolute;inset:0;width:100%;height:100%;background:var(--bg)}
 #sheet{--g-a:var(--s-a);--g-b:var(--s-b);--g-c:var(--s-c);--g-d:var(--s-d)}
-#sheet{position:absolute;left:12px;right:12px;bottom:calc(max(var(--sb) - 6px,12px));max-width:560px;margin:auto;border-radius:36px;padding:22px 20px 14px}
+#sheet{position:absolute;left:16px;right:16px;bottom:calc(max(var(--sb) - 6px,16px));max-width:560px;margin:auto;border-radius:36px;padding:22px 20px 14px}
+#lens{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}#lens canvas{position:absolute;inset:0;width:100%;height:100%}#sheet>*:not(#lens){position:relative}#np.vis #lens,.wide #lens,[data-glass=frost] #lens,[data-lite] #lens{display:none}[data-glass=clear]:not([data-lite]) #np:not(.vis):not(.wide) #sheet.bent{background:none}#sheet::before{z-index:1}[data-glass=clear]:not([data-lite]) #np:not(.vis):not(.wide) #sheet.bent::before{display:none}#rim.glass{position:absolute;inset:0;border-radius:inherit;background:none;box-shadow:none;will-change:transform}
 #np:not(.moving) #sheet{transition:opacity .25s}.back #np:not(.moving) #sheet{opacity:0}
 .nm{display:flex;align-items:center;gap:8px}
 .nm>div{flex:1}
@@ -264,6 +272,22 @@ nav.glass{position:fixed;left:14px;top:14px;bottom:14px;width:204px;height:auto;
 .dropping::after{content:attr(data-drop);position:fixed;inset:14px;z-index:99;border-radius:30px;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--b-b);box-shadow:inset 0 0 0 3px var(--acc)}
 }
 @media (max-width:359px){.flip2{width:66px}.flip2[aria-checked=true] i{transform:translateX(22px)}header{gap:7px;padding-inline:14px}header .ib{width:44px}}
+:root{--grain:linear-gradient(transparent,transparent);--fr:rgba(58,58,70,.68);--r1:28px;--r2:20px;--r3:14px}[data-look=light]{--fr:rgba(250,250,253,.68)}
+header,#tools,#gen{padding-inline:16px}#tools{gap:12px}header{gap:10px}.hero,.ask,.week{margin-inline:16px}.pane{margin-inline:16px!important}.hh,.disc,#ppl h2{padding-inline:16px}.hrow,.pps{padding-inline:16px;gap:12px}.hrow{scroll-padding-left:16px}.gens{padding-inline:16px}#install{margin-inline:16px}#info{padding-inline:16px}#grid{padding-inline:16px;gap:20px 12px}#tdb{width:calc(100% - 32px)}.railed #tdb{margin-left:16px!important;width:calc(100% - 46px)}
+.hero,.ask,.pane,.week,.dcard,#sheet,#pop,#dock .mini,#dock nav,.mg,#install,#abp,.emb{border-radius:var(--r1)!important}.blob{border-radius:22px}.hbar{border-radius:18px}.dl{border-radius:18px}
+.card,.card::after,.pic,.big .pic,.tl2 .pic,#cov,#refl,.big2 .cv,.mx>span,#crop:not(.rnd),#plc,.gens button,.tdg,.fonts button,.lays.seg button,#eqp{border-radius:var(--r2)}.round .pic{border-radius:50%}
+.row img,.mini img,.hc,.ga img,.cvs button,.strip canvas,.fld input,.fr input,.sug button,.near,.opt,.uri code,.miss{border-radius:var(--r3)}
+.seg{border-radius:18px}.seg button{border-radius:14px}.sw select{border-radius:var(--r3)}.top{left:16px;right:16px}.hbar{left:10px;right:10px;bottom:10px}
+#morb .face{width:100%;height:100%;--z:52px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}#morb.pf{padding:2px}
+.upd{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:8px;padding:12px 12px 12px 18px;border-radius:var(--r1);background:var(--pop)!important;-webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%)}[data-lite] .upd{background:var(--b-b)!important}.upd b{display:block;font-size:17px;font-weight:700;line-height:1.25}.upd small{display:block;font-size:14px;opacity:.8}.upd .pill{height:44px;padding:0 16px}.upd .later{background:none;padding:0 10px}
+@media (max-height:500px){.upd{display:none}}.mec{display:flex;align-items:center;gap:14px;width:calc(100% - 12px);margin:2px 6px 12px;padding:12px;border-radius:var(--r2);background:var(--fill)}.mec .face{width:64px;--z:64px;flex:none}.mec b{display:block;font-size:20px;font-weight:700}.mec .sub{display:block}.mec>span:nth-child(2){flex:1}
+.nw{padding:0 8px}.nw h3{font-size:17px;font-weight:700;margin:16px 0 4px}.nw p{font-size:17px;line-height:1.4;margin:0 0 6px}.nw ul{list-style:none;margin:0;padding:0}.nw li{padding:9px 0;font-size:16px;line-height:1.4;border-top:1px solid var(--line)}.nw li:first-child{border-top:0}.nw li b{font-weight:700}.nw .nd{font-size:14px;opacity:.75;margin-top:-4px}.nw+.nw{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+#about{max-width:560px;margin:0 auto 18px;text-align:start;padding:0 4px}#about p{margin:0;font-size:16px;line-height:1.45;opacity:1}#about .tx3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#about button{min-height:44px;font-weight:600;font-size:15px;text-decoration:underline}#about .from{font-size:14px;opacity:.8}#about .fo{display:flex;justify-content:space-between;align-items:center;gap:12px}#about .fnd{display:flex;width:100%;align-items:center;gap:12px;text-decoration:none;text-align:start;padding:10px 14px;border-radius:var(--r2);background:var(--fill)}#about .fnd span{flex:1}#about .fnd small{display:block;font-weight:400;font-size:14px;opacity:.85}
+.addto{display:flex;width:100%;margin:12px 0 0}#foot.af{padding:0 16px;opacity:1;font-size:16px}#foot .addto{max-width:560px;margin-inline:auto}
+.fct{margin:0 4px 12px;border-radius:var(--r2);background:var(--fill);padding:2px 14px}.fct .tdr{content-visibility:visible}.fct .tdr:first-child{border-top:0}.fct .tdx small{font-size:14px;opacity:.8}.srcl{margin:0 10px 12px;font-size:14px;opacity:.85;line-height:1.4}.srcl a{color:inherit;font-weight:600}
+.onl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:2px 6px 12px}.onl button{border-radius:var(--r3);overflow:hidden;aspect-ratio:1;background:var(--fill)}.onl img{width:100%;height:100%;object-fit:cover;display:block}.onl [aria-pressed=true]{outline:3px solid var(--acc);outline-offset:2px}.onl p{grid-column:1/-1;margin:4px 4px 0}.btns.four{flex-wrap:wrap}.btns.four .pill{flex:1 1 calc(50% - 5px)}
+.acc{margin:0 6px 12px;padding:4px 14px;border-radius:var(--r2);background:var(--fill)}.acc .opt{padding:0;border-radius:0}.acc p{margin:12px 0;font-size:15px;line-height:1.4}.rk{margin:0 8px 14px;padding:16px;border-radius:var(--r2);background:var(--fill);font:600 20px/1.6 ui-monospace,Menlo,monospace;text-align:center;-webkit-user-select:text;user-select:text;overflow-wrap:anywhere}.cod{letter-spacing:.3em;text-align:center;font-variant-numeric:tabular-nums}.er{margin:-4px 10px 12px;font-size:15px;font-weight:600;color:var(--acc)}.er:empty{display:none}
+html:not([lang=en]) #pop .btns .pill{font-size:14px;padding-inline:6px;white-space:normal;line-height:1.15;text-align:center}.ph h2{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.22;padding-block:3px;overflow-wrap:anywhere}#pop .seg:not(.lays) button[aria-pressed=true]{color:var(--ink)}.row.on b{color:color-mix(in srgb,var(--acc) 78%,var(--ink))}#pop .btns.foot{margin-bottom:-18px;bottom:-18px}
 html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}html:not([lang=en]) nav button{font-size:12px}.athome #addb{order:-1}.athome #ttl{order:-2}#addb.gone{visibility:hidden}[data-look=light] #pop .btns.foot{background:#f6f4f8}[data-look=dark] #pop .btns.foot{background:#2a2a30}html:not([lang=en]) #pop .btns.foot .pill{font-size:15px;padding-inline:8px}#tdb:not([hidden]){display:flex}#tdb{width:calc(100% - 28px);margin:0 auto 12px;justify-content:center}.railed #tdb{width:calc(100% - 44px);margin-left:14px!important}.tdg{margin:0 4px 10px;border-radius:20px;background:var(--fill);padding:4px 14px}.tdg h3{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;font-size:16px;font-weight:700}.tdg h3 button{min-height:44px;padding:0 0 0 14px;font-size:14px;font-weight:600;text-decoration:underline;flex:none}.tdr{display:flex;width:100%;text-align:start;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 62px}.tdx{flex:1;min-width:0}.tdx s{display:block;font-size:14px;opacity:.72;overflow-wrap:anywhere}.tdx b{display:block;font-size:16px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}.tdx small{display:block;font-size:13px;opacity:.72}.tck{width:28px;height:28px;border-radius:14px;flex:none;display:grid;place-items:center;box-shadow:inset 0 0 0 2px var(--fill),inset 0 0 0 2px var(--line)}.tck svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}.tdr[aria-checked=true] .tck{background:var(--key);color:var(--on);box-shadow:none}.tdr[aria-checked=true] .tck svg{opacity:1}.tdr[aria-checked=false] s{text-decoration:none;opacity:1}.tdr[aria-checked=false] b{opacity:.72;font-weight:500}.tst.act{display:flex;align-items:center;gap:14px;padding:7px 8px 7px 20px;pointer-events:auto}.tst.act .pill{position:relative;height:44px;padding:0 18px}.railed #tools{padding-right:32px}.railed #gen{margin-right:30px}@media (min-width:900px) and (min-height:520px){.ask{margin-inline:20px}}
 </style>
 <div id="dock">
@@ -272,10 +296,10 @@ html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}html:not([l
 </div>
 
 <section id="np" aria-label="Now playing" inert>
-<div id="dimr"></div><div id="shell" class="glass"><div id="skin"><div id="wash"></div><div id="sky"><canvas id="haze" width="96" height="96" aria-hidden="true"></canvas><canvas id="nv" hidden aria-hidden="true"></canvas></div><canvas id="refl" width="96" height="96" aria-hidden="true"></canvas></div></div>
-<div id="art"><img id="cov" alt=""></div>
+<div id="dimr"></div><div id="shell" class="glass"><div id="skin"><div id="wash"></div><div id="sky"><canvas id="haze" width="96" height="96" aria-hidden="true"></canvas><canvas id="nv" hidden aria-hidden="true"></canvas></div></div></div>
+<div id="art"><canvas id="refl" width="96" height="96" aria-hidden="true"></canvas><img id="cov" alt=""></div>
 <div class="top"><button class="ib glass" data-a="close" aria-label="Close player"><svg class="i"><use href="#down"/></svg></button><div class="tr"><button class="ib glass" data-a="npart" aria-label="Edit album art"><svg class="i"><use href="#pen"/></svg></button><button class="ib glass" data-a="vis" aria-pressed="false" aria-label="Show animation"><svg class="i"><use href="#spark"/></svg></button><button class="ib glass" data-a="desk" aria-label="Desk mode"><svg class="i"><use href="#deskI"/></svg></button><button class="ib glass" data-a="npmenu" aria-label="Song options"><svg class="i"><use href="#dots"/></svg></button></div></div>
-<div id="sheet" class="glass">
+<div id="sheet" class="glass"><div id="lens" aria-hidden="true"><canvas id="lz"></canvas><canvas id="lm"></canvas><i id="rim" class="glass"></i></div>
 <div class="nm"><div><h2></h2><p id="who" class="cut"></p></div><button class="ib" data-a="npfav" aria-label="Favorite"></button></div>
 <div id="seek"><svg aria-hidden="true"><path class="rest" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="6" stroke-linecap="round"/><path class="wave" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle r="9" cy="22" fill="currentColor"/></svg><input type="range" min="0" max="1000" value="0" aria-label="Position in song"></div>
 <div class="tm"><span id="t0">0:00</span><span id="ql8"></span><span id="t1">0:00</span></div>
@@ -287,7 +311,7 @@ html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}html:not([l
 <style>
 #veil{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,0);visibility:hidden;transition:background .3s,visibility 0s .4s}
 #veil.open{background:rgba(0,0,0,.2);visibility:visible;transition:background .3s}
-#pop{position:absolute;left:8px;right:8px;bottom:calc(max(var(--sb) - 10px,8px));max-width:560px;margin:auto;border-radius:34px;max-height:calc(100% - var(--st) - 50px);display:flex;flex-direction:column;transform:translateY(calc(100% + 40px));transition:transform .36s cubic-bezier(.4,0,.7,.6);overflow:hidden}#pop.glass{background:linear-gradient(170deg,var(--glint),transparent 30%),var(--pop)}
+#pop{position:absolute;left:16px;right:16px;bottom:calc(max(var(--sb) - 6px,16px));max-width:560px;margin:auto;border-radius:34px;max-height:calc(100% - var(--st) - 50px);display:flex;flex-direction:column;transform:translateY(calc(100% + 40px));transition:transform .36s cubic-bezier(.4,0,.7,.6);overflow:hidden}#pop.glass{background:linear-gradient(170deg,var(--glint),transparent 30%),var(--pop)}
 #pop:focus{outline:none}
 #veil.open #pop{transform:none;transition:transform .55s cubic-bezier(.2,1.12,.35,1)}
 #pop{-webkit-backdrop-filter:blur(30px) saturate(200%);backdrop-filter:blur(30px) saturate(200%)}
@@ -409,7 +433,7 @@ ol.tip{margin:0 6px 14px;padding-inline-start:22px;line-height:1.5}
 <symbol id="up" viewBox="0 0 24 24"><path d="M12 16V4.500M7.500 8.500L12 4l4.500 4.500M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
 <symbol id="folder" viewBox="0 0 24 24"><path d="M3.500 18V6.500A1.500 1.500 0 0 1 5 5h4.500l2 2.500H19A1.500 1.500 0 0 1 20.500 9v9a1.500 1.500 0 0 1-1.500 1.500H5A1.500 1.500 0 0 1 3.500 18z"/></symbol>
 <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c5 5.500 5 11.500 0 17M12 3.500c-5 5.500-5 11.500 0 17"/></symbol>
-<symbol id="men" viewBox="0 0 24 24"><circle cx="9" cy="8.500" r="3.500"/><path d="M3 19.500c0-3.500 2.500-5.500 6-5.500s6 2 6 5.500M16 5.200a3.500 3.500 0 0 1 0 6.600M18 14.500c2 .8 3 2.500 3 5"/></symbol>
+<symbol id="me" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.8-4 3.800-6 7.500-6s6.700 2 7.500 6"/></symbol><symbol id="men" viewBox="0 0 24 24"><circle cx="9" cy="8.500" r="3.500"/><path d="M3 19.500c0-3.500 2.500-5.500 6-5.500s6 2 6 5.500M16 5.200a3.500 3.500 0 0 1 0 6.600M18 14.500c2 .8 3 2.500 3 5"/></symbol>
 <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="dots" viewBox="0 0 24 24"><path stroke-width="3.4" d="M5 12h.01M12 12h.01M19 12h.01"/></symbol>
 <symbol id="cast" viewBox="0 0 24 24"><path d="M6.500 17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-1.500M12 13.500l5 6.500H7z"/></symbol>
@@ -441,8 +465,7 @@ ol.tip{margin:0 6px 14px;padding-inline-start:22px;line-height:1.5}
 <symbol id="prev" viewBox="0 0 24 24"><path d="M20 5.500v13a1 1 0 0 1-1.600.8L9.500 13v5.500a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V11l8.900-6.300a1 1 0 0 1 1.600.8z"/></symbol>
 </defs></svg>
 
-<script type="text/plain" id="langs">
-song|பாடல்|పాట|പാട്ട്|ಹಾಡು
+<script type="text/plain" id="langs">song|பாடல்|పాట|പാട്ട്|ಹಾಡು
 songs|பாடல்கள்|పాటలు|പാട്ടുകൾ|ಹಾಡುಗಳು
 new song|புதிய பாடல்|కొత్త పాట|പുതിയ പാട്ട്|ಹೊಸ ಹಾಡು
 new songs|புதிய பாடல்கள்|కొత్త పాటలు|പുതിയ പാട്ടുകൾ|ಹೊಸ ಹಾಡುಗಳು
@@ -846,7 +869,79 @@ Show names you kept before|முன்பு விட்டவற்றைக�
 {0} put back|பழையபடி மாறியவை: {0}|{0} తిరిగి మార్చబడ్డాయి|{0} പഴയപടിയായി|{0} ಹಿಂದಿನಂತೆ ಮಾಡಲಾಗಿದೆ
 Checking names|பெயர்களைச் சரிபார்க்கிறது|పేర్లు చూస్తోంది|പേരുകൾ നോക്കുന്നു|ಹೆಸರು ನೋಡಲಾಗುತ್ತಿದೆ
 Nothing to undo|திரும்பப் பெற எதுவும் இல்லை|రద్దు చేయడానికి ఏమీ లేదు|പഴയപടിയാക്കാൻ ഒന്നുമില്ല|ಹಿಂತೆಗೆಯಲು ಏನೂ ಇಲ್ಲ
-</script>
+Add songs to this album|இந்த ஆல்பத்தில் பாடல் சேர்|ఈ ఆల్బమ్‌కు పాటలు చేర్చు|ഈ ആൽബത്തിൽ പാട്ട് ചേർക്കൂ|ಈ ಆಲ್ಬಮ್‌ಗೆ ಹಾಡು ಸೇರಿಸಿ
+Your profile and settings|உங்கள் விவரமும் அமைப்புகளும்|మీ ప్రొఫైల్, సెట్టింగ్‌లు|നിങ്ങളുടെ പ്രൊഫൈലും ക്രമീകരണങ്ങളും|ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+Different for each song|பாடலுக்குப் பாடல் வேறு|ప్రతి పాటకు వేరు|ഓരോ പാട്ടിനും വ്യത്യസ്തം|ಪ್ರತಿ ಹಾಡಿಗೂ ಬೇರೆ
+Fills in {0}|{0}ல் நிரப்பும்|{0} నింపుతుంది|{0} പൂരിപ്പിക്കും|{0} ತುಂಬುತ್ತದೆ
+Now: {0}|இப்போது: {0}|ఇప్పుడు: {0}|ഇപ്പോൾ: {0}|ಈಗ: {0}
+Replaces {0}|{0}ல் மாற்றும்|{0} మారుస్తుంది|{0} മാറ്റും|{0} ಬದಲಿಸುತ್ತದೆ
+From {0}. Text is shared under CC BY-SA 4.0. Only the album’s name was sent.|மூலம்: {0}. உரிமம்: CC BY-SA 4.0. ஆல்பத்தின் பெயர் மட்டுமே அனுப்பப்பட்டது.|మూలం: {0}. లైసెన్స్: CC BY-SA 4.0. ఆల్బమ్ పేరు మాత్రమే పంపబడింది.|ഉറവിടം: {0}. ലൈസൻസ്: CC BY-SA 4.0. ആൽബത്തിന്റെ പേര് മാത്രമാണ് അയച്ചത്.|ಮೂಲ: {0}. ಪರವಾನಗಿ: CC BY-SA 4.0. ಆಲ್ಬಮ್ ಹೆಸರನ್ನು ಮಾತ್ರ ಕಳುಹಿಸಲಾಗಿದೆ.
+From {0}. Text is shared under CC BY-SA 4.0.|மூலம்: {0}. உரிமம்: CC BY-SA 4.0.|మూలం: {0}. లైసెన్స్: CC BY-SA 4.0.|ഉറവിടം: {0}. ലൈസൻസ്: CC BY-SA 4.0.|ಮೂಲ: {0}. ಪರವಾನಗಿ: CC BY-SA 4.0.
+“{0}” on Wikipedia|விக்கிப்பீடியாவில் “{0}”|వికీపీడియాలో “{0}”|വിക്കിപീഡിയയിൽ “{0}”|ವಿಕಿಪೀಡಿಯದಲ್ಲಿ “{0}”
+Nothing found for {0}|{0} பற்றி எதுவும் கிடைக்கவில்லை|{0} గురించి ఏమీ దొరకలేదు|{0} സംബന്ധിച്ച് ഒന്നും കിട്ടിയില്ല|{0} ಬಗ್ಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ
+From Wikipedia|விக்கிப்பீடியாவிலிருந்து|వికీపీడియా నుండి|വിക്കിപീഡിയയിൽ നിന്ന്|ವಿಕಿಪೀಡಿಯದಿಂದ
+Album details found|ஆல்பம் விவரம் கிடைத்தது|ఆల్బమ్ వివరాలు దొరికాయి|ആൽബം വിവരങ്ങൾ കിട്ടി|ಆಲ್ಬಮ್ ವಿವರ ಸಿಕ್ಕಿದೆ
+Review|பார்|చూడండి|നോക്കൂ|ನೋಡಿ
+Year|ஆண்டு|సంవత్సరం|വർഷം|ವರ್ಷ
+About|பற்றி|గురించి|കുറിച്ച്|ಬಗ್ಗೆ
+Looking for covers…|அட்டைகளைத் தேடுகிறது…|కవర్లు వెతుకుతోంది…|കവറുകൾ തിരയുന്നു…|ಕವರ್‌ಗಳನ್ನು ಹುಡುಕುತ್ತಿದೆ…
+No covers found. Try a photo or design one.|அட்டை கிடைக்கவில்லை. படம் சேர்க்கவும் அல்லது வடிவமைக்கவும்.|కవర్లు దొరకలేదు. ఫోటో వాడండి లేదా డిజైన్ చేయండి.|കവർ കിട്ടിയില്ല. ഫോട്ടോ ഉപയോഗിക്കൂ അല്ലെങ്കിൽ ഡിസൈൻ ചെയ്യൂ.|ಕವರ್ ಸಿಗಲಿಲ್ಲ. ಫೋಟೋ ಬಳಸಿ ಅಥವಾ ವಿನ್ಯಾಸ ಮಾಡಿ.
+Cover by {0}|{0} அட்டை|{0} కవర్|{0} കവർ|{0} ಕವರ್
+From the Cover Art Archive. The one you pick is saved on this device.|Cover Art Archive-இலிருந்து. நீங்கள் தேர்ந்தெடுப்பது இந்தச் சாதனத்தில் சேமிக்கப்படும்.|Cover Art Archive నుండి. మీరు ఎంచుకున్నది ఈ పరికరంలో సేవ్ అవుతుంది.|Cover Art Archive-ൽ നിന്ന്. തിരഞ്ഞെടുക്കുന്നത് ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും.|Cover Art Archive ಇಂದ. ನೀವು ಆರಿಸಿದ್ದು ಈ ಸಾಧನದಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.
+Couldn’t look for covers. Are you online?|அட்டைகளைத் தேட முடியவில்லை. இணையம் உள்ளதா?|కవర్లు వెతకలేకపోయాం. ఆన్‌లైన్‌లో ఉన్నారా?|കവറുകൾ തിരയാനായില്ല. ഓൺലൈനാണോ?|ಕವರ್ ಹುಡುಕಲಾಗಲಿಲ್ಲ. ಆನ್‌ಲೈನ್ ಇದ್ದೀರಾ?
+{0} added to {1}|{1} ஆல்பத்தில் சேர்ந்தவை: {0}|{1}కు {0} చేరాయి|{1}-ൽ {0} ചേർത്തു|{1}ಗೆ {0} ಸೇರಿವೆ
+Add {0}|{0} சேர்|{0} చేర్చు|{0} ചേർക്കൂ|{0} ಸೇರಿಸಿ
+Isai {0} is ready|Isai {0} தயார்|Isai {0} సిద్ధం|Isai {0} തയ്യാർ|Isai {0} ಸಿದ್ಧ
+Takes a second. Your songs stay put.|ஒரு நொடிதான். உங்கள் பாடல்கள் அப்படியே இருக்கும்.|ఒక్క క్షణమే. మీ పాటలు అలాగే ఉంటాయి.|ഒരു നിമിഷം മതി. പാട്ടുകൾ അവിടെത്തന്നെ ഉണ്ടാകും.|ಒಂದು ಕ್ಷಣ ಸಾಕು. ನಿಮ್ಮ ಹಾಡುಗಳು ಹಾಗೇ ಇರುತ್ತವೆ.
+Later|பிறகு|తర్వాత|പിന്നീട്|ನಂತರ
+Update|புதுப்பி|అప్‌డేట్|പുതുക്കൂ|ನವೀಕರಿಸಿ
+Updating…|புதுப்பிக்கிறது…|అప్‌డేట్ అవుతోంది…|പുതുക്കുന്നു…|ನವೀಕರಿಸುತ್ತಿದೆ…
+Motion access is off, so the light stays still|அசைவு அனுமதி இல்லை, ஒளி நகராது|మోషన్ అనుమతి లేదు, కాంతి కదలదు|മോഷൻ അനുമതിയില്ല, വെളിച്ചം അനങ്ങില്ല|ಚಲನೆಯ ಅನುಮತಿ ಇಲ್ಲ, ಬೆಳಕು ಚಲಿಸದು
+Add some songs first|முதலில் பாடல்கள் சேர்க்கவும்|ముందు పాటలు చేర్చండి|ആദ്യം പാട്ടുകൾ ചേർക്കൂ|ಮೊದಲು ಹಾಡುಗಳನ್ನು ಸೇರಿಸಿ
+Details added|விவரம் சேர்ந்தது|వివరాలు చేరాయి|വിവരങ്ങൾ ചേർത്തു|ವಿವರ ಸೇರಿದೆ
+Looking it up…|தேடுகிறது…|వెతుకుతోంది…|തിരയുന്നു…|ಹುಡುಕುತ್ತಿದೆ…
+Couldn’t reach Wikipedia. Are you online?|விக்கிப்பீடியாவை அடைய முடியவில்லை. இணையம் உள்ளதா?|వికీపీడియా అందలేదు. ఆన్‌లైన్‌లో ఉన్నారా?|വിക്കിപീഡിയ കിട്ടിയില്ല. ഓൺലൈനാണോ?|ವಿಕಿಪೀಡಿಯ ಸಿಗಲಿಲ್ಲ. ಆನ್‌ಲೈನ್ ಇದ್ದೀರಾ?
+That cover couldn’t be downloaded|அந்த அட்டையைப் பதிவிறக்க முடியவில்லை|ఆ కవర్ డౌన్‌లోడ్ కాలేదు|ആ കവർ ഡൗൺലോഡ് ആയില്ല|ಆ ಕವರ್ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ
+Those songs are already on this album|அந்தப் பாடல்கள் ஏற்கனவே இந்த ஆல்பத்தில் உள்ளன|ఆ పాటలు ఇప్పటికే ఈ ఆల్బమ్‌లో ఉన్నాయి|ആ പാട്ടുകൾ ഈ ആൽബത്തിൽ ഉണ്ട്|ಆ ಹಾಡುಗಳು ಈಗಾಗಲೇ ಈ ಆಲ್ಬಮ್‌ನಲ್ಲಿವೆ
+Every song is already on this album|எல்லாப் பாடல்களும் ஏற்கனவே இந்த ஆல்பத்தில் உள்ளன|అన్ని పాటలు ఇప్పటికే ఈ ఆల్బమ్‌లో ఉన్నాయి|എല്ലാ പാട്ടുകളും ഈ ആൽബത്തിൽ ഉണ്ട്|ಎಲ್ಲ ಹಾಡುಗಳು ಈಗಾಗಲೇ ಈ ಆಲ್ಬಮ್‌ನಲ್ಲಿವೆ
+Couldn’t update. Check your connection and try again.|புதுப்பிக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.|అప్‌డేట్ కాలేదు. కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.|പുതുക്കാനായില്ല. കണക്ഷൻ നോക്കി വീണ്ടും ശ്രമിക്കൂ.|ನವೀಕರಿಸಲಾಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+You have the newest version|உங்களிடம் புதிய பதிப்பு உள்ளது|మీ దగ్గర తాజా వెర్షన్ ఉంది|ഏറ്റവും പുതിയ പതിപ്പാണ്|ನಿಮ್ಮಲ್ಲಿ ಹೊಸ ಆವೃತ್ತಿ ಇದೆ
+Couldn’t check. Are you online?|சரிபார்க்க முடியவில்லை. இணையம் உள்ளதா?|చూడలేకపోయాం. ఆన్‌లైన్‌లో ఉన్నారా?|പരിശോധിക്കാനായില്ല. ഓൺലൈനാണോ?|ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಆನ್‌ಲೈನ್ ಇದ್ದೀರಾ?
+Privacy|தனியுரிமை|గోప్యత|സ്വകാര്യത|ಗೌಪ್ಯತೆ
+Your picture|உங்கள் படம்|మీ ఫోటో|നിങ്ങളുടെ ചിത്രം|ನಿಮ್ಮ ಚಿತ್ರ
+Album details|ஆல்பம் விவரம்|ఆల్బమ్ వివరాలు|ആൽബം വിവരങ്ങൾ|ಆಲ್ಬಮ್ ವಿವರ
+Find album details?|ஆல்பம் விவரம் தேடவா?|ఆల్బమ్ వివరాలు వెతకాలా?|ആൽബം വിവരം തിരയണോ?|ಆಲ್ಬಮ್ ವಿವರ ಹುಡುಕಲೇ?
+New songs from Files|Files-இலிருந்து புதிய பாடல்கள்|Files నుండి కొత్త పాటలు|Files-ൽ നിന്ന് പുതിയ പാട്ടുകൾ|Files ಇಂದ ಹೊಸ ಹಾಡುಗಳು
+Songs already in Isai|Isai-இல் உள்ள பாடல்கள்|Isaiలో ఉన్న పాటలు|Isai-യിലുള്ള പാട്ടുകൾ|Isaiನಲ್ಲಿರುವ ಹಾಡುಗಳು
+What’s new|புதியவை|కొత్తవి|പുതിയവ|ಹೊಸತೇನು
+New|புதியது|కొత్తది|പുതിയത്|ಹೊಸದು
+Better|மேம்பட்டது|మెరుగైనది|മെച്ചപ്പെട്ടത്|ಉತ್ತಮವಾದದ್ದು
+Fixed|சரி செய்தவை|సరిచేసినవి|ശരിയാക്കിയവ|ಸರಿಪಡಿಸಿದ್ದು
+Earlier updates|முந்தைய மாற்றங்கள்|పాత అప్‌డేట్‌లు|മുൻ പുതുക്കലുകൾ|ಹಿಂದಿನ ನವೀಕರಣಗಳು
+Continue|தொடர்|కొనసాగించు|തുടരൂ|ಮುಂದುವರಿಸಿ
+Liquid|திரவம்|లిక్విడ్|ലിക്വിഡ്|ಲಿಕ್ವಿಡ್
+Check for updates|புதிய பதிப்பு உள்ளதா?|అప్‌డేట్‌లు చూడు|പുതുക്കൽ നോക്കൂ|ನವೀಕರಣ ಪರಿಶೀಲಿಸಿ
+Look up album details|ஆல்பம் விவரம் தேடு|ఆల్బమ్ వివరాలు వెతుకు|ആൽബം വിവരം തിരയൂ|ಆಲ್ಬಮ್ ವಿವರ ಹುಡುಕಿ
+Find online|இணையத்தில் தேடு|ఆన్‌లైన్‌లో వెతుకు|ഓൺലൈനിൽ തിരയൂ|ಆನ್‌ಲೈನ್ ಹುಡುಕಿ
+Your music is your business.|உங்கள் இசை உங்களுடையது.|మీ సంగీతం మీ సొంతం.|നിങ്ങളുടെ സംഗീതം നിങ്ങളുടെ കാര്യം.|ನಿಮ್ಮ ಸಂಗೀತ ನಿಮ್ಮದು.
+Isai works without an account. Your songs never leave your devices unless you send them.|Isai கணக்கு இல்லாமல் இயங்கும். நீங்கள் அனுப்பினால் தவிர, பாடல்கள் உங்கள் சாதனங்களை விட்டு வெளியேறாது.|Isai ఖాతా లేకుండా పనిచేస్తుంది. మీరు పంపితే తప్ప, పాటలు మీ పరికరాలు దాటవు.|അക്കൗണ്ട് ഇല്ലാതെ Isai പ്രവർത്തിക്കും. നിങ്ങൾ അയച്ചാലല്ലാതെ പാട്ടുകൾ ഉപകരണം വിട്ടുപോകില്ല.|ಖಾತೆ ಇಲ್ಲದೆ Isai ಕೆಲಸ ಮಾಡುತ್ತದೆ. ನೀವು ಕಳುಹಿಸದ ಹೊರತು ಹಾಡುಗಳು ನಿಮ್ಮ ಸಾಧನ ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ.
+If you turn on album lookups, the album’s name goes to Wikipedia, and to MusicBrainz and the Cover Art Archive when you look for covers.|ஆல்பம் தேடலை இயக்கினால், ஆல்பத்தின் பெயர் விக்கிப்பீடியாவுக்குச் செல்லும். அட்டை தேடும்போது MusicBrainz, Cover Art Archive-க்கும் செல்லும்.|ఆల్బమ్ వెతుకులాట ఆన్ చేస్తే, ఆల్బమ్ పేరు వికీపీడియాకు వెళుతుంది. కవర్లు వెతికితే MusicBrainz, Cover Art Archiveకు కూడా వెళుతుంది.|ആൽബം തിരയൽ ഓണാക്കിയാൽ ആൽബത്തിന്റെ പേര് വിക്കിപീഡിയയിലേക്ക് പോകും. കവർ തിരയുമ്പോൾ MusicBrainz, Cover Art Archive എന്നിവയിലേക്കും.|ಆಲ್ಬಮ್ ಹುಡುಕಾಟ ಆನ್ ಮಾಡಿದರೆ, ಆಲ್ಬಮ್ ಹೆಸರು ವಿಕಿಪೀಡಿಯಕ್ಕೆ ಹೋಗುತ್ತದೆ. ಕವರ್ ಹುಡುಕುವಾಗ MusicBrainz ಮತ್ತು Cover Art Archiveಗೂ ಹೋಗುತ್ತದೆ.
+Online mode plays from Spotify and YouTube Music, which follow their own rules.|இணைய முறை Spotify, YouTube Music-இலிருந்து இசைக்கும். அவற்றுக்குத் தனி விதிகள் உண்டு.|ఆన్‌లైన్ మోడ్ Spotify, YouTube Music నుండి ప్లే అవుతుంది. వాటికి సొంత నియమాలు ఉంటాయి.|ഓൺലൈൻ മോഡ് Spotify, YouTube Music എന്നിവയിൽ നിന്നാണ്. അവയ്ക്ക് സ്വന്തം നിയമങ്ങളുണ്ട്.|ಆನ್‌ಲೈನ್ ಮೋಡ್ Spotify ಮತ್ತು YouTube Musicನಿಂದ ನುಡಿಸುತ್ತದೆ. ಅವುಗಳಿಗೆ ತಮ್ಮದೇ ನಿಯಮಗಳಿವೆ.
+No ads. No tracking. No selling data.|விளம்பரம் இல்லை. கண்காணிப்பு இல்லை. தரவு விற்பனை இல்லை.|ప్రకటనలు లేవు. ట్రాకింగ్ లేదు. డేటా అమ్మకం లేదు.|പരസ്യമില്ല. ട്രാക്കിംഗ് ഇല്ല. ഡാറ്റ വിൽക്കില്ല.|ಜಾಹೀರಾತಿಲ್ಲ. ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ. ಡೇಟಾ ಮಾರಾಟವಿಲ್ಲ.
+Your picture stays on this device.|உங்கள் படம் இந்தச் சாதனத்திலேயே இருக்கும்.|మీ ఫోటో ఈ పరికరంలోనే ఉంటుంది.|ചിത്രം ഈ ഉപകരണത്തിൽ തന്നെ ഇരിക്കും.|ನಿಮ್ಮ ಚಿತ್ರ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ.
+Found on Wikipedia. Untick anything you don’t want.|விக்கிப்பீடியாவில் கிடைத்தது. வேண்டாதவற்றின் குறியை நீக்கவும்.|వికీపీడియాలో దొరికింది. వద్దనుకున్నవి తీసేయండి.|വിക്കിപീഡിയയിൽ കിട്ടി. വേണ്ടാത്തവ ഒഴിവാക്കൂ.|ವಿಕಿಪೀಡಿಯದಲ್ಲಿ ಸಿಕ್ಕಿದೆ. ಬೇಡದ್ದನ್ನು ತೆಗೆಯಿರಿ.
+Not this one|இது இல்லை|ఇది కాదు|ഇതല്ല|ಇದಲ್ಲ
+Add details|விவரம் சேர்|వివరాలు చేర్చు|വിവരം ചേർക്കൂ|ವಿವರ ಸೇರಿಸಿ
+Isai can find an album’s year, composer, lyricist and a short summary.|ஆல்பத்தின் ஆண்டு, இசையமைப்பாளர், பாடலாசிரியர், சிறு சுருக்கத்தை Isai தேடித் தரும்.|ఆల్బమ్ సంవత్సరం, సంగీత దర్శకుడు, గీత రచయిత, చిన్న సారాంశం Isai వెతకగలదు.|ആൽബത്തിന്റെ വർഷം, സംഗീത സംവിധായകൻ, ഗാനരചയിതാവ്, ചെറു വിവരണം എന്നിവ Isai കണ്ടെത്തും.|ಆಲ್ಬಮ್‌ನ ವರ್ಷ, ಸಂಯೋಜಕ, ಗೀತರಚನೆಕಾರ ಮತ್ತು ಚಿಕ್ಕ ಸಾರಾಂಶವನ್ನು Isai ಹುಡುಕಬಲ್ಲದು.
+Only the album’s name is sent, to Wikipedia. For covers, also to MusicBrainz and the Cover Art Archive. Your songs stay here, and Isai always asks before changing anything.|ஆல்பத்தின் பெயர் மட்டுமே விக்கிப்பீடியாவுக்கு அனுப்பப்படும். அட்டைகளுக்கு MusicBrainz, Cover Art Archive-க்கும். பாடல்கள் இங்கேயே இருக்கும். எதையும் மாற்றும் முன் Isai கேட்கும்.|ఆల్బమ్ పేరు మాత్రమే వికీపీడియాకు పంపబడుతుంది. కవర్ల కోసం MusicBrainz, Cover Art Archiveకు కూడా. పాటలు ఇక్కడే ఉంటాయి. ఏదైనా మార్చే ముందు Isai అడుగుతుంది.|ആൽബത്തിന്റെ പേര് മാത്രം വിക്കിപീഡിയയിലേക്ക് അയയ്ക്കും. കവറിന് MusicBrainz, Cover Art Archive എന്നിവയിലേക്കും. പാട്ടുകൾ ഇവിടെത്തന്നെ. മാറ്റും മുമ്പ് Isai ചോദിക്കും.|ಆಲ್ಬಮ್ ಹೆಸರನ್ನು ಮಾತ್ರ ವಿಕಿಪೀಡಿಯಕ್ಕೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಕವರ್‌ಗೆ MusicBrainz ಮತ್ತು Cover Art Archiveಗೂ. ಹಾಡುಗಳು ಇಲ್ಲೇ ಇರುತ್ತವೆ. ಬದಲಿಸುವ ಮೊದಲು Isai ಕೇಳುತ್ತದೆ.
+No thanks|வேண்டாம்|వద్దు|വേണ്ട|ಬೇಡ
+Turn on|இயக்கு|ఆన్ చేయి|ഓണാക്കൂ|ಆನ್ ಮಾಡಿ
+Remove summary|சுருக்கத்தை நீக்கு|సారాంశం తీసేయి|വിവരണം നീക്കൂ|ಸಾರಾಂಶ ತೆಗೆಯಿರಿ
+They take this album’s name, year, composer and cover. Song titles and singers stay their own.|இந்த ஆல்பத்தின் பெயர், ஆண்டு, இசையமைப்பாளர், அட்டை அவற்றுக்கும் வரும். பாடல் பெயரும் பாடகர்களும் மாறாது.|ఈ ఆల్బమ్ పేరు, సంవత్సరం, సంగీత దర్శకుడు, కవర్ తీసుకుంటాయి. పాట పేర్లు, గాయకులు మారరు.|ഈ ആൽബത്തിന്റെ പേര്, വർഷം, സംഗീത സംവിധായകൻ, കവർ എന്നിവ അവയ്ക്കും കിട്ടും. പാട്ടിന്റെ പേരും ഗായകരും മാറില്ല.|ಈ ಆಲ್ಬಮ್‌ನ ಹೆಸರು, ವರ್ಷ, ಸಂಯೋಜಕ ಮತ್ತು ಕವರ್ ಪಡೆಯುತ್ತವೆ. ಹಾಡಿನ ಹೆಸರು, ಗಾಯಕರು ಬದಲಾಗುವುದಿಲ್ಲ.
+Songs move here from the album they’re on now.|பாடல்கள் இப்போதுள்ள ஆல்பத்திலிருந்து இங்கே வரும்.|పాటలు ఇప్పుడున్న ఆల్బమ్ నుండి ఇక్కడికి వస్తాయి.|പാട്ടുകൾ ഇപ്പോഴത്തെ ആൽബത്തിൽ നിന്ന് ഇങ്ങോട്ട് മാറും.|ಹಾಡುಗಳು ಈಗಿರುವ ಆಲ್ಬಮ್‌ನಿಂದ ಇಲ್ಲಿಗೆ ಬರುತ್ತವೆ.
+Light follows tilt|சாய்வுடன் நகரும் ஒளி|వంపుతో కదిలే కాంతి|ചരിവിനൊപ്പം വെളിച്ചം|ವಾಲಿಸಿದಂತೆ ಬೆಳಕು
+Liquid glass catches the light as you tilt your phone. iPhone asks to use motion.|ஃபோனைச் சாய்க்கும்போது கண்ணாடியில் ஒளி நகரும். iPhone அசைவு அனுமதி கேட்கும்.|ఫోన్ వంచితే గాజుపై కాంతి కదులుతుంది. iPhone మోషన్ అనుమతి అడుగుతుంది.|ഫോൺ ചരിക്കുമ്പോൾ ഗ്ലാസിൽ വെളിച്ചം നീങ്ങും. iPhone മോഷൻ അനുമതി ചോദിക്കും.|ಫೋನ್ ವಾಲಿಸಿದಾಗ ಗಾಜಿನ ಮೇಲೆ ಬೆಳಕು ಚಲಿಸುತ್ತದೆ. iPhone ಚಲನೆಯ ಅನುಮತಿ ಕೇಳುತ್ತದೆ.
+Sends only the album’s name to Wikipedia. Asks before changing anything|ஆல்பத்தின் பெயரை மட்டும் விக்கிப்பீடியாவுக்கு அனுப்பும். மாற்றும் முன் கேட்கும்|ఆల్బమ్ పేరు మాత్రమే వికీపీడియాకు పంపుతుంది. మార్చే ముందు అడుగుతుంది|ആൽബത്തിന്റെ പേര് മാത്രം വിക്കിപീഡിയയിലേക്ക്. മാറ്റും മുമ്പ് ചോദിക്കും|ಆಲ್ಬಮ್ ಹೆಸರನ್ನು ಮಾತ್ರ ವಿಕಿಪೀಡಿಯಕ್ಕೆ ಕಳುಹಿಸುತ್ತದೆ. ಬದಲಿಸುವ ಮೊದಲು ಕೇಳುತ್ತದೆ</script>
 <script>
 {
 'use strict';
@@ -873,7 +968,7 @@ const loc = h => D ? h.replace(/(<[^>]*>)([^<>]+)(?=<|$)/g, (m, tag, x) => { if 
 const raw = t => '\u2060' + t;           // a library name used as a title: keep it as it is
 const framed = window.top !== window;
 const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-const VERSION = 14.2, inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+const VERSION = '15.0.0', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
 document.documentElement.style.setProperty('--air', inApp ? '10px' : '0px');
 // If the page is still short a moment after opening, ask for the full height in plain pixels too.
 const fill = () => { if (inApp) document.documentElement.style.minHeight = innerHeight > innerWidth && screenTall() - innerHeight > 1 ? screenTall() + 'px' : document.documentElement.style.minHeight && innerHeight > innerWidth ? screenTall() + 'px' : ''; };
@@ -908,7 +1003,7 @@ const tx = async (store, mode, fn) => {
     return attempt(store, mode, fn);
   }
 };
-const put = (s, v) => ((s === 'songs' || s === 'lists') && libV++, idb) ? tx(s, 'readwrite', o => o.put(v)) : (mem[s].set(v.id, v), Promise.resolve());
+const put = (s, v) => ((s === 'songs' || s === 'lists') && (libV++, stirSync()), idb) ? tx(s, 'readwrite', o => o.put(v)) : (mem[s].set(v.id, v), Promise.resolve());
 const get = (s, id) => idb ? tx(s, 'readonly', o => o.get(id)) : Promise.resolve(mem[s].get(id));
 const all = s => idb ? tx(s, 'readonly', o => o.getAll()) : Promise.resolve([...mem[s].values()]);
 const del = (s, id) => idb ? tx(s, 'readwrite', o => o.delete(id)) : (mem[s].delete(id), Promise.resolve());
@@ -921,13 +1016,18 @@ const memo = f => { const c = new Map(); let v = -1; return (...a) => { if (v !=
 const P = { queue: [], qi: 0, base: [], shuffle: false, repeat: 'off', pos: 0, sort: 'title', tab: 'home' };
 let sleep = null, npOpen = false, editing = false, centred = null, items = [], shown = [], limit = 150;
 // Choices made in Settings
-const CFG = { mode: 'offline', name: '', greet: 'mix', lang: 'en', layout: 'deck', lite: false, autoTidy: true, intro: true, opens: 0, font: 'isai', glass: 'clear', look: 'light', tint: 'isai', paper: true, vis: false, face: 'digital', h24: /h23|h24/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || ''), awake: true, side: true, eqOn: false, eq: [0, 0, 0, 0, 0, 0, 0], eqName: 'Flat' };
+const CFG = { mode: 'offline', name: '', lang: 'en', layout: 'deck', lite: false, autoTidy: true, intro: true, opens: 0, font: 'isai', glass: 'clear', tilt: false, look: 'light', tint: 'isai', paper: true, vis: false, face: 'digital', h24: /h23|h24/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || ''), awake: true, side: true, eqOn: false, eq: [0, 0, 0, 0, 0, 0, 0], eqName: 'Flat' };
 // Apart from Isai's own, these all come with iPhone, so they work offline with nothing to download. Tamil text uses the phone's Tamil font.
 const FONTS = { isai: ['Isai', 'Bricolage'], sf: ['San Francisco', '-apple-system, system-ui'], round: ['Rounded', 'ui-rounded, "SF Pro Rounded"'], york: ['New York', 'ui-serif, "New York"'], avenir: ['Avenir', '"Avenir Next"'], futura: ['Futura', 'Futura'], gill: ['Gill Sans', '"Gill Sans"'], optima: ['Optima', 'Optima'], georgia: ['Georgia', 'Georgia'], didot: ['Didot', 'Didot'], type: ['Typewriter', '"American Typewriter"'], mono: ['Mono', 'ui-monospace, Menlo'] };
 const hasFont = k => { if (k === 'isai' || k === 'sf') return true; const g = document.createElement('canvas').getContext('2d'), w = f => { g.font = '40px ' + f; return g.measureText('Isai mgWQ 0123').width; }, f = FONTS[k][1]; return ['serif', 'sans-serif', 'monospace'].some(b => Math.abs(w(f + ',' + b) - w(b)) > .5) && !(w(f + ',serif') !== w(f + ',monospace')); };
-const useGlass = () => { const e = document.documentElement; e.dataset.glass = CFG.glass; if (CFG.lite) e.dataset.lite = 1; else delete e.dataset.lite; };
+// Frosted glass: one small speckled picture, made once and reused by every panel.
+let grainOf = ''; const grain = () => {
+  if (CFG.glass !== 'frost' || CFG.lite) return; const l = document.documentElement.dataset.look === 'light', k = l ? 'l' : 'd'; if (grainOf === k) return; grainOf = k; const n = 200, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'), d = g.createImageData(n, n); let r = 7;
+  for (let i = 0; i < n * n; i++) { r = (r * 1664525 + 1013904223) >>> 0; const v = r / 4294967296, w = v > .5, a = Math.abs(v - .5) * 2; d.data[i * 4] = d.data[i * 4 + 1] = d.data[i * 4 + 2] = w ? 255 : 0; d.data[i * 4 + 3] = a * a * (l ? w ? 165 : 28 : w ? 36 : 56); } g.putImageData(d, 0, 0); document.documentElement.style.setProperty('--grain', `url(${c.toDataURL()})`);
+};
+const useGlass = () => { const e = document.documentElement; e.dataset.glass = CFG.glass; if (CFG.lite) e.dataset.lite = 1; else delete e.dataset.lite; grain(); lens(); };
 const useFont = () => { document.documentElement.dataset.font = CFG.font; document.documentElement.style.setProperty('--font', (FONTS[CFG.font] || FONTS.isai)[1]); };
-const saveCFG = () => put('kv', { id: 'settings', ...CFG }).catch(() => {});
+const saveCFG = () => { stirSync(); return put('kv', { id: 'settings', ...CFG }).catch(() => {}); };
 const audio = new Audio();
 audio.preload = 'auto'; audio.setAttribute('x-webkit-airplay', 'allow'); document.body.append(audio);
 const cur = () => songs.get(P.queue[P.qi]);
@@ -995,7 +1095,7 @@ const theme = p => {
   set('--key', lit ? '#141417' : '#f4f4f5'); set('--on', lit ? '#ffffff' : '#141417'); set('--glow', lit ? '#ffffff' : '#17171a'); set('--bg', base); set('--cast', lit ? `oklch(.4 ${f3(Math.min(top.c, .08))} ${top.h} / .34)` : 'rgba(0,0,0,.55)');
   set('--g1', `oklch(${cols[0].join(' ')})`); set('--g2', `oklch(${cols[1].join(' ')})`);
   for (const b of ['#bgc', '#wash']) paintBG($(b), cols, base, first);
-  document.documentElement.dataset.look = lit ? 'light' : 'dark'; $('meta[name=theme-color]').content = lit ? '#f1eef0' : '#0b0b0d'; if (cur()) haze(url(cur().art));
+  document.documentElement.dataset.look = lit ? 'light' : 'dark'; grain(); $('meta[name=theme-color]').content = lit ? '#f1eef0' : '#0b0b0d'; if (cur()) haze(url(cur().art));
 };
 const retheme = () => {
   let a = cur()?.art;
@@ -1085,11 +1185,12 @@ const makeMids = async () => {
   midOn = false; if (n) { document.querySelectorAll('img[data-m]').forEach(i => { const u = url(i.dataset.m, 'm'); if (u && i.src !== u) i.src = u; }); themed = ''; retheme(); }
 };
 const sweepArts = () => {
-  const used = new Set([...songs.values()].map(s => s.art).concat([...lists.values()].map(l => l.art), Object.values(PEOPLE).map(p => p.art)));
+  const used = new Set([...songs.values()].map(s => s.art).concat([...lists.values()].map(l => l.art), Object.values(PEOPLE).map(p => p.art), [CFG.pic]));
   for (const id of [...arts.keys()]) if (!used.has(id)) { arts.delete(id); del('arts', id).catch(() => {}); ['f', 't', 'm'].forEach(k => { const u = artURL.get(id + k); if (u) { artURL.delete(id + k); setTimeout(() => URL.revokeObjectURL(u), 3000); } }); }
 };
 
 /* ---------- reading tags: MP3 (ID3v2), M4A, FLAC ---------- */
+const yearOf = t => (String(t || '').match(/(?:^|\D)(1[89]\d\d|20\d\d)(?!\d)/) || [])[1] || '';
 const readTags = buf => {
   const u = new Uint8Array(buf), v = new DataView(buf), t = {};
   const str = (o, n) => String.fromCharCode(...u.subarray(o, o + n));
@@ -1102,7 +1203,7 @@ const readTags = buf => {
       if (u[5] & 128 && ver < 4) d = unsync(d);
       if (u[5] & 64 && ver > 2) p = ver === 4 ? ss(d, 0) : ((d[0] << 24 | d[1] << 16 | d[2] << 8 | d[3]) + 4);
       const text = (b, many) => (b[0] === 1 ? dec(b[1] === 254 ? 'utf-16be' : 'utf-16le', b.subarray(b[1] >= 254 ? 3 : 1), many) : dec(['windows-1252', '', 'utf-16be', 'utf-8'][b[0]] || 'utf-8', b.subarray(1), many)).replace(/\ufeff/g, '');
-      const names = { TIT2: 'title', TT2: 'title', TPE1: 'artist', TP1: 'artist', TPE2: 'albumArtist', TP2: 'albumArtist', TALB: 'album', TAL: 'album', TRCK: 'track', TRK: 'track', TPOS: 'disc', TPA: 'disc', TCON: 'genre', TCO: 'genre', TCOM: 'composer', TCM: 'composer', TEXT: 'lyricist', TXT: 'lyricist' };
+      const names = { TIT2: 'title', TT2: 'title', TPE1: 'artist', TP1: 'artist', TPE2: 'albumArtist', TP2: 'albumArtist', TALB: 'album', TAL: 'album', TRCK: 'track', TRK: 'track', TPOS: 'disc', TPA: 'disc', TCON: 'genre', TCO: 'genre', TCOM: 'composer', TCM: 'composer', TEXT: 'lyricist', TXT: 'lyricist', TYER: 'year', TYE: 'year', TDRC: 'year', TDRL: 'year2', TDOR: 'year0', TORY: 'year0' };
       const h = ver === 2 ? 6 : 10, il = ver === 2 ? 3 : 4;
       while (p + h < d.length && d[p]) {
         const id = String.fromCharCode(...d.subarray(p, p + il));
@@ -1122,7 +1223,7 @@ const readTags = buf => {
       }
     } else if (str(4, 4) === 'ftyp') {
       const kids = (a, z, f) => { while (a + 8 <= z) { let n = v.getUint32(a), h = 8; if (n === 1) { n = Number(v.getBigUint64(a + 8)); h = 16; } if (!n) n = z - a; if (n < 8) break; f(str(a + 4, 4), a + h, Math.min(a + n, z)); a += n; } };
-      const names = { '\xa9nam': 'title', '\xa9ART': 'artist', '\xa9alb': 'album', aART: 'albumArtist', '\xa9gen': 'genre', '\xa9wrt': 'composer' };
+      const names = { '\xa9nam': 'title', '\xa9ART': 'artist', '\xa9alb': 'album', aART: 'albumArtist', '\xa9gen': 'genre', '\xa9wrt': 'composer', '\xa9day': 'year' };
       const walk = (a, z) => kids(a, z, (k, s, e) => {
         if (k === 'moov' || k === 'udta' || k === 'ilst') walk(s, e);
         else if (k === 'meta') walk(s + 4, e);
@@ -1139,7 +1240,7 @@ const readTags = buf => {
         last = !!(u[p] & 128); const k = u[p] & 127, n = u[p + 1] << 16 | u[p + 2] << 8 | u[p + 3]; p += 4;
         if (k === 4) {
           let q = p + 4 + v.getUint32(p, true); const c = v.getUint32(q, true); q += 4;
-          for (let i = 0; i < c; i++) { const l = v.getUint32(q, true), s = dec('utf-8', u.subarray(q + 4, q + 4 + l)), e = s.indexOf('='); const f = { TITLE: 'title', ARTIST: 'artist', ALBUM: 'album', ALBUMARTIST: 'albumArtist', TRACKNUMBER: 'track', DISCNUMBER: 'disc', GENRE: 'genre', COMPOSER: 'composer', LYRICIST: 'lyricist' }[s.slice(0, e).toUpperCase()]; if (f) t[f] = t[f] == null ? s.slice(e + 1) : NAMES[f] ? t[f] + ', ' + s.slice(e + 1) : t[f]; q += 4 + l; }
+          for (let i = 0; i < c; i++) { const l = v.getUint32(q, true), s = dec('utf-8', u.subarray(q + 4, q + 4 + l)), e = s.indexOf('='); const f = { TITLE: 'title', ARTIST: 'artist', ALBUM: 'album', ALBUMARTIST: 'albumArtist', TRACKNUMBER: 'track', DISCNUMBER: 'disc', GENRE: 'genre', COMPOSER: 'composer', LYRICIST: 'lyricist', DATE: 'year', YEAR: 'year', ORIGINALDATE: 'year0', ORIGINALYEAR: 'year0' }[s.slice(0, e).toUpperCase()]; if (f) t[f] = t[f] == null ? s.slice(e + 1) : NAMES[f] ? t[f] + ', ' + s.slice(e + 1) : t[f]; q += 4 + l; }
         } else if (k === 6 && !t.pic) { let q = p + 4; q += 4 + v.getUint32(q); q += 4 + v.getUint32(q) + 16; t.pic = new Blob([u.slice(q + 4, q + 4 + v.getUint32(q))]); }
         p += n;
       }
@@ -1194,15 +1295,16 @@ const probe = blob => new Promise((res, rej) => {
 const ID3G = 'Blues,Classic Rock,Country,Dance,Disco,Funk,Grunge,Hip-Hop,Jazz,Metal,New Age,Oldies,Other,Pop,R&B,Rap,Reggae,Rock,Techno,Industrial,Alternative,Ska,Death Metal,Pranks,Soundtrack,Euro-Techno,Ambient,Trip-Hop,Vocal,Jazz+Funk,Fusion,Trance,Classical,Instrumental'.split(',');
 const cleanGenre = g => { g = String(g || '').trim(); const m = g.match(/^\(?(\d+)\)?\s*(.*)$/); if (m) g = m[2] || ID3G[+m[1]] || ''; return /^(other|unknown|genre)$/i.test(g) ? '' : g; };
 const artFor = new Map();
+let lastDup = '';
 const addSong = async (name, buf, type, preset) => {
   const ext = (name.match(/\.(\w+)$/) || [])[1]?.toLowerCase();
   if (!buf.byteLength) throw new Error('empty');
   const mime = sniff(buf) || MIME[ext] || type || 'audio/mpeg', blob = new Blob([buf], { type: mime });
   const t = preset || readTags(buf);
   const base = tidy(name.replace(/\.\w+$/, '').replace(/^\d{1,3}[\s._-]+(?=\D)/, ''), t.artist), cut = t.artist ? [base] : base.split(' - ');
-  const s = { id: uid(), title: t.title || (cut.length > 1 ? cut.slice(1).join(' - ') : base) || 'Untitled', artist: t.artist || (cut.length > 1 ? cut[0] : ''), album: t.album || '', albumArtist: t.albumArtist || '', track: parseInt(t.track) || 0, disc: parseInt(t.disc) || 0, genre: cleanGenre(t.genre), composer: t.composer || '', lyricist: t.lyricist || '', file: name, size: buf.byteLength, added: Date.now(), fav: false, demo: !!preset };
+  const s = { id: uid(), title: t.title || (cut.length > 1 ? cut.slice(1).join(' - ') : base) || 'Untitled', artist: t.artist || (cut.length > 1 ? cut[0] : ''), album: t.album || '', albumArtist: t.albumArtist || '', track: parseInt(t.track) || 0, disc: parseInt(t.disc) || 0, genre: cleanGenre(t.genre), composer: t.composer || '', lyricist: t.lyricist || '', year: yearOf(t.year0) || yearOf(t.year) || yearOf(t.year2), file: name, size: buf.byteLength, added: Date.now(), fav: false, demo: !!preset };
   if (!preset) autoTidy(s); const plain = strict(tidy(s.title, s.artist));
-  for (const o of songs.values()) if (o.size === s.size && (o.file === name || strict(tidy(o.title, o.artist)) === plain)) return 'dup';
+  for (const o of songs.values()) if (o.size === s.size && (o.file === name || strict(tidy(o.title, o.artist)) === plain)) { lastDup = o.id; return 'dup'; }
   try { s.dur = await probe(blob); }
   catch { // the phone's player says no: see whether its decoder can still read the file, and if so convert it when played
     if (mime === 'audio/mp4' && locked(buf)) throw new Error('locked');
@@ -1234,24 +1336,31 @@ const catchUp = async () => {
 };
 let busy = false;
 const alone = fn => async (...a) => { if (busy) return toast('Still adding songs. Try again in a moment'); busy = true; try { return await fn(...a); } finally { busy = false; } };
-const importFiles = alone(async files => {
+// Songs from one film often name a different singer each and no album artist. Added together, they are still one album.
+const oneAlbum = async ids => {
+  const m = new Map(); for (const i of ids) { const s = songs.get(i); if (!s?.album || s.albumArtist) continue; const k = s.album.trim().toLowerCase(); (m.get(k) || m.set(k, []).get(k)).push(s); }
+  for (const [k, l] of m) { if (new Set(l.map(s => albumKey(s))).size < 2) continue; const old = [...songs.values()].find(s => s.albumArtist && !ids.includes(s.id) && s.album.trim().toLowerCase() === k), c = l.map(s => split(s.composer)[0] || ''), by = old?.albumArtist || (c[0] && c.every(x => x === c[0]) ? c[0] : 'Various artists'); for (const s of l) { s.albumArtist = by; await put('songs', s); } }
+};
+let into = null;
+const importFiles = alone(async (files, to) => {
   const packs = files.filter(f => /\.isai$/i.test(f.name)), plays = files.filter(f => PLAYFILE.test(f.name)); files = files.filter(f => !packs.includes(f) && !plays.includes(f) && !/^\./.test(f.name) && (/^audio\//.test(f.type) || AUDIO.test(f.name)));
   const extra = async () => { for (const f of packs) await openPack(f); if (plays.length) await readLists(plays); }; if (!files.length) { if (packs.length || plays.length) return extra(); return toast('No songs found there'); }
-  let ok = 0, dup = 0; const bad = [], fresh = []; let full = false;
+  let ok = 0, dup = 0; const bad = [], fresh = [], here = []; let full = false;
   for (let i = 0; i < files.length; i++) {
     toast(T('Adding {0} of {1}', i + 1, files.length), true, (i + 1) / files.length);
-    try { const r = await addSong(files[i].name, await files[i].arrayBuffer(), files[i].type); if (r === 'dup') dup++; else { ok++; fresh.push(r); } }
+    try { const r = await addSong(files[i].name, await files[i].arrayBuffer(), files[i].type); if (r === 'dup') { if (to && lastDup) here.push(lastDup); else dup++; } else { ok++; fresh.push(r); } }
     catch (e) { if (/quota/i.test(e.name + e.message)) { full = true; break; } bad.push([files[i].name, e.message === 'locked' ? T('is copy-protected') : e.message === 'empty' || /NotReadable|NotFound/.test(e.name) ? T('hasn’t finished downloading. Open it once in Files, then try again') : T('is a type this device can’t play')]); }
     if (i % 25 === 24) render(); if (i % 8 === 7) await new Promise(r => setTimeout(r, 0));
   }
   navigator.storage?.persist?.().catch(() => {});
+  await oneAlbum(fresh); if (to && (fresh.length || here.length)) { await joinAlbum(to, [...fresh, ...here], bad.length ? `${T('{0} files couldn’t be added', bad.length)}. ${bad[0][0]} ${bad[0][1]}` : full ? T('This device is out of space for the rest') : ''); return extra(); }
   render();
   const m = [ok ? T('{0} added', count(ok, 'song')) : T('No new songs added')];
   if (dup) m.push(T('{0} already here', count(dup, 'song')));
   if (bad.length) m.push(bad.length === 1 ? `${bad[0][0]} ${bad[0][1]}` : `${T('{0} files couldn’t be added', bad.length)}. ${bad[0][0]} ${bad[0][1]}`);
   if (full) m.push(T('This device is out of space for the rest'));
   toast(m.join('. '));
-  await extra(); if (fresh.length && fresh.length <= 80 && !packs.length && !plays.length) albumEdit(fresh, true);
+  await extra(); if (fresh.length && fresh.length <= 80 && !packs.length && !plays.length) { newIds.push(...fresh); albumEdit(fresh, true); }
 });
 const DEMO = [['Night swim', 'Paper Harbour', 'Low tide', 'c', 0, 57], ['Ferry song', 'Paper Harbour', 'Low tide', 'c', 0, 52], ['Basement light', 'Moth Assembly', 'Greenhouse', 'b', 1, 55], ['Orchard road', 'Delia Voss', 'Long way round', 'e', 2, 60], ['Hallway demo', 'Kitchen Tapes', 'Hallway demo', 'k', 3, 50], ['Glass elevator', 'Moth Assembly', 'Slow lift', 'h', 4, 53], ['Tin roof', 'Delia Voss', 'Weather report', 'm', 0, 58]];
 const synth = (root, k) => {
@@ -1436,7 +1545,7 @@ const sorted = () => sortBy(P.sort), sortBy = memo(by => { const a = [...songs.v
 const albums = memo(() => {
   const m = new Map();
   for (const s of songs.values()) { const k = s.album ? albumKey(s) : 's:' + s.id; (m.get(k) || m.set(k, []).get(k)).push(s); }
-  return [...m].map(([key, l]) => { l.sort((a, b) => a.disc - b.disc || a.track - b.track || a.added - b.added); const f = l[0], same = l.every(s => s.artist === f.artist); return { key, name: f.album || f.title, by: f.albumArtist || (same ? f.artist : T('Various artists')), art: f.art, ids: l.map(s => s.id) }; }).sort((a, b) => cmp(a.name, b.name));
+  return [...m].map(([key, l]) => { l.sort((a, b) => a.disc - b.disc || a.track - b.track || a.added - b.added); const f = l[0], same = l.every(s => s.artist === f.artist); return { key, name: f.album || f.title, by: (f.albumArtist && !VAR.test(f.albumArtist) ? f.albumArtist : '') || (same && !f.albumArtist ? f.artist : T('Various artists')), art: f.art, ids: l.map(s => s.id) }; }).sort((a, b) => cmp(a.name, b.name));
 });
 const playlists = () => {
   const has = i => songs.has(i), fav = [...songs.values()].filter(s => s.fav).sort((a, b) => cmp(a.title, b.title)).map(s => s.id);
@@ -1467,7 +1576,7 @@ const songsView = () => {
   g.hidden = !gs.length; g.innerHTML = [{ name: '' }, ...gs].map(x => `<button data-a="genre" data-g="${esc(x.name)}" aria-pressed="${x.name === genre}">${esc(T(x.name || 'All'))}</button>`).join(''); g.scrollLeft = left;
   const q = $('#q').value.trim().toLowerCase(), l = sorted().filter(s => (!genre || split(s.genre).includes(genre)) && (!q || (s.title + ' ' + s.artist + ' ' + s.album + ' ' + (s.genre || '') + ' ' + (s.composer || '') + ' ' + (s.lyricist || '')).toLowerCase().includes(q)));
   shown = l.map(s => s.id); drawList(); tidyBtn();
-  $('#foot').textContent = l.length ? count(l.length, 'song') : T('No songs match that search.'); letters2(P.sort === 'recent' ? [] : l.map(s => P.sort === 'artist' ? s.artist : s.title), 'v', i => { const v = $('#list'), m = $('#main'); m.scrollTop += v.getBoundingClientRect().top - m.getBoundingClientRect().top + i * ROWH - 90; });
+  $('#foot').classList.remove('af'); $('#foot').textContent = l.length ? count(l.length, 'song') : T('No songs match that search.'); letters2(P.sort === 'recent' ? [] : l.map(s => P.sort === 'artist' ? s.artist : s.title), 'v', i => { const v = $('#list'), m = $('#main'); m.scrollTop += v.getBoundingClientRect().top - m.getBoundingClientRect().top + i * ROWH - 90; });
 };
 const cover = p => p.custom || P.tab === 'albums' || new Set(p.ids.slice(0, 4).map(i => songs.get(i)?.art)).size < 4 ? (p.art ? `<img alt="" src="${url(p.art, 'm')}" data-m="${p.art}" decoding="async">` : `<span class="none">${ico('queue')}</span>`) : `<span class="mos">${p.ids.slice(0, 4).map(i => `<img alt="" src="${url(songs.get(i).art)}">`).join('')}</span>`;
 let at = 0, detailT;            // at = deck position in covers: 2 is the third cover, 2.5 is halfway to the fourth
@@ -1493,7 +1602,20 @@ const layout = now => {
   }
 };
 // The rims catch the light differently, and the colors behind slide, as covers and lists move.
-let slid = 0; const sway = () => { slid = 0; const y = $('#main').scrollTop; if (!CFG.lite) $('#bgc').style.transform = `translate3d(${(Math.sin(at * .5) * 5).toFixed(2)}%,${(-Math.min(y, 1400) * .004).toFixed(2)}%,0)`; const g = (125 + at * 26 + y * .22).toFixed(0) + 'deg'; document.querySelectorAll('header .glass,#tools .glass,#acts .glass,#mini,nav').forEach(x => x.style.setProperty('--ang', g)); };
+let slid = 0; const sway = () => { slid = 0; const y = $('#main').scrollTop; if (!CFG.lite) $('#bgc').style.transform = `translate3d(${(Math.sin(at * .5) * 5).toFixed(2)}%,${(-Math.min(y, 1400) * .004).toFixed(2)}%,0)`; light(y); };
+// One light for all glass. It stands at the upper left and swings a little as you scroll, drag the player or tilt the phone.
+let tip = 0, litAt = null; const light = (y = $('#main').scrollTop) => {
+  if (CFG.glass !== 'clear' || CFG.lite) return; const up = npOpen || npMoving, still = calm.matches, a = 4 * Math.round(clamp(-45 + (still ? 0 : (up ? Math.sin(G.y / 240) : Math.sin(y / 260 + at * .6)) * 55) + tip, -150, 60) / 4); const key = a + (up ? 'p' : 'm') + P.tab; if (key === litAt) return; litAt = key;
+  const lx = (-Math.sin(a * Math.PI / 180)).toFixed(2), ly = Math.cos(a * Math.PI / 180).toFixed(2);
+  for (const x of up ? [$('#rim')] : document.querySelectorAll('header .glass,#tools .glass,#acts .glass,.hbar,#mini,nav')) { if (!x) continue; x.style.setProperty('--la', a + 'deg'); x.style.setProperty('--lx', lx); x.style.setProperty('--ly', ly); }
+};
+let tipT = 0; const onLean = e => { const g = e.gamma, b = e.beta; if (g == null || calm.matches) return; const to = clamp((innerWidth > innerHeight ? b : g) * 1.3, -60, 60); tip += (to - tip) * .2; if (!tipT) tipT = requestAnimationFrame(() => { tipT = 0; light(); }); };
+const leanOff = () => { removeEventListener('deviceorientation', onLean); tip = 0; litAt = null; light(); };
+const leanOn = async ask => {      // iPhone asks about motion once per opening, and only answers after a tap
+  const D = window.DeviceOrientationEvent; removeEventListener('deviceorientation', onLean); if (!D) return false;
+  if (D.requestPermission) { let a = ''; try { a = await D.requestPermission(); } catch { a = 'later'; } if (a === 'later' && !ask) return null; if (a !== 'granted') return false; }
+  if (CFG.tilt) addEventListener('deviceorientation', onLean); return true;
+};
 const swaySoon = () => { slid ||= requestAnimationFrame(sway); };
 let blobAt = -1;
 const moveBlob = () => {
@@ -1543,11 +1665,11 @@ const detail = () => {
   const who = P.tab === 'albums' ? albumPeople(c.ids) : []; $('#ppl').hidden = !who.length; $('#ppl').innerHTML = who.length ? `<h2>${T('People on this album')}</h2><div class="pps">${pplRow(who)}</div>` : '';
   $('#info h2').textContent = c.name;
   const len = c.ids.reduce((t, i) => t + (songs.get(i)?.dur || 0), 0), mins = Math.max(1, Math.round(len / 60));
-  $('#info p').textContent = (P.tab === 'albums' && c.by ? c.by + ', ' : '') + count(c.ids.length, 'song') + (len ? ', ' + T('{0} min', mins) : '') + (P.tab === 'albums' && songs.get(c.ids[0])?.genre && c.ids.every(i => songs.get(i).genre === songs.get(c.ids[0]).genre) ? ', ' + T(songs.get(c.ids[0]).genre) : '');
+  const yr = P.tab === 'albums' && songs.get(c.ids[0])?.year, y1 = yr && c.ids.every(i => songs.get(i).year === yr) ? yr : ''; $('#info p').textContent = (P.tab === 'albums' && c.by ? c.by + ', ' : '') + (y1 ? y1 + ', ' : '') + count(c.ids.length, 'song') + (len ? ', ' + T('{0} min', mins) : '') + (P.tab === 'albums' && songs.get(c.ids[0])?.genre && c.ids.every(i => songs.get(i).genre === songs.get(c.ids[0]).genre) ? ', ' + T(songs.get(c.ids[0]).genre) : '');
   const e = c.ids.length ? '' : 'hidden';
   $('#acts').innerHTML = loc(`<button class="pill solid" data-a="cplay" ${e}>${ico('play', 1)}Play</button><button class="pill glass" data-a="cshuf" ${e}>${ico('shuf')}Shuffle</button>${c.own ? `<button class="${c.ids.length ? 'ib' : 'pill'} glass" data-a="cadd" aria-label="${esc(T('Add songs to {0}', c.name))}">${ico('plus')}${c.ids.length ? '' : 'Add songs'}</button>` : ''}${c.key === 'fav' ? '' : `<button class="ib glass" data-a="cmenu" aria-label="${esc(T('Options for {0}', c.name))}">${ico('dots')}</button>`}`);
-  $('#foot').innerHTML = !c.ids.length ? T(c.key === 'fav' ? 'Tap the heart on a playing song to keep it here.' : 'Nothing in this playlist yet.') : editing ? `<button class="pill solid" data-a="done">${T('Done')}</button>` : '';
-  shown = c.ids.slice(); drawList();
+  $('#foot').innerHTML = !c.ids.length ? T(c.key === 'fav' ? 'Tap the heart on a playing song to keep it here.' : 'Nothing in this playlist yet.') : editing ? `<button class="pill solid" data-a="done">${T('Done')}</button>` : isAlbum(c) ? `<button class="pill glass addto" data-a="aadd">${ico('plus')}${T('Add songs to this album')}</button>` : '';
+  shown = c.ids.slice(); drawList(); $('#foot').classList.toggle('af', !!$('#foot .addto')); aboutUI(c);
 };
 const spot = {};
 const deckView = key => {
@@ -1611,7 +1733,7 @@ const render = key => {
   const none = !songs.size, home = P.tab === 'home', deck = P.tab === 'albums' || P.tab === 'lists', pg = pages[pages.length - 1], tiles = deck && CFG.layout === 'tiles';
   if (key && tiles && !pg) { pages = [{ kind: 'item', key, top: 0 }]; return render(); }
   if (pg && none) { pages = []; return render(); }
-  document.body.classList.toggle('athome', home && !pg); if (home && !pg) greetUI(); else { $('#ttl').textContent = pg ? '' : T({ home: '', albums: 'Albums', songs: 'Songs', lists: 'Playlists' }[P.tab]); $('#ttl').removeAttribute('aria-label'); }
+  document.body.classList.toggle('athome', home && !pg); moreUI(); if (home && !pg) greetUI(); else { $('#ttl').textContent = pg ? '' : T({ home: '', albums: 'Albums', songs: 'Songs', lists: 'Playlists' }[P.tab]); $('#ttl').removeAttribute('aria-label'); }
   document.querySelectorAll('nav button').forEach(b => b.dataset.t === P.tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   const addB = $('#addb'), net = home && isOnline() && !pg; addB.dataset.a = P.tab === 'lists' ? 'newlist' : 'add'; addB.setAttribute('aria-label', T(P.tab === 'lists' ? 'New playlist' : 'Add songs'));
   moveBlob(); hush2('#bk', !pg); hush2('#net', !home || !!pg); hush2('#lay', !deck || none || !!pg); $('#lay').innerHTML = ico(tiles ? 'deckI' : 'tilesI'); $('#lay').setAttribute('aria-label', T(tiles ? 'Show as a deck' : 'Show as tiles')); addB.hidden = none && !net || !!pg; addB.classList.toggle('gone', net); netUI();
@@ -1623,7 +1745,7 @@ const render = key => {
   fitTitle(); nowUI(); visGo();
 };
 const emptyUI = () => { $('#e1').textContent = T('Your music, kept with you'); $('#e-l').innerHTML = Object.entries(LANGS).map(([k, l]) => `<button data-a="lang" data-l="${k}" lang="${k}" aria-pressed="${k === lang}">${l[0]}</button>`).join(''); const i = $('#e-n'); $('#e-nf').hidden = !!CFG.name && document.activeElement !== i; if (document.activeElement !== i) i.value = CFG.name; };
-$('#e-n').addEventListener('change', e => { CFG.name = e.target.value.trim(); CFG.asked = true; saveCFG(); greetUI(); emptyUI(); }); $('#e-n').addEventListener('keydown', e => e.key === 'Enter' && e.target.blur());
+$('#e-n').addEventListener('change', e => { CFG.name = e.target.value.trim(); CFG.asked = true; CFG.meAt = Date.now(); saveCFG(); greetUI(); moreUI(); emptyUI(); }); $('#e-n').addEventListener('keydown', e => e.key === 'Enter' && e.target.blur());
 
 /* ---------- home ---------- */
 // What you've played, kept on this phone: a count and a date on each song, and seconds listened per day.
@@ -1657,7 +1779,7 @@ const recents = () => {
   return [...a, ...p].filter(x => x.last).sort((x, y) => y.last - x.last).slice(0, 12);
 };
 let hmix = [], disc = [], discAt = 0, heroSeen = true;
-const hi = () => { const h = new Date().getHours(), ta = lang === 'ta' || CFG.greet === 'ta' || (CFG.greet === 'mix' && CFG.opens % 2 && lang === 'en'); return ta ? (h < 5 ? 'இரவு வணக்கம்' : h < 12 ? 'காலை வணக்கம்' : h < 16 ? 'வணக்கம்' : h < 20 ? 'மாலை வணக்கம்' : 'இரவு வணக்கம்') : T(h < 5 ? 'Up late' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'); };
+const hi = () => { const h = new Date().getHours(), ta = lang === 'ta'; return ta ? (h < 5 ? 'இரவு வணக்கம்' : h < 12 ? 'காலை வணக்கம்' : h < 16 ? 'வணக்கம்' : h < 20 ? 'மாலை வணக்கம்' : 'இரவு வணக்கம்') : T(h < 5 ? 'Up late' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'); };
 const letters = t => { let a; try { a = [...new Intl.Segmenter().segment(t)].map(x => x.segment); } catch { a = [...t]; } return a.map((c, i) => c === ' ' ? ' ' : `<i style="--i:${i}">${esc(c)}</i>`).join(''); };
 const greetUI = () => { const t = $('#ttl'); t.innerHTML = `<small>${esc(hi())}</small><span class="who">${letters(CFG.name || 'Isai')}</span>`; t.setAttribute('aria-label', `${hi()}, ${CFG.name || 'Isai'}`); const w = t.querySelector('.who'); let z = 40; w.style.fontSize = z + 'px'; while (w.scrollWidth > t.clientWidth && z > 22) w.style.fontSize = (z -= 2) + 'px'; };
 const waveName = () => { const w = $('#ttl .who'); if (!w) return; w.classList.remove('wave'); void w.offsetWidth; w.classList.add('wave'); };
@@ -1829,8 +1951,34 @@ const soften = (o, R, passes, sat) => {
 const haze = async u => {
   const lit = isLight(), key = u + lit; if (hazeOf === key) return; hazeOf = key; const im = new Image(); im.src = u; try { await im.decode(); } catch { return; } if (hazeOf !== key) return;
   const n = 96, x = $('#haze').getContext('2d', { willReadFrequently: true }), y = $('#refl').getContext('2d', { willReadFrequently: true }), z = Math.min(im.naturalWidth, im.naturalHeight); x.imageSmoothingQuality = 'high'; x.drawImage(im, (im.naturalWidth - z) / 2, (im.naturalHeight - z) / 2, z, z, 0, 0, n, n);
-  const px = x.getImageData(0, 0, n, n), two = new ImageData(new Uint8ClampedArray(px.data), n, n); x.putImageData(soften(px, 7, 6, 1.3), 0, 0); y.putImageData(soften(two, 2, 4, 1.35), 0, 0);
-  y.fillStyle = lit ? 'rgba(255,255,255,.34)' : 'rgba(8,8,12,.42)'; y.fillRect(0, 0, n, n);      // so the words over it always read
+  const px = x.getImageData(0, 0, n, n), two = new ImageData(new Uint8ClampedArray(px.data), n, n); x.putImageData(soften(px, 7, 6, 1.3), 0, 0); const flat = canvasOf(n); flat.getContext('2d').putImageData(soften(two, 2, 4, 1.35), 0, 0); y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, n, n); y.save(); y.translate(0, n); y.scale(1, -1); y.drawImage(flat, 0, 0); y.restore();
+  y.fillStyle = lit ? 'rgba(255,255,255,.34)' : 'rgba(8,8,12,.42)'; y.fillRect(0, 0, n, n); y.globalCompositeOperation = 'destination-in';
+  for (const [w, h, st] of [[0, n, [[0, .72], [.16, .5], [.5, .26], [.9, 0]]], [n, 0, [[0, 0], [.1, 1], [.9, 1], [1, 0]]]]) { const q = y.createLinearGradient(0, 0, w, h); for (const [p, a] of st) q.addColorStop(p, `rgba(0,0,0,${a})`); y.fillStyle = q; y.fillRect(0, 0, n, n); }      // so the words over it always read
+  lens();
+};
+let lensOf = '', lensT = 0; const lens = () => { clearTimeout(lensT); lensT = setTimeout(bend, 30); };
+const bend = () => {
+  const sh = $('#sheet'), box = $('#lens'), cv = $('#cov'), n = NP.n, c = G.c; if (CFG.glass !== 'clear' || CFG.lite || !cur() || !c || n.classList.contains('wide') || n.classList.contains('vis') || !cv.complete || !cv.naturalWidth) return; if (npMoving) return lens();
+  const w = sh.offsetWidth, h = sh.offsetHeight, X = sh.offsetLeft, Y = sh.offsetTop, lit = isLight(), key = [hazeOf, cv.src, w, h, X, Y, c.y, c.z, themed].join(); if (key === lensOf || !w || !h) return; lensOf = key;
+  const S = Math.min(2, devicePixelRatio || 1), W = Math.round(w * S), H = Math.round(h * S), M = 34, a = document.createElement('canvas'); a.width = Math.round((w + M * 2) * S); a.height = Math.round((h + M * 2) * S); const g = a.getContext('2d', { willReadFrequently: true });
+  const base = getComputedStyle(document.documentElement).getPropertyValue('--bg'), art = $('#art'), hz = $('#haze'), aw = art.clientWidth, ah = art.clientHeight;
+  const put = (id, mirror) => {
+    g.setTransform(S, 0, 0, S, (M - X) * S, (M - Y) * S); g.globalAlpha = 1; g.fillStyle = base; g.fillRect(X - M, Y - M, w + M * 2, h + M * 2); for (const q of $('#wash').querySelectorAll('canvas')) if (getComputedStyle(q).opacity > 0) g.drawImage(q, 0, 0, innerWidth, innerHeight);
+    { const t = document.createElement('canvas'), z = .25; t.width = aw * z; t.height = ah * z; const q = t.getContext('2d'), s = Math.max(aw, ah) * 1.24; q.scale(z, z); q.drawImage(hz, aw / 2 - s / 2, ah / 2 - s / 2, s, s); q.globalCompositeOperation = 'destination-in'; const f = q.createLinearGradient(0, ah * .8, 0, ah); f.addColorStop(0, '#000'); f.addColorStop(1, 'transparent'); q.fillStyle = f; q.fillRect(0, 0, aw, ah); g.globalAlpha = .6; g.drawImage(t, 0, 0, aw, ah); g.globalAlpha = 1; }
+    if (mirror) { const t = canvasOf(Math.min(720, Math.round(c.z * S))), q = t.getContext('2d'), z = t.width, m = Math.min(cv.naturalWidth, cv.naturalHeight); q.imageSmoothingQuality = 'high'; q.translate(0, z); q.scale(1, -1); q.drawImage(cv, (cv.naturalWidth - m) / 2, (cv.naturalHeight - m) / 2, m, m, 0, 0, z, z); q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'destination-in'; const f = q.createLinearGradient(0, 0, 0, z); f.addColorStop(0, 'rgba(0,0,0,.8)'); f.addColorStop(.45, 'rgba(0,0,0,.42)'); f.addColorStop(.92, 'rgba(0,0,0,0)'); q.fillStyle = f; q.fillRect(0, 0, z, z); g.save(); g.beginPath(); g.roundRect ? g.roundRect(c.x, c.y + c.z + 5, c.z, c.z, 20) : g.rect(c.x, c.y + c.z + 5, c.z, c.z); g.clip(); g.drawImage(t, c.x, c.y + c.z + 5, c.z, c.z); g.restore(); }
+    const s = g.getImageData(0, 0, a.width, a.height).data, aW = a.width, k = box.querySelector(id), q = (k.width = W, k.height = H, k.getContext('2d')), o = q.createImageData(W, H), d = o.data, B = 30 * S, R = 28 * S, hx = W / 2, hy = H / 2, off = M * S;
+    const at = (u, v, i) => { u = u < 0 ? 0 : u > aW - 2 ? aW - 2 : u; v = v < 0 ? 0 : v > a.height - 2 ? a.height - 2 : v; const p = u | 0, r = v | 0, f = u - p, e = v - r, z = (r * aW + p) * 4 + i, n = aW * 4; return (s[z] * (1 - f) + s[z + 4] * f) * (1 - e) + (s[z + n] * (1 - f) + s[z + n + 4] * f) * e; };
+    for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
+      const dx = Math.abs(i - hx) - (hx - R), dy = Math.abs(j - hy) - (hy - R), p = (j * W + i) * 4; let r0, r1, r2, t = 0;
+      const mx = dx > 0 ? dx : 0, my = dy > 0 ? dy : 0, e = R - Math.hypot(mx, my) - Math.min(Math.max(dx, dy), 0);
+      if (e < B) { t = Math.max(0, 1 - e / B); let nx = 0, ny = 0; if (mx || my) { const l = Math.hypot(mx, my); nx = mx / l * Math.sign(i - hx); ny = my / l * Math.sign(j - hy); } else if (dx > dy) nx = Math.sign(i - hx); else ny = Math.sign(j - hy); const z = t * t * t * 46 * S; r0 = at(off + i - nx * z * .9, off + j - ny * z * .9, 0); r1 = at(off + i - nx * z, off + j - ny * z, 1); r2 = at(off + i - nx * z * 1.1, off + j - ny * z * 1.1, 2); }
+      else { const z = ((j + off | 0) * aW + (i + off | 0)) * 4; r0 = s[z]; r1 = s[z + 1]; r2 = s[z + 2]; }
+      const l = r0 * .213 + r1 * .715 + r2 * .072, m = lit ? 164 + l * .357 + t * t * 8 : l * .3 + 6 + t * t * 14, u = lit ? .8 : .5;      // held to a range where the words on it always read
+      d[p] = m + (r0 - l) * u; d[p + 1] = m + (r1 - l) * u; d[p + 2] = m + (r2 - l) * u; d[p + 3] = 255;
+    }
+    q.putImageData(o, 0, 0);
+  };
+  put('#lz', false); put('#lm', true); sh.classList.add('bent');
 };
 let primeT = 0; const prime = () => { clearTimeout(primeT); primeT = setTimeout(() => { if (npMoving || npOpen || !cur()) return; fit(); if (CFG.vis && !deskOpen) { Vis.prime = true; visGo(); } }, 450); };       // have the next opening ready
 const qualUI = () => { $('#ql8').textContent = quality(cur()); };
@@ -1842,7 +1990,7 @@ const nowUI = () => {
   document.querySelectorAll('#list .row').forEach(r => r.classList.toggle('on', r.dataset.id === s?.id));
   if (s) {
     { const q = $('#mini img'), w = url(s.art); if (q.src !== w) q.src = w; } $('#mini b').textContent = s.title; $('#mini .sub').textContent = s.artist || T('Unknown artist');
-    const i = $('#cov'), u = url(s.art, true); haze(url(s.art)); if (i.src !== u) i.src = u; i.alt = T('Album art for {0}', s.title);
+    const i = $('#cov'), u = url(s.art, true); haze(url(s.art)); i.onload = lens; if (i.src !== u) i.src = u; i.alt = T('Album art for {0}', s.title);
     $('#np h2').textContent = s.title; whoUI(s); qualUI();
     const f = $('[data-a=npfav]'); f.innerHTML = ico('heart', s.fav); f.setAttribute('aria-pressed', s.fav);
   } else if (npOpen) showNP(false);
@@ -1856,8 +2004,8 @@ const G = { y: 0, x: 0, c: null, m: null };        // y: how far down the pane i
 const fit = () => { whoFit();
   const a = $('#art'), sh = $('#sheet'), c = $('#cov').style; G.top = sh.offsetTop; const wide = matchMedia('(orientation:landscape) and (max-height:500px)').matches || matchMedia('(min-width:900px) and (min-height:520px)').matches; NP.n.classList.toggle('wide', wide);
   a.style.height = $('#sky').style.height = sh.offsetTop + 100 + 'px';
-  const W = a.clientWidth, top = $('.top').offsetTop + 46 + 14, room = (wide ? a.clientHeight - 14 : sh.offsetTop - 16) - top, z = Math.max(80, Math.min(W - 40, room));
-  G.c = { x: (W - z) / 2, y: top + Math.max(0, (room - z) / 2), z }; c.width = c.height = z + 'px'; c.left = G.c.x + 'px'; c.top = G.c.y + 'px'; const f = $('#refl').style; f.width = f.height = z + 'px'; f.left = G.c.x + 'px'; f.top = G.c.y + z + 5 + 'px';
+  const W = a.clientWidth, top = $('.top').offsetTop + 46 + 14, room = (wide ? a.clientHeight - 14 : sh.offsetTop - 16) - top, z = Math.max(80, Math.min(W - 32, room));
+  G.c = { x: (W - z) / 2, y: top + Math.max(0, (room - z) / 2), z }; c.width = c.height = z + 'px'; c.left = G.c.x + 'px'; c.top = G.c.y + 'px'; const f = $('#refl').style; f.width = f.height = z + 'px'; f.left = G.c.x + 'px'; f.top = G.c.y + z + 5 + 'px'; lens();
 };
 document.fonts?.ready.then(() => npOpen && fit());
 let scrub = null, raf = 0, lastF = 0;
@@ -1871,25 +2019,27 @@ const drawSeek = () => {
 const wave = () => { cancelAnimationFrame(raf); if (calm.matches) return; const f = n => { if (!npOpen || audio.paused || document.hidden) return; if (n - lastF > 60 && !npMoving) { lastF = n; drawSeek(); } raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); };
 document.addEventListener('visibilitychange', () => !document.hidden && npOpen && wave());
 let npMoving = false, npRaf = 0, npV = 0;
-const NP = { n: $('#np'), sh: $('#shell'), dim: $('#dimr'), top: $('#np .top'), pan: $('#sheet'), cov: $('#cov'), nav: $('nav'), mini: $('#mini'), mg: null };
+const NP = { n: $('#np'), sh: $('#shell'), dim: $('#dimr'), top: $('#np .top'), pan: $('#sheet'), cov: $('#cov'), ref: $('#refl'), nav: $('nav'), mini: $('#mini'), mg: null };
+const reflX = x => { const f = NP.ref.style; f.transform = x ? `translateX(${x}px)` : ''; f.opacity = $('#lm').style.opacity = x ? clamp(1 - Math.abs(x) / 150, 0, 1) : ''; };
 const npDraw = () => {
   const { c, m, x } = G, t = Math.max(0, G.y), k = clamp(t / m.y, 0, 1), mix2 = (a, b) => a + (b - a) * k, px = (e, x, y, z) => { e.style.transform = `translate3d(${x.toFixed(2)}px,${y.toFixed(2)}px,0)${z ? ` scale(${z.toFixed(4)})` : ''}`; }, fade = (e, v) => { e.style.opacity = clamp(v, 0, 1).toFixed(3); };
-  px(NP.sh, m.x * k, t, mix2(1, m.w / innerWidth)); fade(NP.sh, (1 - k) / .28); fade(NP.dim, (1 - k) * (isLight() ? .22 : .45));
+  px(NP.sh, m.x * k, t, mix2(1, m.w / innerWidth)); fade(NP.sh, (1 - k) / .2); fade(NP.dim, (1 - k) * (isLight() ? .22 : .45));
   px(NP.top, 0, t); fade(NP.top, 1 - k * 5); px(NP.pan, 0, t); fade(NP.pan, 1.15 - k * 2.4);
-  const z = mix2(1, 48 / c.z), q = k * k * (3 - 2 * k), mid = c.x + c.z / 2; px(NP.cov, mid + (m.x + 33 - mid) * q - z * c.z / 2 - c.x + x, t + mix2(c.y, 9) - c.y, z); fade(NP.cov, Math.min(CFG.vis ? k * 5 : 1, (.97 - k) / .12));
-  if (NP.mg) { px(NP.mg, m.x, t); fade(NP.mg, (k - .74) / .2); } px(NP.nav, 0, (1 - k) * 110);
+  const h = clamp((k - .5) / .5, 0, 1), q = h * h * (3 - 2 * h), z = 1 + (48 / c.z - 1) * q, top = c.y + (G.slot - c.y) * q, mid = c.x + c.z / 2; px(NP.cov, mid + (m.x + G.sx - mid) * q - z * c.z / 2 - c.x + x, t + top - c.y, z); fade(NP.cov, CFG.vis ? k * 5 : 1); { const w = Math.round((20 - 6 * q) / z / 2) * 2; if (w !== G.r) { G.r = w; NP.cov.style.borderRadius = w + 'px'; } }
+  const rx = mid + (m.x + G.sx - mid) * q - z * c.z / 2 - c.x + x, ry = t + top + z * (c.z + 5) - c.y - c.z - 5; px(NP.ref, rx, ry, z); fade(NP.ref, CFG.vis ? 0 : 1 - k * 2.6);
+  light(); if (NP.mg) { px(NP.mg, m.x, t); fade(NP.mg, (k - .84) / .13); } px(NP.nav, 0, (1 - k) * 110);
 };
 let npAsk = 0; const npSoon = () => { npAsk ||= requestAnimationFrame(() => { npAsk = 0; if (npMoving) npDraw(); }); };       // once per screen refresh, however fast the finger reports
 const behind = on => { $('#dock').style.visibility = on ? '' : 'hidden'; };
 const npBegin = () => {
   if (npMoving) return; npMoving = true; behind(true); if (!G.c || G.top !== NP.pan.offsetTop) fit(); const d = $('#dock'), i = NP.mini, H = innerHeight;
-  G.m = cur() && i.offsetHeight ? { x: d.offsetLeft + i.offsetLeft, y: d.offsetTop + i.offsetTop, w: i.offsetWidth, h: i.offsetHeight } : { x: 12, y: H, w: innerWidth - 24, h: 66 };
-  NP.mg?.remove(); NP.mg = null; if (cur()) { const g = NP.mg = i.cloneNode(true); g.removeAttribute('id'); g.className = 'mini glass mg'; g.hidden = false; g.inert = true; g.style.width = G.m.w + 'px'; NP.n.append(g); }
+  G.m = cur() && i.offsetHeight ? { x: d.offsetLeft + i.offsetLeft, y: d.offsetTop + i.offsetTop, w: i.offsetWidth, h: i.offsetHeight } : { x: 16, y: H, w: innerWidth - 32, h: 66 };
+  { const a = i.querySelector('img'); G.slot = a && G.m.y < H ? a.offsetTop : 9; G.sx = a && G.m.y < H ? a.offsetLeft + a.offsetWidth / 2 : 33; G.r = 0; } NP.mg?.remove(); NP.mg = null; if (cur()) { const g = NP.mg = i.cloneNode(true); g.removeAttribute('id'); g.className = 'mini glass mg'; g.hidden = false; g.inert = true; g.style.width = G.m.w + 'px'; NP.n.append(g); }
   i.style.opacity = 0; NP.n.classList.add('moving');
 };
 const npEnd = () => {
-  npMoving = false; npV = 0; NP.n.classList.remove('moving'); NP.mg?.remove(); NP.mg = null; for (const e of [NP.sh, NP.dim, NP.top, NP.pan, NP.cov, NP.nav, NP.mini]) e.style.transform = e.style.opacity = '';
-  if (npOpen) { G.y = 0; behind(false); } else behind(true); retheme();
+  npMoving = false; npV = 0; NP.n.classList.remove('moving'); NP.mg?.remove(); NP.mg = null; for (const e of [NP.sh, NP.dim, NP.top, NP.pan, NP.cov, NP.ref, NP.nav, NP.mini]) e.style.transform = e.style.opacity = ''; NP.cov.style.borderRadius = '';
+  if (npOpen) { G.y = 0; behind(false); } else behind(true); litAt = null; light(); retheme();
 };
 // Let go of the pane: it carries on at the speed your finger had and settles, either open or as the mini player.
 const npGo = (open, v = 0) => {
@@ -1912,7 +2062,7 @@ addEventListener('resize', () => { if (npMoving) { cancelAnimationFrame(npRaf); 
   k.querySelector('input').addEventListener('input', e => { seekTo(e.target.value / 1000); drawSeek(); });
   // Drag the player down from anywhere on it, drag the mini player up, or swipe the cover sideways.
   const n = $('#np'), mini = $('#mini'); let d = null, eat = 0, xf = 0;
-  const tween = (from, to, ms, done) => { cancelAnimationFrame(xf); const t0 = performance.now(), f = now => { const q = clamp((now - t0) / ms, 0, 1); G.x = from + (to - from) * (1 - (1 - q) ** 3); if (!npMoving) $('#cov').style.transform = `translateX(${G.x}px) rotate(${G.x * .012}deg)`; if (q < 1) xf = requestAnimationFrame(f); else { if (to === 0 && !npMoving) $('#cov').style.transform = ''; done?.(); } }; if (calm.matches) { G.x = to; $('#cov').style.transform = ''; done?.(); } else xf = requestAnimationFrame(f); };
+  const tween = (from, to, ms, done) => { cancelAnimationFrame(xf); const t0 = performance.now(), f = now => { const q = clamp((now - t0) / ms, 0, 1); G.x = from + (to - from) * (1 - (1 - q) ** 3); if (!npMoving) { $('#cov').style.transform = `translateX(${G.x}px) rotate(${G.x * .012}deg)`; reflX(G.x); } if (q < 1) xf = requestAnimationFrame(f); else { if (to === 0 && !npMoving) { $('#cov').style.transform = ''; reflX(0); } done?.(); } }; if (calm.matches) { G.x = to; $('#cov').style.transform = ''; reflX(0); done?.(); } else xf = requestAnimationFrame(f); };
   const down = e => {
     if (d || e.button || e.target.closest('#seek') || $('#veil').classList.contains('open')) return; const up = e.currentTarget === mini; if (!up && !npOpen) return;
     if (!up && e.target.closest('#sheet') && innerWidth > innerHeight) return;
@@ -1927,7 +2077,7 @@ addEventListener('resize', () => { if (npMoving) { cancelAnimationFrame(npRaf); 
       else if (d.art && !d.up) { d.axis = 'x'; cancelAnimationFrame(xf); } else { d = null; return; }
       try { d.el.setPointerCapture(d.id); } catch {}
     }
-    if (d.axis === 'y') { G.y = clamp(d.from + e.clientY - d.y, 0, G.m.y + 30); npSoon(); } else { G.x = x; $('#cov').style.transform = `translateX(${x}px) rotate(${x * .012}deg)`; }
+    if (d.axis === 'y') { G.y = clamp(d.from + e.clientY - d.y, 0, G.m.y + 30); npSoon(); } else { G.x = x; $('#cov').style.transform = `translateX(${x}px) rotate(${x * .012}deg)`; reflX(x); }
   };
   const up = e => {
     if (!d || e.pointerId !== d.id) return; const q = d; d = null; if (!q.axis) return; eat = performance.now();
@@ -2249,11 +2399,11 @@ const suggest = (p, skip) => {
 const editInfo = ids => {
   if (ids.length > 1) return albumEdit(ids);
   const s = songs.get(ids[0]);
-  pop('Edit song', `<div id="ed">${field('Title', '', s.title, 'data-k="title"') + field('Singers', 'person', s.artist, 'data-k="artist"') + field('Composer', 'person', s.composer, 'data-k="composer"') + field('Lyricist', 'person', s.lyricist, 'data-k="lyricist"') + field('Album', 'album', s.album, 'data-k="album"') + field('Genre', 'genre', s.genre || '', 'data-k="genre"')}<p class="sub" style="margin:4px 8px 10px">Put a comma between names.</p>${quality(s, 1) ? `<p class="sub" id="edq" style="margin:0 8px 10px" data-raw>${quality(s, 1)}</p>` : ''}</div><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save</button></div>`, p => {
+  pop('Edit song', `<div id="ed">${field('Title', '', s.title, 'data-k="title"') + field('Singers', 'person', s.artist, 'data-k="artist"') + field('Composer', 'person', s.composer, 'data-k="composer"') + field('Lyricist', 'person', s.lyricist, 'data-k="lyricist"') + field('Album', 'album', s.album, 'data-k="album"') + field('Year', '', s.year || '', 'data-k="year" inputmode="numeric" maxlength="4"') + field('Genre', 'genre', s.genre || '', 'data-k="genre"')}<p class="sub" style="margin:4px 8px 10px">Put a comma between names.</p>${quality(s, 1) ? `<p class="sub" id="edq" style="margin:0 8px 10px" data-raw>${quality(s, 1)}</p>` : ''}</div><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save</button></div>`, p => {
     const box = p.querySelector('#ed'); suggest(box, new Set(ids));
     p.querySelector('#ok').onclick = async () => {
       const v = k => box.querySelector(`[data-k=${k}]`).value.trim(), was = s.artist, wasAlbum = s.album;
-      s.title = v('title') || s.title; s.artist = v('artist'); s.genre = v('genre'); s.composer = v('composer'); s.lyricist = v('lyricist'); s.ed = Date.now(); s.album = v('album'); if ((s.albumArtist || was) === was) s.albumArtist = s.artist;
+      s.title = v('title') || s.title; s.artist = v('artist'); s.genre = v('genre'); s.composer = v('composer'); s.lyricist = v('lyricist'); s.year = yearOf(v('year')); s.ed = Date.now(); s.album = v('album'); if ((s.albumArtist || was) === was) s.albumArtist = s.artist;
       if (s.album !== wasAlbum) { const mate = [...songs.values()].find(o => o !== s && o.album && o.album === s.album && (split(o.artist)[0] === split(s.artist)[0] || !s.albumArtist)); if (mate) s.albumArtist = mate.albumArtist || mate.artist; }
       await put('songs', s); shut(); render(P.tab === 'albums' ? albums().find(a => a.ids.includes(s.id))?.key : undefined); media(); toast('Saved');
     };
@@ -2346,21 +2496,21 @@ const albumEdit = (ids, fresh, draft) => {
   const all = l => l.every(x => x === l[0]) ? l[0] || '' : '';
   if (!draft) {
     const m = new Map(); for (const id of ids) { const s = songs.get(id); if (!s) continue; const k = fresh && s.album ? albumKey(s) : ''; (m.get(k) || m.set(k, []).get(k)).push(s); }
-    draft = [...m.values()].map(l => ({ ids: l.map(s => s.id), album: all(l.map(s => s.album)), by: all(l.map(s => s.albumArtist || s.artist)), genre: all(l.map(s => s.genre || '')), mixed: !all(l.map(s => s.genre || '')) && l.some(s => s.genre), comp: all(l.map(s => s.composer || '')), lyr: all(l.map(s => s.lyricist || '')), songs: l.map(s => ({ title: s.title, artist: s.artist, composer: s.composer || '', lyricist: s.lyricist || '', genre: s.genre || '' })) }));
+    draft = [...m.values()].map(l => ({ ids: l.map(s => s.id), album: all(l.map(s => s.album)), by: all(l.map(s => s.albumArtist || s.artist)), genre: all(l.map(s => s.genre || '')), mixed: !all(l.map(s => s.genre || '')) && l.some(s => s.genre), comp: all(l.map(s => s.composer || '')), lyr: all(l.map(s => s.lyricist || '')), year: all(l.map(s => s.year || '')), years: l.some(s => s.year), songs: l.map(s => ({ title: s.title, artist: s.artist, composer: s.composer || '', lyricist: s.lyricist || '', genre: s.genre || '' })) }));
   }
   const n = ids.length; let warned = false;
   pop(fresh ? T('Check {0}', count(n, 'new song')) : 'Edit album', `<div id="ed">${draft.map((g, gi) => `<section class="grp" data-g="${gi}">
 <div class="gh"><button class="ga" aria-label="Edit album art"><img alt="" src="${url(songs.get(g.ids[0]).art, true)}"><span>${ico('pen')}Edit art</span></button><div>${field('Album', 'album', g.album, `data-k="album" placeholder="${g.ids.length > 1 ? 'No album' : 'Single'}"`)}${field('Album artist', 'person', g.by, `data-k="by" placeholder="${g.songs.some(s => s.artist) && !g.by ? 'Various' : 'Artist name'}"`)}</div></div>
 <p class="sub" style="margin:2px 8px 8px">These fill in every song below. You can still change one song on its own.</p><div class="two">${field('Composer', 'person', g.comp, `data-k="comp" placeholder="${g.comp || !g.songs.some(s => s.composer) ? '' : 'Mixed'}"`)}${field('Lyricist', 'person', g.lyr, `data-k="lyr" placeholder="${g.lyr || !g.songs.some(s => s.lyricist) ? '' : 'Mixed'}"`)}</div>
-${field('Genre', 'genre', g.genre, `data-k="genre" placeholder="${g.mixed ? 'Mixed' : 'Film, Carnatic, Pop…'}"`)}
+<div class="two">${field('Year', '', g.year, `data-k="year" inputmode="numeric" maxlength="4" placeholder="${!g.year && g.years ? 'Mixed' : ''}"`)}${field('Genre', 'genre', g.genre, `data-k="genre" placeholder="${g.mixed ? 'Mixed' : 'Film, Carnatic, Pop…'}"`)}</div>
 <div class="chips tl"><button data-t="tidy">Tidy titles</button><button data-t="one">Same artist on all</button><button data-t="swap" aria-expanded="false">Find and replace</button><button data-t="undo" hidden>Undo</button></div>
 <div class="fr" hidden><input aria-label="Find in titles" placeholder="Find in titles"><input aria-label="Replace with" placeholder="Replace with"><button class="pill soft" data-t="go">Replace</button></div>
 <details ${n <= 24 || gi === 0 ? 'open' : ''}><summary>${count(g.ids.length, 'song')}</summary>${g.songs.map((s, i) => `<div class="sg" data-i="${i}"><b>${i + 1}</b><div>${field('Title', '', s.title, 'data-k="title"')}${field('Singers', 'person', s.artist, 'data-k="artist"')}${field('Genre', 'genre', s.genre, 'data-k="genre"')}<details class="mo"><summary>Composer and lyricist</summary>${field('Composer', 'person', s.composer, 'data-k="composer"')}${field('Lyricist', 'person', s.lyricist, 'data-k="lyricist"')}</details></div></div>`).join('')}</details></section>`).join('')}</div><div class="btns foot"><button class="pill soft" data-a="shut">${fresh ? 'Skip' : 'Cancel'}</button><button class="pill solid" id="ok">Save</button></div>`, p => {
-    const box = p.querySelector('#ed'); suggest(box, new Set(ids));
+    const box = p.querySelector('#ed'); suggest(box, new Set(ids)); if (fresh) onClose = () => setTimeout(lookNew, 500);
     const G = e => { const el = e.closest('.grp'); return [draft[+el.dataset.g], el]; }, inputs = (el, k) => [...el.querySelectorAll(`.sg [data-k=${k}]`)];
     const setSongs = (el, g, k, vals) => inputs(el, k).forEach((i, j) => { i.value = g.songs[j][k] = vals[j]; });
     box.addEventListener('input', e => {
-      const k = e.target.dataset.k; if (!k) return; const [g, el] = G(e.target), row = e.target.closest('.sg');
+      const k = e.target.dataset.k; if (!k) return; if (k === 'year') { const [g] = G(e.target); g.yset = g.year !== '' || g.yset; g.year = e.target.value; return; } const [g, el] = G(e.target), row = e.target.closest('.sg');
       if (row) g.songs[+row.dataset.i][k] = e.target.value;
       else {
         const to = { by: 'artist', comp: 'composer', lyr: 'lyricist', genre: 'genre' }[k], old = g[k]; g.was ??= g.songs.map(s => ({ ...s }));
@@ -2381,7 +2531,7 @@ ${field('Genre', 'genre', g.genre, `data-k="genre" placeholder="${g.mixed ? 'Mix
     p.querySelector('#ok').onclick = async () => {
       const w = [...box.querySelectorAll('.near .use')][0]; if (w && !warned) { warned = true; w.closest('details')?.setAttribute('open', ''); w.closest('.fld').scrollIntoView({ block: 'center' }); return toast('Check this spelling, or press Save again to keep it'); }
       const lib = known('person', ids.join()), gl = known('genre', ids.join()), al = known('album', ids.join());
-      for (const g of draft) { const num = g.album.trim() && g.ids.every(id => !songs.get(id)?.track); for (const [i, id] of g.ids.entries()) { const o = songs.get(id), d = g.songs[i]; if (!o) continue; o.title = d.title.trim() || o.title; o.artist = same(d.artist, lib); o.composer = same(d.composer, lib); o.lyricist = same(d.lyricist, lib); o.genre = same(d.genre, gl); o.ed = Date.now(); o.albumArtist = same(g.by, lib); if (g.album.trim() || !fresh || o.album) o.album = same(g.album, al); if (num && g.ids.length > 1) o.track = i + 1; await put('songs', o); } }
+      for (const g of draft) { const num = g.album.trim() && g.ids.every(id => !songs.get(id)?.track); for (const [i, id] of g.ids.entries()) { const o = songs.get(id), d = g.songs[i]; if (!o) continue; o.title = d.title.trim() || o.title; o.artist = same(d.artist, lib); o.composer = same(d.composer, lib); o.lyricist = same(d.lyricist, lib); o.genre = same(d.genre, gl); if (g.year.trim() || !g.years || g.yset) o.year = yearOf(g.year); o.ed = Date.now(); o.albumArtist = same(g.by, lib); if (g.album.trim() || !fresh || o.album) o.album = same(g.album, al); if (num && g.ids.length > 1) o.track = i + 1; await put('songs', o); } }
       shut(); render(P.tab === 'albums' ? albums().find(a => a.ids.includes(ids[0]))?.key : undefined); media(); toast('Saved');
     };
   });
@@ -2418,7 +2568,7 @@ const addTo = id => { const l = lists.get(id), a = sorted(); pop(T('Add to {0}',
 }); };
 const editArt = (ids, listId, done) => {
   const c0 = ids.length ? songs.get(ids[0]) : null, mates = !listId && ids.length === 1 && c0.album ? [...songs.values()].filter(s => s.album && albumKey(s) === albumKey(c0)).map(s => s.id) : [];
-  pop(listId ? 'Edit playlist cover' : 'Edit album art', `<canvas id="crop" width="640" height="640" role="img" aria-label="Cover preview, drag to move, pinch to zoom"></canvas><label class="zoom">Zoom<input id="zm" type="range" min="1" max="4" step=".01" value="1"></label><div class="btns"><button class="pill soft" id="ph">Photo</button><button class="pill soft" id="rt">Rotate</button><button class="pill soft" id="pt" aria-expanded="false">Design</button></div><div id="dz" hidden></div>${mates.length > 1 ? `<label class="chk"><input type="checkbox" id="mt" checked>${T('Use for all {0} songs on this album', mates.length)}</label>` : ''}<div class="btns"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save cover</button></div>`, async p => {
+  pop(listId ? 'Edit playlist cover' : 'Edit album art', `<canvas id="crop" width="640" height="640" role="img" aria-label="Cover preview, drag to move, pinch to zoom"></canvas><label class="zoom">Zoom<input id="zm" type="range" min="1" max="4" step=".01" value="1"></label><div class="btns${listId ? '' : ' four'}"><button class="pill soft" id="ph">Photo</button>${listId ? '' : '<button class="pill soft" id="ol" aria-expanded="false">Find online</button>'}<button class="pill soft" id="rt">Rotate</button><button class="pill soft" id="pt" aria-expanded="false">Design</button></div><div id="oz" hidden></div><div id="dz" hidden></div>${mates.length > 1 ? `<label class="chk"><input type="checkbox" id="mt" checked>${T('Use for all {0} songs on this album', mates.length)}</label>` : ''}<div class="btns"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save cover</button></div>`, async p => {
     if (done) onClose = done;
     const cv = p.querySelector('#crop'), g = cv.getContext('2d'), zm = p.querySelector('#zm'); let img = null, z = 1, x = 0, y = 0, rot = 0;
     const draw = (G = g, S = 640) => { G.save(); G.clearRect(0, 0, S, S); if (img) { const w = img.naturalWidth || img.width, h = img.naturalHeight || img.height, b = S / Math.min(w, h) * z, tw = rot % 2 ? h : w, th = rot % 2 ? w : h, mx = (tw * b / S - 1) / 2, my = (th * b / S - 1) / 2; x = clamp(x, -mx, mx); y = clamp(y, -my, my); G.translate(S / 2 + x * S, S / 2 + y * S); G.rotate(rot * Math.PI / 2); G.imageSmoothingQuality = 'high'; G.drawImage(img, -w * b / 2, -h * b / 2, w * b, h * b); } G.restore(); };
@@ -2429,6 +2579,7 @@ const editArt = (ids, listId, done) => {
     const design = () => { dz.hidden = !dz.hidden; p.querySelector('#pt').setAttribute('aria-expanded', !dz.hidden); if (!dz.hidden) { if (!dz.firstChild) designer(dz, dd, paintIt, true); paintIt(); p.querySelector('.pb').scrollTop = 0; } };
     zm.oninput = () => zoom(+zm.value); p.querySelector('#rt').onclick = () => { rot++; [x, y] = [-y, x]; draw(); }; p.querySelector('#pt').onclick = design;
     p.querySelector('#ph').onclick = () => { const f = $('#photo'); f.value = ''; f.onchange = async () => { if (f.files[0]) try { use(await loadImg(f.files[0])); } catch (e) { toast(e.message); } }; f.click(); };
+    if (!listId) p.querySelector('#ol').onclick = () => coversIn(p.querySelector('#oz'), p.querySelector('#ol'), c0, use, () => editArt(ids, listId, done));
     const pts = new Map(); let gap = 0;
     cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); gap = 0; };
     cv.onpointermove = e => { const o = pts.get(e.pointerId); if (!o) return; const W = cv.clientWidth, k = pts.size; x += (e.clientX - o[0]) / W / k; y += (e.clientY - o[1]) / W / k; pts.set(e.pointerId, [e.clientX, e.clientY]); if (k > 1) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) return gap = (zoom(z * d / gap), d); gap = d; } draw(); };
@@ -2477,14 +2628,14 @@ const more = async () => {
   const demo = [...songs.values()].some(s => s.demo);
   const seg = (k, o) => `<div class="seg" role="group">${o.map(([v, n]) => `<button data-k="${k}" data-v="${v}" aria-pressed="${CFG[k] === v}">${n}</button>`).join('')}</div>`, lay = (v, n, d) => `<button data-k="layout" data-v="${v}" aria-pressed="${CFG.layout === v}"><svg viewBox="0 0 120 74" aria-hidden="true">${d}</svg>${n}</button>`;
   const sw = (k, n, d) => `<label class="sw"><span>${n}${d ? `<small>${d}</small>` : ''}</span><input type="checkbox" role="switch" data-k="${k}" ${CFG[k] ? 'checked' : ''}></label>`;
-  pop('Settings', `<p class="lab">Home</p><div class="fld"><label for="s-n">Your name</label><input id="s-n" type="text" maxlength="24" value="${esc(CFG.name)}" placeholder="Your name" autocomplete="given-name" autocapitalize="words" enterkeyhint="done"></div>${lang === 'en' ? `<p class="lab s">Greeting</p>${seg('greet', [['en', 'English'], ['ta', 'தமிழ்'], ['mix', 'Both']])}` : ''}${sw('intro', 'Opening animation', 'Greets you when Isai opens')}<p class="lab">Language</p>${opts([['globe', raw(LANGS[lang][0]), 'langs', 'Change']])}<p class="lab">Album layout</p><div class="seg lays" style="background:none;padding:0;box-shadow:none;height:auto">${lay('deck', 'Deck', '<g fill="currentColor"><rect x="8" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="86" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="22" y="12" width="28" height="50" rx="5" opacity=".4"/><rect x="70" y="12" width="28" height="50" rx="5" opacity=".4"/></g><rect x="32" y="8" width="56" height="58" rx="8" fill="var(--acc)"/>')}${lay('tiles', 'Tiles', '<g fill="currentColor"><rect x="27" y="3" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="3" width="31" height="31" rx="6" fill="var(--acc)"/><rect x="27" y="40" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="40" width="31" height="31" rx="6" opacity=".4"/></g>')}</div><p class="lab">Appearance</p>${seg('look', [['auto', 'Auto'], ['dark', 'Dark'], ['light', 'Paper']])}<p class="lab s">Accent color</p>${seg('tint', [['isai', 'Isai red'], ['cover', 'Album cover']])}<p class="lab s">Glass</p>${seg('glass', [['clear', 'Clear'], ['frost', 'Frosted']])}${sw('lite', 'Lighter effects', 'Less blur and movement. Smoother, and easier on the battery')}<p class="lab s">Font</p>${opts([['font', FONTS[CFG.font]?.[0] || 'Isai', 'font', 'Change']])}
+  pop('Settings', `<button class="mec" data-a="me">${meFace()}<span><b class="cut">${esc(CFG.name || T('Your name'))}</b><span class="sub">Change picture</span></span>${ico('pen')}</button>${accHTML()}<p class="lab">Home</p><div class="fld"><label for="s-n">Your name</label><input id="s-n" type="text" maxlength="24" value="${esc(CFG.name)}" placeholder="Your name" autocomplete="given-name" autocapitalize="words" enterkeyhint="done"></div>${sw('intro', 'Opening animation', 'Greets you when Isai opens')}<p class="lab">Language</p>${opts([['globe', raw(LANGS[lang][0]), 'langs', 'Change']])}<p class="lab">Album layout</p><div class="seg lays" style="background:none;padding:0;box-shadow:none;height:auto">${lay('deck', 'Deck', '<g fill="currentColor"><rect x="8" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="86" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="22" y="12" width="28" height="50" rx="5" opacity=".4"/><rect x="70" y="12" width="28" height="50" rx="5" opacity=".4"/></g><rect x="32" y="8" width="56" height="58" rx="8" fill="var(--acc)"/>')}${lay('tiles', 'Tiles', '<g fill="currentColor"><rect x="27" y="3" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="3" width="31" height="31" rx="6" fill="var(--acc)"/><rect x="27" y="40" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="40" width="31" height="31" rx="6" opacity=".4"/></g>')}</div><p class="lab">Appearance</p>${seg('look', [['auto', 'Auto'], ['dark', 'Dark'], ['light', 'Paper']])}<p class="lab s">Accent color</p>${seg('tint', [['isai', 'Isai red'], ['cover', 'Album cover']])}<p class="lab s">Glass</p>${seg('glass', [['clear', 'Liquid'], ['frost', 'Frosted']])}${sw('tilt', 'Light follows tilt', 'Liquid glass catches the light as you tilt your phone. iPhone asks to use motion.')}${sw('lite', 'Lighter effects', 'Less blur and movement. Smoother, and easier on the battery')}<p class="lab s">Font</p>${opts([['font', FONTS[CFG.font]?.[0] || 'Isai', 'font', 'Change']])}
 <p class="lab">Sound and motion</p>${opts([['vol', 'Speakers and volume', 'speakers'], ['eqI', 'Equalizer', 'eq', eqKey() ? CFG.eqName : 'Off'], ['moon', 'Sleep timer', 'sleep', sleep ? 'On' : 'Off']])}${sw('vis', 'Song animations', 'Show each song’s animation in the player instead of its cover')}
 <p class="lab">Desk mode</p>${opts([['deskI', 'Open desk mode', 'desk']])}<div style="height:6px"></div>${seg('face', [['digital', 'Digital'], ['analog', 'Analog'], ['flip', 'Flip']])}<div style="height:6px"></div>${sw('h24', '24-hour clock')}${sw('awake', 'Keep the screen on')}${sw('side', 'Open when turned sideways', 'While a song is loaded and rotation lock is off')}
-<p class="lab">Library</p>${opts([['plus', 'Bring in music', 'add'], ['up', 'Backup and sync', 'backup', CFG.lastPack ? new Date(CFG.lastPack).toLocaleDateString(LOC(), { day: 'numeric', month: 'short' }) : 'Never'], ['queue', 'New playlist', 'newlist'], songs.size > 0 && ['spark', 'Tidy names', 'tidyall'], people().size > 1 && ['men', 'People', 'allpeople'], !installed && !framed && ['down', isIOS ? 'Put it on your Home Screen' : 'Install Isai', 'help'], demo && ['x', 'Remove sample songs', 'undemo']])}${sw('autoTidy', 'Tidy new songs', 'Clean up names as you add songs')}<p class="sub" data-raw style="padding:14px 10px 0">${count(songs.size, 'song')}${used ? ', ' + T('about {0} stored', used) : ''}. ${T('Deleting the app deletes its songs, so make a backup now and then.')}<br>${T('Version {0}, screen {1} of {2}.', VERSION, innerHeight, screenTall())}</p>`, p => {
-    const sn = p.querySelector('#s-n'); sn.onchange = () => { CFG.name = sn.value.trim(); CFG.asked = true; saveCFG(); if (P.tab === 'home') render(); }; sn.onkeydown = e => e.key === 'Enter' && sn.blur();
+<p class="lab">Library</p>${opts([['plus', 'Bring in music', 'add'], ['up', 'Backup and sync', 'backup', CFG.lastPack ? new Date(CFG.lastPack).toLocaleDateString(LOC(), { day: 'numeric', month: 'short' }) : 'Never'], ['queue', 'New playlist', 'newlist'], songs.size > 0 && ['spark', 'Tidy names', 'tidyall'], people().size > 1 && ['men', 'People', 'allpeople'], !installed && !framed && ['down', isIOS ? 'Put it on your Home Screen' : 'Install Isai', 'help'], demo && ['x', 'Remove sample songs', 'undemo']])}${sw('autoTidy', 'Tidy new songs', 'Clean up names as you add songs')}${sw('wiki', 'Look up album details', 'Sends only the album’s name to Wikipedia. Asks before changing anything')}<p class="lab">About</p>${opts([NOTES.length > 0 && ['spark', 'What’s new', 'news', raw(have())], canUpdate() && ['down', 'Check for updates', 'upcheck'], ['heart', 'Privacy', 'privacy']])}<p class="sub" data-raw style="padding:14px 10px 0">${count(songs.size, 'song')}${used ? ', ' + T('about {0} stored', used) : ''}. ${T('Deleting the app deletes its songs, so make a backup now and then.')}<br>${T('Version {0}, screen {1} of {2}.', have(), innerHeight, screenTall())}</p>`, p => {
+    const sn = p.querySelector('#s-n'); sn.onchange = () => { CFG.name = sn.value.trim(); CFG.asked = true; CFG.meAt = Date.now(); saveCFG(); p.querySelector('.mec b').textContent = CFG.name || T('Your name'); if (!CFG.pic) p.querySelector('.mec .face').outerHTML = meFace(); moreUI(); if (P.tab === 'home') render(); }; sn.onkeydown = e => e.key === 'Enter' && sn.blur();
     const changed = k => { if (k === 'layout') { pages = []; render(); } if (P.tab === 'home') greetUI(); saveCFG(); useGlass(); themed = ''; retheme(); visUI(); if (deskOpen) face(); };
     p.querySelectorAll('.seg button').forEach(b => b.onclick = () => { CFG[b.dataset.k] = b.dataset.v; b.parentNode.querySelectorAll('button').forEach(q => q.setAttribute('aria-pressed', q === b)); changed(b.dataset.k); });
-    p.querySelectorAll('.sw input').forEach(i => i.onchange = () => { CFG[i.dataset.k] = i.checked; changed(); });
+    p.querySelectorAll('.sw input').forEach(i => i.onchange = async () => { const k = i.dataset.k; CFG[k] = i.checked; if (k === 'tilt') { if (!i.checked) leanOff(); else if (!await leanOn(true)) { CFG.tilt = i.checked = false; toast('Motion access is off, so the light stays still'); } } changed(); });
   });
 };
 
@@ -2544,10 +2695,10 @@ const packPlan = (kind, since) => {
 };
 // The list of contents comes first, then the files one after another, so each song is read and let go before the next.
 const packPart = async (list, part, of, write) => {
-  const used = new Set([...list.map(s => s.art), ...[...lists.values()].map(l => l.art), ...Object.values(PEOPLE).map(p => p.art)]), blobs = []; let off = 0; const ref = n => { const a = [off, n]; off += n; return a; };
+  const used = new Set([...list.map(s => s.art), ...[...lists.values()].map(l => l.art), ...Object.values(PEOPLE).map(p => p.art), CFG.pic]), blobs = []; let off = 0; const ref = n => { const a = [off, n]; off += n; return a; };
   const ar = [...used].map(id => arts.get(id)).filter(Boolean).map(a => { const o = { id: a.id, pal: a.pal }; for (const k of ['full', 'mid', 'thumb']) if (a[k]) { o[k] = ref(a[k].size); blobs.push(a[k]); } return o; }), types = new Map();
-  const so = list.map(s => ({ ...s, _f: ref(s.size) })), { mode, ...cfg } = CFG;
-  const head = new TextEncoder().encode(JSON.stringify({ v: 1, app: VERSION, made: Date.now(), part, of, songs: so, arts: ar, lists: [...lists.values()], people: PEOPLE, stats: STATS.days, settings: cfg })), n = new DataView(new ArrayBuffer(4)); n.setUint32(0, head.length, true);
+  const so = list.map(s => ({ ...s, _f: ref(s.size) })), { mode, seen, later, tilt, ...cfg } = CFG;
+  const head = new TextEncoder().encode(JSON.stringify({ v: 1, app: VERSION, made: Date.now(), part, of, songs: so, arts: ar, lists: [...lists.values()], people: PEOPLE, about: ABOUT.all, stats: STATS.days, settings: cfg })), n = new DataView(new ArrayBuffer(4)); n.setUint32(0, head.length, true);
   await write(new Blob([MAGIC, n.buffer, head])); for (const b of blobs) await write(b); for (const [i, s] of list.entries()) { const b = (await bytes(s.id)).buf; if (b.byteLength !== s.size) throw new Error('size'); await write(new Blob([b])); toast(T('Packing {0} of {1}', i + 1, list.length), true, (i + 1) / list.length); }
 };
 const backupSheet = () => {
@@ -2580,7 +2731,7 @@ const openPack = async file => {
     const { _f, ...s } = x; toast(T('Adding {0} of {1}', i + 1, h.songs.length), true, (i + 1) / h.songs.length);
     let o = songs.get(s.id) || songs.get(al[s.id]); if (!o) for (const q of bySize.get(s.size) || []) if (Math.abs((q.dur || 0) - (s.dur || 0)) < 1 && await sameSound(q.id, cut(_f))) { o = q; break; }
     try {
-      if (o) { if (o.id !== s.id) al[s.id] = o.id; const newer = (s.ed || 0) > (o.ed || 0), more2 = (s.plays || 0) > (o.plays || 0) || (s.fav && !o.fav); if (newer) { for (const k of ['title', 'artist', 'album', 'albumArtist', 'track', 'disc', 'genre', 'composer', 'lyricist', 'ed', 'scene']) if (s[k] !== undefined) o[k] = s[k]; o.art = await addArt(s.art) || o.art; upd++; } else same2++; if (more2) { o.plays = Math.max(s.plays || 0, o.plays || 0); o.last = Math.max(s.last || 0, o.last || 0); o.fav ||= s.fav; } if (newer || more2) await put('songs', o); continue; }
+      if (o) { if (o.id !== s.id) al[s.id] = o.id; const newer = (s.ed || 0) > (o.ed || 0), more2 = (s.plays || 0) > (o.plays || 0) || (s.fav && !o.fav); if (newer) { for (const k of ['title', 'artist', 'album', 'albumArtist', 'track', 'disc', 'genre', 'composer', 'lyricist', 'year', 'wiki', 'ed', 'scene']) if (s[k] !== undefined) o[k] = s[k]; o.art = await addArt(s.art) || o.art; upd++; } else same2++; if (more2) { o.plays = Math.max(s.plays || 0, o.plays || 0); o.last = Math.max(s.last || 0, o.last || 0); o.fav ||= s.fav; } if (newer || more2) await put('songs', o); continue; }
       const buf = await cut(_f).arrayBuffer(); s.art = await addArt(s.art); if (!s.art) { const c = canvasOf(900); paint(c.getContext('2d'), 900, s.title + s.artist); s.art = await saveArt(c); }
       await put('files', { id: s.id, buf, type: sniff(buf) || 'audio/mpeg' }); try { await put('songs', s); } catch (e) { del('files', s.id); throw e; } songs.set(s.id, s); (bySize.get(s.size) || bySize.set(s.size, []).get(s.size)).push(s); add++;
     } catch (e) { console.warn(e); if (/quota/i.test(e.name + e.message)) { full = true; break; } }
@@ -2589,8 +2740,8 @@ const openPack = async file => {
   await put('kv', { id: 'alias', map: al });
   // A playlist keeps its place in line even for songs that arrive in a later file.
   for (const l of h.lists || []) { const ids = l.ids.map(i => al[i] || i), o = lists.get(l.id) || [...lists.values()].find(q => q.name.toLowerCase() === l.name.toLowerCase()); if (o) { const n = ids.filter(i => !o.ids.includes(i)); if (n.length) { o.ids.push(...n); await put('lists', o); } } else { const o2 = { ...l, ids }; o2.art = await addArt(l.art); if (!o2.art) delete o2.art; lists.set(l.id, o2); await put('lists', o2); } }
-  for (const k in h.people || {}) if (!PEOPLE[k]) { const p = { ...h.people[k] }; if (p.art) p.art = await addArt(p.art); if (!p.art) delete p.art; PEOPLE[k] = p; } savePeople();
-  if (was) { const { opens, ...c } = h.settings || {}; Object.assign(CFG, c); for (const d in h.stats || {}) STATS.days[d] = Math.max(STATS.days[d] || 0, h.stats[d]); put('kv', { id: 'stats', ...STATS }).catch(() => {}); saveCFG(); setLang(CFG.lang); useFont(); useGlass(); themed = ''; visUI(); } else for (const q of h.settings?.eqp || []) if (!(CFG.eqp || []).some(z => z.n === q.n)) { CFG.eqp = [...(CFG.eqp || []), q]; saveCFG(); }
+  for (const k in h.people || {}) if (!PEOPLE[k]) { const p = { ...h.people[k] }; if (p.art) p.art = await addArt(p.art); if (!p.art) delete p.art; PEOPLE[k] = p; } savePeople(); for (const k in h.about || {}) ABOUT.all[k] ??= h.about[k]; saveAbout();
+  if (was) { const { opens, ...c } = h.settings || {}; Object.assign(CFG, c); if (CFG.pic) CFG.pic = await addArt(CFG.pic) || null; for (const d in h.stats || {}) STATS.days[d] = Math.max(STATS.days[d] || 0, h.stats[d]); put('kv', { id: 'stats', ...STATS }).catch(() => {}); saveCFG(); setLang(CFG.lang); useFont(); useGlass(); themed = ''; visUI(); } else for (const q of h.settings?.eqp || []) if (!(CFG.eqp || []).some(z => z.n === q.n)) { CFG.eqp = [...(CFG.eqp || []), q]; saveCFG(); }
   navigator.storage?.persist?.().catch(() => {}); render(); const m = [add ? T('{0} added', count(add, 'song')) : T('No new songs added')]; if (upd) m.push(T('{0} updated', count(upd, 'song'))); if (same2) m.push(T('{0} already here', count(same2, 'song'))); if (h.of > 1) m.push(T('That was file {0} of {1}', h.part, h.of)); if (full) m.push(T('This device is out of space for the rest')); toast(m.join('. '));
 };
 // Folders dropped on the window are opened all the way down.
@@ -2612,6 +2763,106 @@ const nameSheet = n => pop('Fix the name', `${field('Name', '', n, 'id2')}<p cla
 const mergeSheet = n => { const l = [...people().values()].filter(p => p.key !== pkey(n)).sort((a, b) => alike(b.name, n) - alike(a.name, n) || cmp(a.name, b.name)); pop('Same person as…', `<label class="find soft" style="margin:0 4px 8px">${ico('search')}<input type="search" id="pq" placeholder="Search names" aria-label="Search names"></label><div>${l.map(p => `<button class="row pick" style="width:100%;gap:12px;--z:46px" data-n="${esc(p.name)}" data-s="${esc(p.key)}"><span style="width:46px;flex:none">${bubble(p.name, false)}</span><span class="tx"><b class="cut">${esc(p.name)}</b><span class="sub cut">${count(p.all.size, 'song')}${alike(p.name, n) ? ', ' + T('similar name') : ''}</span></span></button>`).join('')}</div>`, p => { p.querySelector('#pq').oninput = e => p.querySelectorAll('.pick').forEach(r => r.hidden = !r.dataset.s.includes(e.target.value.toLowerCase())); p.querySelectorAll('[data-n]').forEach(b => b.onclick = () => askMerge(n, b.dataset.n)); }); };
 const askMerge = (a, b) => ask('Combine them?', T('{0} on {1} will become {2}. This can’t be undone.', a, count(personOf(a).all.size, 'song'), b), 'Combine', async () => { const c = await renamePerson(a, b); media(); toast(T('{0} updated', count(c, 'song'))); });
 const setFace = async (n, v) => { const k = pkey(n); PEOPLE[k] = { ...(PEOPLE[k] || {}), ...v }; if (v.art === null) delete PEOPLE[k].art; await savePeople(); sweepArts(); render(); };
+/* ---------- your profile online: optional, and locked here before it leaves ---------- */
+const SIGNIN = false, SB = 'https://wdeavwtyqghqacolwzzy.supabase.co', SBK = 'sb_publishable_q2rppJsEJas2A8AGshD-NA_E3YQNmhq';
+let ACC = null, syncing = null, dirty = false, dirtyT = 0, syncedAt = 0, syncErr = '';         // ACC: { email, uid, at, rt, exp, key, rev, doc, mine, got }
+function stirSync() { if (!ACC?.key) return; dirty = true; clearTimeout(dirtyT); dirtyT = setTimeout(() => sync(), 20000); }
+const saveAcc = () => put('kv', { id: 'account', v: ACC });
+const toB64 = u => { let t = ''; for (let i = 0; i < u.length; i += 32768) t += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(t); }, fromB64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+// The recovery key is 130 random bits, written with letters and digits that are hard to mix up.
+const KEYS = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', newKey = () => [...crypto.getRandomValues(new Uint8Array(26))].map(x => KEYS[x & 31]).join(''), tidyKey = t => String(t).toUpperCase().replace(/O/g, '0').replace(/[IL]/g, '1').replace(/[^0-9A-Z]/g, ''), showKey = k => k.match(/.{1,5}/g).join('-');
+const boxKey = async () => crypto.subtle.deriveKey({ name: 'HKDF', hash: 'SHA-256', salt: new TextEncoder().encode('isai:' + ACC.uid), info: new TextEncoder().encode('profile v1') }, await crypto.subtle.importKey('raw', new TextEncoder().encode(ACC.key), 'HKDF', false, ['deriveKey']), { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+const zip2 = async (u, un) => new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new (un ? DecompressionStream : CompressionStream)('gzip'))).arrayBuffer());
+const lock2 = async o => { let u = new TextEncoder().encode(JSON.stringify(o)), z = 0; if (window.CompressionStream) { u = await zip2(u); z = 1; } const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: new TextEncoder().encode(ACC.uid + z) }, await boxKey(), u)); return `v1.${z}.${toB64(iv)}.${toB64(c)}`; };
+const open2 = async t => { const [v, z, iv, c] = t.split('.'); if (v !== 'v1') throw new Error('newer'); let u; try { u = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(iv), additionalData: new TextEncoder().encode(ACC.uid + z) }, await boxKey(), fromB64(c))); } catch { throw new Error('key'); } if (+z) u = await zip2(u, 1); return JSON.parse(new TextDecoder().decode(u)); };
+const sb = async (path, o = {}) => {
+  const c = new AbortController(), t = setTimeout(() => c.abort(), 25000); let q; try { q = await fetch(SB + path, { method: o.m || (o.b ? 'POST' : 'GET'), signal: c.signal, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', headers: { apikey: SBK, 'content-type': 'application/json', ...(o.auth ? { authorization: 'Bearer ' + ACC.at } : {}), ...(o.h || {}) }, body: o.b ? JSON.stringify(o.b) : undefined }); } catch { throw Object.assign(new Error('net'), { status: 0 }); } finally { clearTimeout(t); }
+  const x = await q.text(); let j = null; try { j = x ? JSON.parse(x) : null; } catch {} if (!q.ok) throw Object.assign(new Error(j?.error_code || j?.code || j?.msg || 'http'), { status: q.status }); return j;
+};
+const took = j => { Object.assign(ACC, { at: j.access_token, rt: j.refresh_token, exp: Date.now() + (j.expires_in || 3600) * 1000 }); if (j.user) { ACC.uid = j.user.id; ACC.email = j.user.email || ACC.email; } };
+const token2 = async () => { if (ACC.exp - Date.now() > 90000) return; try { took(await sb('/auth/v1/token?grant_type=refresh_token', { b: { refresh_token: ACC.rt } })); await saveAcc(); } catch (e) { if (e.status === 400 || e.status === 401 || e.status === 403) throw new Error('signin'); throw e; } };
+const songKey = s => s.size + '|' + (s.file || s.title).normalize('NFC').toLowerCase(), SYNCF = ['title', 'artist', 'album', 'albumArtist', 'composer', 'lyricist', 'genre', 'year', 'track', 'disc', 'wiki'], SYNCC = ['lang', 'layout', 'look', 'tint', 'glass', 'font', 'intro', 'autoTidy', 'h24', 'face', 'vis', 'eqp'];
+const picOf = async id => { const a = arts.get(id); if (!a) return ''; ACC.pics ??= {}; if (ACC.pics[id]) return ACC.pics[id]; const i = await loadImg(a.mid || a.thumb || a.full), c = canvasOf(200); c.getContext('2d').drawImage(i, 0, 0, 200, 200); return ACC.pics[id] = c.toDataURL('image/jpeg', .82); };
+const artOf = async d => { for (const id in ACC.pics || {}) if (ACC.pics[id] === d && arts.has(id)) return id; if (!/^data:image\/jpeg;base64,/.test(d)) return; const i = await loadImg(new Blob([fromB64(d.split(',')[1])], { type: 'image/jpeg' })), c = canvasOf(480); c.getContext('2d').drawImage(i, 0, 0, 480, 480); const id = await saveArt(c); (ACC.pics ??= {})[id] = d; return id; };
+// Everything worth syncing, as small labeled pieces. Each piece carries the time it last changed, and the newest wins.
+const pieces = async () => {
+  const m = new Map(), at = {}; for (const s of songs.values()) { if (s.demo) continue; const k = songKey(s); if (s.ed && !m.has('s:' + k)) { const o = {}; for (const f of SYNCF) if (s[f]) o[f] = s[f]; m.set('s:' + k, o); at['s:' + k] = s.ed; } if (s.fav) m.set('f:' + k, 1); if (s.plays) m.set('p:' + k, [s.plays, s.last || 0]); }
+  for (const l of lists.values()) { const o = { name: l.name, made: l.made, ids: l.ids.map(i => songs.get(i)).filter(s => s && !s.demo).map(songKey) }; if (l.design) o.design = l.design; m.set('l:' + l.id, o); }
+  for (const k in PEOPLE) { const p = PEOPLE[k], o = {}; if (p.c != null) o.c = p.c; if (p.art) o.pic = await picOf(p.art); if (o.pic || o.c != null) m.set('h:' + k, o); }
+  for (const k in ABOUT.all) m.set('a:' + k, ABOUT.all[k].text); { const o = { name: CFG.name || '' }; if (CFG.picH != null) o.h = CFG.picH; if (CFG.pic) o.pic = await picOf(CFG.pic); if (o.name || o.pic) { m.set('me', o); at.me = CFG.meAt; } }
+  for (const k of SYNCC) if (CFG[k] !== undefined) m.set('c:' + k, CFG[k]); return { m, at };
+};
+const J2 = v => JSON.stringify(v), later2 = (a, b) => !a ? b : !b ? a : a[0] !== b[0] ? (a[0] > b[0] ? a : b) : J2(a[1]) >= J2(b[1]) ? a : b;
+let snapJ = new Map(); const localDoc = async joined => {
+  const { m, at } = await pieces(), now = Date.now(), doc = { ...(ACC.doc || {}) }, mine = ACC.mine || {}, first = !ACC.mine, have2 = new Set([...songs.values()].map(songKey));
+  snapJ = new Map([...m].map(([k, v]) => [k, J2(v)])); const old0 = first && joined ? 0 : 1;
+  for (const [k, v] of m) {
+    const d = doc[k], j = J2(v); if (k[0] === 'p' && k[1] === ':') { doc[k] = d ? [0, [Math.max(d[1][0], v[0]), Math.max(d[1][1], v[1])]] : [0, v]; continue; } if (mine[k] === j) continue;
+    if (mine[k] === undefined) { if (!d || !first) doc[k] = !d ? [first ? at[k] || old0 : at[k] || now, v] : later2(d, [at[k] || 1, v]); else doc[k] = later2(d, [at[k] || 1, v]); continue; }
+    let x = v; if (k.startsWith('l:') && d?.[1]) x = { ...v, ids: [...v.ids, ...d[1].ids.filter(i => !v.ids.includes(i) && !(ACC.got?.[k] || []).includes(i))] }; doc[k] = [Math.max(now, (d?.[0] || 0) + 1), x];
+  }
+  for (const k in mine) if (!m.has(k) && k !== 'me' && !(k[1] === ':' && 'sfp'.includes(k[0]) && !have2.has(k.slice(2))) && !k.startsWith('p:') && !k.startsWith('s:') && !k.startsWith('c:') && doc[k]?.[1] != null) doc[k] = [Math.max(now, doc[k][0] + 1), null];
+  return doc;
+};
+const mergeDoc = (a, b) => { const o = { ...a }; for (const k in b) o[k] = k.startsWith('p:') && o[k] ? [0, [Math.max(o[k][1][0], b[k][1][0]), Math.max(o[k][1][1], b[k][1][1])]] : later2(o[k], b[k]); return o; };
+const applyDoc = async doc => {
+  const byKey = new Map(); for (const s of songs.values()) if (!s.demo && !byKey.has(songKey(s))) byKey.set(songKey(s), s); const { m } = await pieces(); let ch = 0, lang2 = null; const busy2 = new Set([...new Set([...m.keys(), ...snapJ.keys()])].filter(k => J2(m.get(k)) !== snapJ.get(k)));       // changed by you while this was running: leave it, and send it next time
+  for (const k in doc) {
+    const v = doc[k][1], h = k.slice(2), q = k.slice(0, 2); if (busy2.has(k)) continue; if (J2(m.get(k) ?? null) === J2(v)) continue;
+    if (q === 's:' || q === 'f:' || q === 'p:') { const s = byKey.get(h); if (!s) continue; if (q === 's:') { if (!v) continue; for (const f of SYNCF) s[f] = v[f] ?? (f === 'track' || f === 'disc' ? 0 : ''); s.title ||= s.file; s.ed = doc[k][0]; } else if (q === 'f:') s.fav = !!v; else { s.plays = v[0]; s.last = v[1]; } await put('songs', s); ch++; }
+    else if (q === 'l:') { const l = lists.get(h); if (!v) { if (l) { lists.delete(h); await del('lists', h); ch++; } continue; } const own = l ? l.ids.filter(i => songs.get(i)?.demo) : [], ids = [...v.ids.map(i => byKey.get(i)?.id).filter(Boolean), ...own], o = l || { id: h, made: v.made || Date.now(), ids: [] }; if (l && l.name === v.name && J2(l.ids) === J2(ids) && J2(l.design) === J2(v.design)) continue; if (v.design && J2(o.design) !== J2(v.design)) { const c = canvasOf(900); drawDesign(c.getContext('2d'), 900, v.design, v.name); o.art = await saveArt(c); o.design = v.design; } o.name = v.name; o.ids = ids; lists.set(h, o); await put('lists', o); ch++; }
+    else if (q === 'h:') { if (!v) delete PEOPLE[h]; else { const p = { ...(PEOPLE[h] || {}) }; if (v.c != null) p.c = v.c; if (v.pic) { const a = await artOf(v.pic); if (a) p.art = a; } else delete p.art; PEOPLE[h] = p; } savePeople(); ch++; }
+    else if (q === 'a:') { if (v) ABOUT.all[h] = { text: v, at: doc[k][0] }; else delete ABOUT.all[h]; saveAbout(); }
+    else if (k === 'me' && v) { CFG.name = v.name || ''; CFG.asked = true; if (v.h != null) CFG.picH = v.h; if (v.pic) CFG.pic = await artOf(v.pic) || CFG.pic; else delete CFG.pic; CFG.meAt = doc[k][0]; ch++; }
+    else if (q === 'c:' && SYNCC.includes(h) && v != null) { CFG[h] = v; if (h === 'lang') lang2 = v; ch++; }
+  }
+  const { m: now2 } = await pieces(); ACC.doc = doc; ACC.mine = Object.fromEntries([...now2].map(([k, v]) => [k, J2(v)])); for (const k of busy2) { const j = snapJ.get(k); if (j === undefined) delete ACC.mine[k]; else ACC.mine[k] = j; } if (busy2.size) stirSync(); ACC.got = {}; for (const [k, v] of now2) if (k.startsWith('l:')) ACC.got[k] = v.ids;
+  if (ch) { put('kv', { id: 'settings', ...CFG }).catch(() => {}); libV++; if (lang2) setLang(lang2); useFont(); useGlass(); visUI(); themed = ''; if (!editing && !$('#veil').classList.contains('open')) render(); else moreUI(); nowUI(); }
+};
+const pull = async () => (await sb(`/rest/v1/profiles?select=box,rev&user_id=eq.${ACC.uid}`, { auth: 1 }))?.[0] || null;
+const sync = (loud) => syncing ||= (async () => {
+  if (!SIGNIN || !ACC?.key) return; if (navigator.onLine === false) { if (loud) toast('You’re offline. Isai will sync later'); return; } const who = ACC; dirty = false; syncErr = '';
+  try {
+    for (let n = 0; n < 5; n++) {
+      await token2(); const got = await pull(); if (ACC !== who) return; let doc = await localDoc(!!got); const far = got && await open2(got.box); if (got) doc = mergeDoc(doc, far); const flat = o => J2(Object.keys(o).sort().map(k => [k, o[k]])); if (got && flat(doc) === flat(far)) ACC.rev = got.rev; else { const box = await lock2(doc); let back2; if (got) back2 = await sb(`/rest/v1/profiles?select=rev&user_id=eq.${ACC.uid}&rev=eq.${got.rev}`, { m: 'PATCH', b: { box }, auth: 1, h: { prefer: 'return=representation' } }); else try { back2 = await sb('/rest/v1/profiles?select=rev', { b: { box }, auth: 1, h: { prefer: 'return=representation' } }); } catch (e) { if (e.status !== 409) throw e; back2 = []; } if (ACC !== who) return; if (!back2?.length) { await new Promise(q => setTimeout(q, 300 + Math.random() * 700)); continue; } ACC.rev = back2[0].rev; }
+      await applyDoc(doc); await saveAcc(); syncedAt = Date.now(); accUI(); if (loud) toast('Profile synced'); return;
+    } throw new Error('busy');
+  } catch (e) { syncErr = e.message; dirty = true; accUI(); if (e.message === 'signin') { ACC.out = true; await saveAcc(); if (loud) toast('Sign in again to keep syncing'); } else if (loud) toast(e.message === 'key' ? 'Your profile was locked with a different key' : 'Couldn’t reach your profile. Your music still works'); else console.warn('sync', e.message); }
+})().finally(() => { syncing = null; });
+/* signing in: email, then a code, then (on a new device) the recovery key */
+const emailSheet = (e0 = '') => pop('Sign in', `<p style="margin:0 8px 12px">We’ll email you a code. No password needed.</p><div class="fld"><label for="em">Email</label><input id="em" type="email" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" value="${esc(e0)}"></div><p class="er" role="alert"></p><p class="sub" style="margin:0 10px 12px">Locked on your device before it syncs. Not even we can read it. <button style="text-decoration:underline;font-weight:600;min-height:44px" data-a="privacy">Privacy</button></p><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Email me a code</button></div>`, p => {
+  const i = p.querySelector('#em'), ok = p.querySelector('#ok'), er = p.querySelector('.er'); i.onkeydown = e => e.key === 'Enter' && ok.click();
+  ok.onclick = async () => { const email = i.value.trim().toLowerCase(); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { er.textContent = T('That doesn’t look like an email address'); return i.focus(); } ok.disabled = true; er.textContent = ''; try { await sb('/auth/v1/otp', { b: { email, create_user: true } }); codeSheet(email); } catch (e) { ok.disabled = false; er.textContent = T(e.status === 0 ? 'Couldn’t connect. Are you online?' : e.status === 429 ? 'Too many tries. Wait a few minutes and try again' : /signup|not_allowed|user_not_found/.test(e.message) || e.status === 422 ? 'This email doesn’t have an Isai profile, and new ones are closed for now' : 'That didn’t work. Try again in a moment'); } };
+});
+const codeSheet = email => pop('Enter the code', `<p style="margin:0 8px 12px" data-raw>${esc(T('We sent a code to {0}. It can take a minute, and may land in spam.', email))}</p><div class="fld"><label for="cd">Code</label><input id="cd" class="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" enterkeyhint="done"></div><p class="er" role="alert"></p><div class="btns foot"><button class="pill soft" id="bk2">Change email</button><button class="pill solid" id="ok">Sign in</button></div>`, p => {
+  const i = p.querySelector('#cd'), ok = p.querySelector('#ok'), er = p.querySelector('.er'); p.querySelector('#bk2').onclick = () => emailSheet(email); i.onkeydown = e => e.key === 'Enter' && ok.click();
+  ok.onclick = async () => { const token = i.value.replace(/\D/g, ''); if (token.length < 6) { er.textContent = T('Type the whole code from the email'); return i.focus(); } ok.disabled = true; er.textContent = ''; const old = ACC; try { const j = await sb('/auth/v1/verify', { b: { type: 'email', email, token } }); if (!j?.access_token || !j.user?.id) throw new Error('odd'); ACC = old?.uid === j.user.id ? { ...old, out: false } : { email }; took(j); const got = await pull(); if (ACC.key) { try { if (got) await open2(got.box); await saveAcc(); shut(); return sync(true); } catch {} } ACC.key = ''; got ? keyAsk(got) : keyNew(); } catch (e) { ACC = old; if (!ok.isConnected) return; ok.disabled = false; er.textContent = T(e.status === 0 ? 'Couldn’t connect. Are you online?' : e.status === 429 ? 'Too many tries. Wait a few minutes and try again' : e.status === 403 || e.status === 401 || e.status === 400 ? 'That code is wrong or too old. Check it, or ask for a new one' : 'That didn’t work. Try again in a moment'); } };
+});
+const giveUp = () => { if (ACC && !ACC.key) { sb('/auth/v1/logout?scope=local', { m: 'POST', auth: 1 }).catch(() => {}); ACC = null; } };
+const copyKey = async k => { try { await navigator.clipboard.writeText(k); toast('Recovery key copied'); } catch { toast('Press and hold the key to copy it'); } };
+const keyNew = () => { const k = newKey(); pop('Save your recovery key', `<p style="margin:0 8px 12px">This key unlocks your profile on a new device. We never see it and can’t replace it, so keep it somewhere safe, like your password manager.</p><p class="rk" data-raw>${showKey(k)}</p><div class="btns"><button class="pill soft" id="cp">Copy key</button></div><label class="chk"><input type="checkbox" id="sv2">I’ve saved my key</label><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok" disabled style="opacity:.5">Start syncing</button></div>`, p => { let done = false; onClose = () => { if (!done) giveUp(); }; const ok = p.querySelector('#ok'); p.querySelector('#cp').onclick = () => copyKey(showKey(k)); p.querySelector('#sv2').onchange = e => { ok.disabled = !e.target.checked; ok.style.opacity = ok.disabled ? .5 : ''; }; ok.onclick = async () => { done = true; ACC.key = k; await saveAcc(); shut(); sync(true); }; }); };
+const keyAsk = got => pop('Unlock your profile', `<p style="margin:0 8px 12px">Type the recovery key you saved when you made your profile. You can also see it on a device that’s already signed in: Settings, then your profile.</p><div class="fld"><label for="rk">Recovery key</label><input id="rk" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"></div><p class="er" role="alert"></p><div class="btns"><button class="lk" id="lost">I’ve lost my key</button></div><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Unlock</button></div>`, p => {
+  let done = false; onClose = () => { if (!done) giveUp(); }; const er = p.querySelector('.er'), ok = p.querySelector('#ok'); p.querySelector('#rk').onkeydown = e => e.key === 'Enter' && ok.click();
+  ok.onclick = async () => { ACC.key = tidyKey(p.querySelector('#rk').value); try { if (ACC.key.length !== 26) throw 0; await open2(got.box); done = true; await saveAcc(); shut(); sync(true); } catch (e) { ACC.key = ''; er.textContent = T(e?.message === 'newer' ? 'This profile needs a newer version of Isai' : 'That key doesn’t fit. Check each group of letters'); } };
+  p.querySelector('#lost').onclick = () => { done = true; pop('Start a new profile?', '<p style="margin:0 8px 14px">Without the key, nobody can open the synced profile, including us. You can start again from what’s on this device. The old synced copy will be erased.</p><div class="btns foot"><button class="pill soft" id="no">Go back</button><button class="pill solid" id="yes">Erase and start again</button></div>', q => { let ok2 = false; onClose = () => { if (!ok2) giveUp(); }; q.querySelector('#no').onclick = () => { ok2 = true; keyAsk(got); }; q.querySelector('#yes').onclick = async e => { ok2 = true; e.currentTarget.disabled = true; try { await sb(`/rest/v1/profiles?user_id=eq.${ACC.uid}`, { m: 'DELETE', auth: 1 }); keyNew(); } catch { ok2 = false; toast('Couldn’t connect. Are you online?'); e.target.disabled = false; } }; }); };
+});
+const signOut = () => ask('Sign out?', 'Your music, playlists and settings stay on this device. You’ll need your recovery key to sign in again.', 'Sign out', async () => { const a = ACC; ACC = null; await del('kv', 'account'); if (a) fetch(SB + '/auth/v1/logout?scope=local', { method: 'POST', headers: { apikey: SBK, authorization: 'Bearer ' + a.at } }).catch(() => {}); toast('Signed out'); });
+const delAcc = () => ask('Delete your account?', 'This erases your email address and synced profile for good. Your music on this device stays.', 'Delete account', async () => { try { await token2(); await sb('/rest/v1/rpc/delete_my_account', { b: {}, auth: 1 }); ACC = null; await del('kv', 'account'); toast('Account deleted'); } catch { toast('That didn’t work, so nothing was deleted. Try again when you’re online'); } });
+const accHTML = () => !SIGNIN ? '' : !ACC?.key ? `<div class="acc"><p><b>Sync your profile</b><br>Playlists, favorites and settings on all your devices. Isai works fine without it.</p>${opts([['me', 'Sign in', 'signin']])}</div>` : `<div class="acc">${opts([['me', raw(ACC.email), 'account', ACC.out ? 'Sign in again' : syncErr ? 'Not synced' : 'Synced']])}</div>`;
+const accUI = () => { const e = $('#pop .acc'); if (e && $('#pop .mec')) e.outerHTML = loc(accHTML()); };
+const accSheet = () => pop('Your profile', `<p style="margin:0 8px 12px" data-raw>${esc(ACC.email)}<br><span class="sub">${esc(ACC.out ? T('Sign in again to keep syncing') : syncedAt ? T('Synced at {0}', new Date(syncedAt).toLocaleTimeString(LOC(), { hour: 'numeric', minute: '2-digit' })) : T('Syncs by itself when you’re online'))}</span></p>${opts([ACC.out ? ['me', 'Sign in', 'signin'] : ['rep', 'Sync now', 'syncnow'], ['me', 'Show my recovery key', 'showkey'], ['back', 'Sign out', 'signout'], ['x', 'Delete my account', 'delacc']])}`);
+const privacySheet = () => pop('Privacy', `<div class="nw"><p><b>Your music is your business.</b></p><p>Isai works without an account. Your songs never leave your devices unless you send them.</p>${SIGNIN ? '<p>If you sign in: your playlists, favorites and settings are locked on your device before they sync. We can see your email address and when you synced, but not what you listen to.</p>' : ''}<p>If you turn on album lookups, the album’s name goes to Wikipedia, and to MusicBrainz and the Cover Art Archive when you look for covers.</p><p>Online mode plays from Spotify and YouTube Music, which follow their own rules.</p><p>No ads. No tracking. No selling data.</p>${SIGNIN ? '<p>Delete your account anytime, and your profile goes with it.</p>' : ''}</div><div class="btns"><button class="pill solid" data-a="shut">Done</button></div>`);
+const startAcc = async () => { if (!SIGNIN) return; ACC = (await get('kv', 'account'))?.v || null; if (!ACC?.key) { ACC = null; return; } if (ACC.out) return; setTimeout(() => sync(), 4000); document.addEventListener('visibilitychange', () => { if (document.hidden ? dirty : Date.now() - syncedAt > 3e5) sync(); }); addEventListener('online', () => sync()); };
+const meFace = (size = 'm') => { const u = CFG.pic && arts.has(CFG.pic) && url(CFG.pic, size), n = CFG.name || ''; return `<span class="face" style="--h:${CFG.picH ?? 25}">${u ? `<img alt="" src="${u}" data-m="${CFG.pic}" decoding="async">` : n ? `<i>${esc(initials(n))}</i>` : ico('me')}</span>`; };
+const moreUI = () => { const b = $('#morb'), me = P.tab === 'home' && !pages.length, h = me ? meFace() : ico('gear'); if (b._h !== h) { b._h = h; b.innerHTML = h; b.classList.toggle('pf', me); } b.setAttribute('aria-label', T(me ? 'Your profile and settings' : 'Settings')); };
+const setMe = async v => { Object.assign(CFG, v); if (v.pic === null) delete CFG.pic; CFG.meAt = Date.now(); await saveCFG(); sweepArts(); moreUI(); };
+const meSheet = () => pop('Your picture', `<div style="--z:120px;width:120px;margin:0 auto 14px">${meFace()}</div>` + opts([['cam', 'Choose a photo', 'none'], ['deckI', 'Use an album cover', 'none'], ['spark', 'Initials', 'none'], CFG.pic && ['x', 'Remove picture', 'none']]) + '<p class="sub" style="margin:12px 10px 4px">Your picture stays on this device.</p>', p => {
+  const [a, b, c, d] = p.querySelectorAll('.opt'), put2 = id => setMe({ pic: id }).then(more);
+  a.onclick = () => { const f = $('#photo'); f.value = ''; f.onchange = async () => { if (f.files[0]) try { faceCrop('', await loadImg(f.files[0]), put2); } catch (e) { toast(e.message); } }; f.click(); };
+  b.onclick = () => { const l = [...new Set([...songs.values()].map(x => x.art).filter(x => arts.has(x)))]; if (!l.length) return toast('Add some songs first'); pop('Use an album cover', `<div class="cvs">${l.slice(0, 60).map(x => `<button data-x="${x}" aria-label="Cover"><img alt="" loading="lazy" src="${url(x, 'm')}" data-m="${x}"></button>`).join('')}</div>`, q => q.querySelectorAll('[data-x]').forEach(z => z.onclick = async () => faceCrop('', await loadImg(arts.get(z.dataset.x).full), put2))); };
+  c.onclick = () => pop('Initials', `<div class="facec">${FACEC.map(h => `<button data-h="${h}" aria-label="Color" aria-pressed="${(CFG.picH ?? 25) === h}"><span class="face" style="--h:${h}"><i>${esc(initials(CFG.name || 'Isai'))}</i></span></button>`).join('')}</div>`, q => q.querySelectorAll('[data-h]').forEach(z => z.onclick = async () => { await setMe({ picH: +z.dataset.h, pic: null }); more(); }));
+  if (d) d.onclick = async () => { await setMe({ pic: null }); more(); };
+});
 const faceSheet = n => { const has = PEOPLE[pkey(n)]?.art; pop('Change picture', `<div style="--z:120px;width:120px;margin:0 auto 14px">${bubble(n, 'm')}</div>` + opts([['cam', 'Choose a photo', 'none'], ['deckI', 'Use an album cover', 'none'], ['spark', 'Initials', 'none'], has && ['x', 'Remove picture', 'none']]) + '<p class="sub" style="margin:12px 10px 4px">Pictures stay on this device. Isai never looks them up online.</p>', p => {
   const [a, b, c, d] = p.querySelectorAll('.opt');
   a.onclick = () => { const f = $('#photo'); f.value = ''; f.onchange = async () => { if (f.files[0]) try { faceCrop(n, await loadImg(f.files[0])); } catch (e) { toast(e.message); } }; f.click(); };
@@ -2619,23 +2870,167 @@ const faceSheet = n => { const has = PEOPLE[pkey(n)]?.art; pop('Change picture',
   c.onclick = () => pop('Initials', `<div class="facec">${FACEC.map(h => `<button data-h="${h}" aria-label="Color" aria-pressed="${(PEOPLE[pkey(n)]?.c ?? FACEC[hash(pkey(n)) % FACEC.length]) === h}"><span class="face" style="--h:${h}"><i>${esc(initials(n))}</i></span></button>`).join('')}</div>`, q => q.querySelectorAll('[data-h]').forEach(z => z.onclick = async () => { shut(); await setFace(n, { c: +z.dataset.h, art: null }); toast('Picture changed'); }));
   if (d) d.onclick = async () => { shut(); await setFace(n, { art: null }); toast('Picture removed'); };
 }); };
-const faceCrop = (n, img) => pop('Move and zoom', `<canvas id="crop" class="rnd" width="560" height="560" role="img" aria-label="Picture preview, drag to move, pinch to zoom"></canvas><label class="zoom">Zoom<input id="zm" type="range" min="1" max="4" step=".01" value="1"></label><div class="btns"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save</button></div>`, p => {
+const faceCrop = (n, img, done) => pop('Move and zoom', `<canvas id="crop" class="rnd" width="560" height="560" role="img" aria-label="Picture preview, drag to move, pinch to zoom"></canvas><label class="zoom">Zoom<input id="zm" type="range" min="1" max="4" step=".01" value="1"></label><div class="btns"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok">Save</button></div>`, p => {
   const cv = p.querySelector('#crop'), zm = p.querySelector('#zm'); let z = 1, x = 0, y = 0, gap = 0; const w = img.naturalWidth, h = img.naturalHeight, pts = new Map();
   const draw = (g = cv.getContext('2d'), S = 560) => { const b = S / Math.min(w, h) * z, mx = (w * b / S - 1) / 2, my = (h * b / S - 1) / 2; x = clamp(x, -mx, mx); y = clamp(y, -my, my); g.clearRect(0, 0, S, S); g.imageSmoothingQuality = 'high'; g.drawImage(img, S / 2 + x * S - w * b / 2, S / 2 + y * S - h * b / 2, w * b, h * b); }, zoom = v => { const o = z; z = clamp(v, 1, 4); x *= z / o; y *= z / o; zm.value = z; draw(); };
   zm.oninput = () => zoom(+zm.value); cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); gap = 0; };
   cv.onpointermove = e => { const o = pts.get(e.pointerId); if (!o) return; const W = cv.clientWidth, k = pts.size; x += (e.clientX - o[0]) / W / k; y += (e.clientY - o[1]) / W / k; pts.set(e.pointerId, [e.clientX, e.clientY]); if (k > 1) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) return gap = (zoom(z * d / gap), d); gap = d; } draw(); };
   cv.onpointerup = cv.onpointercancel = e => { pts.delete(e.pointerId); gap = 0; }; draw();
-  p.querySelector('#ok').onclick = async e => { e.currentTarget.disabled = true; const c = canvasOf(480); draw(c.getContext('2d'), 480); const id = await saveArt(c); shut(); await setFace(n, { art: id }); toast('Picture changed'); };
+  p.querySelector('#ok').onclick = async e => { e.currentTarget.disabled = true; const c = canvasOf(480); draw(c.getContext('2d'), 480); const id = await saveArt(c); if (done) { await done(id); return toast('Picture changed'); } shut(); await setFace(n, { art: id }); toast('Picture changed'); };
 });
+
+/* ---------- album details from Wikipedia. Only the album's name leaves the device, and nothing changes until you say so ---------- */
+const ABOUT = { all: {}, no: {} }, FOUND = new Map(), newIds = [], saveAbout = () => put('kv', { id: 'about', all: ABOUT.all, no: ABOUT.no }).catch(() => {});
+const isAlbum = c => P.tab === 'albums' && !!c && !c.own && !c.key.startsWith('s:'), wikiOf = ids => ids.map(i => songs.get(i)?.wiki).find(Boolean) || '';
+const unref = t => t.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref\b[^>]*\/>/gi, '').replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, '');
+// Finds {{templates}} by name and splits their parts, minding the brackets inside them.
+const cells = b => { const out = []; let d = 0, k = 0, at = 0; for (let i = 0; i < b.length; i++) { const q = b.substr(i, 2); if (q === '{{' || q === '[[') { d++; i++; } else if (q === '}}' || q === ']]') { d--; i++; } else if (b[i] === '|' && !d) { out.push(b.slice(at, i)); at = i + 1; } } out.push(b.slice(at)); return out; };
+const tpls = (t, rx) => { const out = [], f = /\{\{\s*/g; let m; while (m = f.exec(t)) { const st = m.index + m[0].length; if (!rx.test(t.substr(st, 40))) continue; let d = 1, i = st; for (; i < t.length && d; i++) { const q = t.substr(i, 2); if (q === '{{') { d++; i++; } else if (q === '}}') { d--; i++; } } const o = { _: '' }, c = cells(t.slice(st, i - 2)); o._ = c[0].trim(); for (const x of c.slice(1)) { const e = x.indexOf('='); if (e > 0) o[x.slice(0, e).trim().toLowerCase()] = x.slice(e + 1).trim(); } out.push(o); f.lastIndex = i; } return out; };
+const plainW = t => { let v = unref(t || ''), o; do { o = v; v = v.replace(/\{\{\s*(?:hlist|ubl|unbulleted list|plainlist|flatlist|plain list|nowrap|small|lang\|[a-z-]+|ill)\s*\|((?:[^{}]|\{(?!\{)|\}(?!\}))*)\}\}/gi, (m, b) => cells(b).filter(x => !/^\s*[a-z]\w*\s*=/.test(x)).join(', ')).replace(/\{\{[^{}]*\}\}/g, ' '); } while (v !== o); v = v.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\[https?:\S+\s*([^\]]*)\]/g, '$1').replace(/<br\s*\/?>/gi, ', ').replace(/<[^>]+>/g, '').replace(/'{2,}/g, '').replace(/^\s*\*+/gm, ',').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&(?:quot|#34);/g, '"').replace(/&#?\w+;/g, ' '); return v.replace(/\s+/g, ' ').replace(/(?:\s*,\s*)+/g, ', ').replace(/^[,\s]+|[,\s]+$/g, ''); };
+const peopleW = t => { const v = plainW(t).replace(/\b(?:except|excluding|unless|other than)\b.*$/i, '').replace(/\((?:[^()]*)\)/g, ' ').replace(/\s*(?:&|;|\/)\s*|\s+and\s+/g, ', ').split(',').map(x => x.replace(/^\s*(?:chorus|lyrics?|music|singers?)\s*:?\s*/i, '').trim()).filter(x => x && x.length < 60 && /\p{L}/u.test(x) && !/^(?:various|n\/?a|none|tba|instrumental|traditional|chorus)\b/i.test(x)); return [...new Set(v)].join(', '); };
+const bareW = t => t.replace(/\s*\([^)]*\)\s*$/, ''), sameish = (a, b) => { const x = sound(a), y = sound(b); return !!x && (x === y || alike(a, b)); };
+const readWiki = (pg, titles) => {
+  const w = unref(pg.text || ''), box = tpls(w, /^infobox\s+(?:album|soundtrack|film|musical|song)/i), al = box.find(b => /album|soundtrack/i.test(b._)), fm = box.find(b => /film|musical/i.test(b._)); if (!al && !fm) return null;
+  const lists2 = tpls(w, /^track\s?listing/i).map(t => { const l = []; for (let i = 1; i < 60; i++) if (t['title' + i]) l.push({ t: plainW(t['title' + i]), s: peopleW(t['extra' + i]), w: peopleW(t['lyrics' + i] || t['writer' + i]), m: peopleW(t['music' + i]) }); return { l, w: peopleW(t.all_lyrics || t.all_writing), m: peopleW(t.all_music || t.all_writing) }; }).filter(t => t.l.length);
+  const hits = t => titles.filter(x => t.l.some(y => sameish(x, y.t))).length, best = lists2.length > 1 ? lists2.map(t => [hits(t), t]).sort((a, b) => b[0] - a[0]).find(x => x[0])?.[1] : lists2[0], score = best ? hits(best) : 0;
+  const track = /soundtrack|film|score/i.test(al?.type || '') || /soundtrack/i.test(pg.title) || !!fm, comp = best?.m || (al && track ? peopleW(al.artist) : '') || (fm ? peopleW(fm.music) : '');
+  const year = yearOf(plainDate(al?.released)) || yearOf(plainDate(fm?.released)) || yearOf((w.match(/\[\[Category:(\d{4}) [^\]]*(?:albums|films)/i) || [])[1]);
+  const per = titles.map(x => best?.l.find(y => sameish(x, y.t))), text = (pg.extract || '').split(/\n+/)[0].trim();
+  return { page: pg.title, year, comp: /various/i.test(comp) ? '' : comp, artist: al ? peopleW(al.artist) : '', lyr: per.map(x => x?.w || best?.w || ''), sing: per.map(x => x?.s || ''), text, score, album: !!al };
+};
+const plainDate = t => String(t || '').replace(/\{\{[^{}|]*\|/g, ' ').replace(/[|{}]/g, ' ');
+const wikiGet = async q => { const c = new AbortController(), t = setTimeout(() => c.abort(), 15000); try { const x = await fetch('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', origin: '*', ...q }), { signal: c.signal, credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw new Error('net'); return (await x.json()).query || {}; } finally { clearTimeout(t); } };
+// Looks for a page with the same name, then checks that its people or songs fit the ones you have.
+const findWiki = async ids => {
+  const l = ids.map(i => songs.get(i)).filter(Boolean), name = deJunk(l[0].album).replace(/\s*[-–(\[]*\s*(?:original\s+)?(?:motion picture\s+)?(?:soundtrack|ost|score)\s*[)\]]*\s*$/i, '').trim() || l[0].album, seen = new Set(), pages2 = [];
+  for (const q of [name + ' soundtrack', name + ' album', name]) { for (const x of (await wikiGet({ list: 'search', srsearch: q, srlimit: '10' })).search || []) if (sameish(bareW(x.title), name) && !/\((?:.*\b)?(?:tv|television|series|novel|book|song|single|band|musician|singer|actor|actress|disambiguation|video game|play|magazine|district|town|city|village)\b.*\)$/i.test(x.title) && !seen.has(x.title)) { seen.add(x.title); pages2.push(x.title); } if (pages2.some(t => /\((?:.*)(?:soundtrack|album)\)/i.test(t))) break; }
+  if (!pages2.length) return null; const got = await wikiGet({ prop: 'extracts|revisions', exintro: '1', explaintext: '1', exlimit: 'max', rvprop: 'content', rvslots: 'main', redirects: '1', titles: pages2.slice(0, 6).join('|') });
+  const who = l.flatMap(s => split([s.composer, s.albumArtist, s.artist, s.lyricist].filter(Boolean).join(','))), yr = +l[0].year || 0, titles = l.map(s => s.title), ranked = (got.pages || []).filter(p => !p.missing).map(p => readWiki({ title: p.title, extract: p.extract, text: p.revisions?.[0]?.slots?.main?.content }, titles)).filter(Boolean).map(f => {
+    const names2 = split([f.comp, f.artist, ...f.sing, ...f.lyr].filter(Boolean).join(',')), fit = who.some(a => names2.some(b => sameish(a, b))), clash = split(l.map(s => s.composer).find(Boolean) || '').length && f.comp && !split(l.map(s => s.composer).find(Boolean)).some(a => split(f.comp).some(b => sameish(a, b)));
+    return { f, n: f.score * 3 + (fit ? 4 : 0) + (f.album ? 1 : 0) + (f.sing.some(Boolean) ? 1 : 0) + (yr && f.year ? (Math.abs(yr - f.year) <= 1 ? 2 : -3) : 0) - (clash ? 6 : 0), ok: f.score || fit || (!who.length && !clash) };
+  }).filter(x => x.ok && x.n > 0).sort((a, b) => b.n - a.n);
+  return ranked[0]?.f || null;
+};
+const cutAbout = t => { if (t.length < 420) return t; const m = t.slice(0, 420), i = Math.max(m.lastIndexOf('. '), m.lastIndexOf('! ')); return i > 160 ? m.slice(0, i + 1) : m.slice(0, m.lastIndexOf(' ')) + '…'; };
+// What would change, row by row. Blanks are ticked. Anything that would replace your own words starts unticked.
+const changesOf = (ids, f) => {
+  const l = ids.map(i => songs.get(i)), out = [], one = (k, label, vals, show) => {
+    const gap = l.map((s, i) => [s, vals[i]]).filter(([s, v]) => v && !(s[k] || '').trim()), dif = l.map((s, i) => [s, vals[i]]).filter(([s, v]) => v && (s[k] || '').trim() && split(s[k]).map(sound).sort().join() !== split(v).map(sound).sort().join());
+    const say = p => { const u = [...new Set(p.map(x => x[1]))]; return u.length === 1 ? u[0] : T('Different for each song'); };
+    if (gap.length) out.push({ k, label, on: true, text: say(gap), note: gap.length < l.length ? T('Fills in {0}', count(gap.length, 'song')) : '', set: gap }); if (dif.length) { const was = [...new Set(dif.map(x => x[0][k]))]; out.push({ k, label, on: false, text: say(dif), note: was.length === 1 ? T('Now: {0}', was[0]) : T('Replaces {0}', count(dif.length, 'song')), set: dif }); }
+  }; one('year', 'Year', l.map(() => f.year)); one('composer', 'Composer', l.map(() => f.comp)); one('lyricist', 'Lyricist', f.lyr); one('artist', 'Singers', f.sing);
+  if (f.text) out.push({ k: 'about', label: 'About', on: true, text: cutAbout(f.text), note: '' }); return out;
+};
+const wikiLink = t => 'https://en.wikipedia.org/wiki/' + encodeURIComponent(t.replace(/ /g, '_'));
+const TICK = '<span class="tck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>';
+const detailsSheet = (ids, f, next) => {
+  if (!f) return next?.(); ids = ids.filter(i => songs.has(i)); if (!ids.length) return next?.(); const rows = changesOf(ids, f), al = songs.get(ids[0]).album; let settled = false;
+  pop('Album details', `<p style="margin:0 8px 4px;font-size:20px;font-weight:700" data-raw>${esc(al)}</p><p style="margin:0 8px 12px">Found on Wikipedia. Untick anything you don’t want.</p><div class="fct">${rows.map((x, i) => `<button class="tdr" role="checkbox" aria-checked="${x.on}" data-i="${i}"><span class="tdx"><small data-raw>${esc(T(x.label))}</small><b data-raw>${esc(x.text)}</b>${x.note ? `<small data-raw>${esc(x.note)}</small>` : ''}</span>${TICK}</button>`).join('')}</div><p class="srcl" data-raw>${T('From {0}. Text is shared under CC BY-SA 4.0. Only the album’s name was sent.', `<a href="${wikiLink(f.page)}" target="_blank" rel="noopener noreferrer">${esc(T('“{0}” on Wikipedia', f.page))}</a>`)}</p><div class="btns foot"><button class="pill soft" id="no">Not this one</button><button class="pill solid" id="ok">Add details</button></div>`, p => {
+    const ok = p.querySelector('#ok'), on = () => [...p.querySelectorAll('.tdr')].filter(b => b.getAttribute('aria-checked') === 'true').map(b => rows[+b.dataset.i]); p.querySelectorAll('.tdr').forEach(b => b.onclick = () => { b.setAttribute('aria-checked', b.getAttribute('aria-checked') !== 'true'); ok.disabled = !on().length; ok.style.opacity = ok.disabled ? .5 : ''; });
+    onClose = () => { if (!settled) next?.(); }; const key = albumKey(songs.get(ids[0]));
+    p.querySelector('#no').onclick = () => { settled = true; ABOUT.no[key] = Date.now() + 1e13; FOUND.delete(key); saveAbout(); shut(); detail2(); next?.(); };
+    ok.onclick = async () => {
+      settled = true; ok.disabled = true; const pick = on(), was = ids.map(i => ({ ...songs.get(i) })), old = ABOUT.all[f.page], lib = known('person', ids.join()); if (pick.some(x => x.k === 'artist')) for (const i of ids) { const q = songs.get(i); q.albumArtist ||= split(q.composer || f.comp)[0] || q.artist || 'Various artists'; } for (const x of pick) if (x.set) for (const [q, v] of x.set) q[x.k] = x.k === 'year' ? v : same(v, lib);
+      const about = pick.some(x => x.k === 'about'); if (about) ABOUT.all[f.page] = { text: f.text, at: Date.now() }; for (const i of ids) { const q = songs.get(i); if (!q) continue; q.wiki = about ? f.page : q.wiki || '-'; q.ed = Date.now(); await put('songs', q); }
+      FOUND.delete(key); saveAbout(); shut(); render(P.tab === 'albums' ? albums().find(a => a.ids.includes(ids[0]))?.key : undefined); media(); nowUI();
+      toast('Details added', 0, 0, ['Undo', async () => { for (const q of was) if (songs.has(q.id)) { const o = songs.get(q.id); for (const k of ['year', 'composer', 'lyricist', 'artist', 'albumArtist', 'wiki']) o[k] = q[k]; o.ed = Date.now(); await put('songs', o); } if (!old) delete ABOUT.all[f.page]; saveAbout(); render(); media(); nowUI(); }]); next?.();
+    };
+  });
+};
+const detail2 = () => { if (P.tab === 'albums' && centred) aboutUI(centred); };
+const askWiki = (yes, no) => pop('Find album details?', `<p style="margin:0 8px 10px">Isai can find an album’s year, composer, lyricist and a short summary.</p><p style="margin:0 8px 14px">Only the album’s name is sent, to Wikipedia. For covers, also to MusicBrainz and the Cover Art Archive. Your songs stay here, and Isai always asks before changing anything.</p><div class="btns foot"><button class="pill soft" id="no">No thanks</button><button class="pill solid" id="yes">Turn on</button></div>`, p => { p.querySelector('#no').onclick = () => { CFG.wiki = false; saveCFG(); shut(); no?.(); }; p.querySelector('#yes').onclick = () => { CFG.wiki = true; saveCFG(); shut(); yes(); }; });
+const looking = new Set();
+const seek2 = async (ids, loud) => { const key = albumKey(songs.get(ids[0])); if (FOUND.has(key)) return FOUND.get(key); if (looking.has(key)) return; looking.add(key); try { const f = await findWiki(ids), k = f && changesOf(ids, f).length ? f : null; if (k) FOUND.set(key, k); else { ABOUT.no[key] = Date.now() + 30 * 864e5; saveAbout(); } return k; } finally { looking.delete(key); } };
+const lookAlbum = async ids => {
+  if (CFG.wiki !== true) return askWiki(() => lookAlbum(ids)); toast('Looking it up…', true);
+  try { const f = await seek2(ids, true); $('#toast .tst')?.remove(); if (f) detailsSheet(ids, f); else toast(T('Nothing found for {0}', songs.get(ids[0])?.album || '')); } catch { $('#toast .tst')?.remove(); toast('Couldn’t reach Wikipedia. Are you online?'); }
+};
+// After you add songs: asks once whether to look things up at all, then takes the new albums one by one.
+const lookNew = async () => {
+  const l = newIds.splice(0).filter(i => songs.get(i)?.album && !songs.get(i).demo); if (!l.length || CFG.wiki === false || $('#veil').classList.contains('open')) return; if (CFG.wiki !== true) { return askWiki(() => { newIds.push(...l); setTimeout(lookNew, 500); }); }
+  const m = new Map(); for (const i of l) { const k = albumKey(songs.get(i)); if (!m.has(k)) m.set(k, albums().find(a => a.key === k)?.ids || [i]); } const todo = [...m].filter(([k, ids]) => !ABOUT.no[k] && !wikiOf(ids)).slice(0, 4);
+  const step = async () => { const t = todo.shift(); if (!t) return; let f; try { f = await seek2(t[1]); } catch { return; } if (f && !$('#veil').classList.contains('open') && !npMoving) setTimeout(() => $('#veil').classList.contains('open') ? 0 : detailsSheet(t[1], f, step), 450); else if (!f) { await new Promise(q => setTimeout(q, 600)); step(); } }; step();
+};
+let lookT; const aboutUI = c => {
+  const b = $('#about'); clearTimeout(lookT); if (!isAlbum(c)) { b.hidden = true; b.innerHTML = ''; return; } const w = wikiOf(c.ids), a = ABOUT.all[w], f = FOUND.get(c.key); b.hidden = !a && !f;
+  b.innerHTML = a ? `<p class="tx3" data-raw>${esc(a.text)}</p><div class="fo"><span class="from">${T('From Wikipedia')}</span><button data-a="wmore">${T('More')}</button></div>` : f ? `<button class="fnd" data-a="wsee">${ico('spark')}<span>${T('Album details found')}<small data-raw>${esc([f.year, f.comp].filter(Boolean).join(', ') || f.page)}</small></span>${T('Review')}</button>` : '';
+  if (!a && !f && !w && CFG.wiki === true && navigator.onLine !== false && !(ABOUT.no[c.key] > Date.now()) && !songs.get(c.ids[0])?.demo) lookT = setTimeout(async () => { try { if (await seek2(c.ids) && centred?.key === c.key && isAlbum(centred)) aboutUI(centred); } catch {} }, 1400);
+};
+const aboutSheet = c => { const w = wikiOf(c.ids), a = ABOUT.all[w]; if (!a) return; pop(raw(c.name), `<p style="margin:0 8px 12px;line-height:1.5;user-select:text;-webkit-user-select:text" data-raw>${esc(a.text)}</p><p class="srcl" data-raw>${T('From {0}. Text is shared under CC BY-SA 4.0.', `<a href="${wikiLink(w)}" target="_blank" rel="noopener noreferrer">${esc(T('“{0}” on Wikipedia', w))}</a>`)}</p><div class="btns"><button class="pill soft" id="rm">Remove summary</button><button class="pill solid" data-a="shut">Done</button></div>`, p => p.querySelector('#rm').onclick = async () => { for (const i of c.ids) { const s = songs.get(i); s.wiki = '-'; s.ed = Date.now(); await put('songs', s); } if (![...songs.values()].some(s => s.wiki === w)) delete ABOUT.all[w]; saveAbout(); shut(); detail2(); }); };
+/* covers from the Cover Art Archive, a library run by MusicBrainz and the Internet Archive */
+let mbAt = 0; const coversIn = async (z, b, s, use, again) => {
+  if (!z.hidden) { z.hidden = true; b.setAttribute('aria-expanded', false); return; } if (CFG.wiki !== true) return askWiki(again, again); const dz = $('#dz'); if (dz) dz.hidden = true; $('#pt')?.setAttribute('aria-expanded', false);
+  z.hidden = false; b.setAttribute('aria-expanded', true); if (z.dataset.ok) return; const name = deJunk(s.album || s.title); z.innerHTML = `<p class="sub" style="margin:0 10px 12px" role="status">${T('Looking for covers…')}</p>`;
+  try {
+    const wait = mbAt + 1100 - Date.now(); if (wait > 0) await new Promise(r => setTimeout(r, wait)); mbAt = Date.now();
+    const q = await fetch('https://musicbrainz.org/ws/2/release?fmt=json&limit=50&query=' + encodeURIComponent(`release:"${name.replace(/["\\]/g, ' ')}"`), { credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!q.ok) throw 0; const m = new Map(), who = split([s.composer, s.albumArtist, s.artist].filter(Boolean).join(','));
+    for (const x of (await q.json()).releases || []) { const g = x['release-group']?.id || x.id; if (!sameish(bareW(x.title || ''), bareW(name))) continue; const by = (x['artist-credit'] || []).map(a => a.name || a.artist?.name || ''), n = (by.some(a => who.some(w => sameish(a, w))) ? 5 : 0) + (s.year && String(x.date || '').startsWith(s.year) ? 2 : 0) + (x.score || 0) / 100; if (!m.has(g) || m.get(g).n < n) m.set(g, { g, n, by: by.join(', ') }); }
+    const l = [...m.values()].sort((a, b) => b.n - a.n), sure = l.filter(x => x.n >= 5), show = (sure.length ? sure : l).slice(0, 9); if (!z.isConnected) return; const none = () => { z.innerHTML = `<p class="sub" style="margin:0 10px 12px" role="status">${T('No covers found. Try a photo or design one.')}</p>`; }; if (!show.length) { z.dataset.ok = 1; return none(); }
+    z.innerHTML = `<div class="onl">${show.map(x => `<button data-g="${esc(x.g)}" aria-label="${esc(T('Cover by {0}', x.by || name))}" aria-pressed="false"><img alt="" src="https://coverartarchive.org/release-group/${encodeURIComponent(x.g)}/front-250" referrerpolicy="no-referrer"></button>`).join('')}<p class="sub">${T('From the Cover Art Archive. The one you pick is saved on this device.')}</p></div>`; z.dataset.ok = 1;
+    z.querySelectorAll('img').forEach(i => i.onerror = () => { i.parentNode.remove(); if (!z.querySelector('button')) none(); });
+    z.querySelectorAll('button').forEach(c => c.onclick = async () => { z.querySelectorAll('button').forEach(o => o.setAttribute('aria-pressed', o === c)); try { let r = await fetch(`https://coverartarchive.org/release-group/${encodeURIComponent(c.dataset.g)}/front-1200`, { credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!r.ok) r = await fetch(`https://coverartarchive.org/release-group/${encodeURIComponent(c.dataset.g)}/front-500`, { credentials: 'omit' }); if (!r.ok) throw 0; const i = await loadImg(await r.blob()); if (z.isConnected && c.getAttribute('aria-pressed') === 'true') { use(i); $('#pop .pb').scrollTop = 0; } } catch { toast('That cover couldn’t be downloaded'); } });
+  } catch { if (z.isConnected) z.innerHTML = `<p class="sub" style="margin:0 10px 12px" role="status">${T('Couldn’t look for covers. Are you online?')}</p>`; }
+};
+/* more songs for an album you already have */
+const intoOf = c => { const f = songs.get(c.ids[0]), all2 = k => c.ids.every(i => (songs.get(i)[k] || '') === (f[k] || '')) ? f[k] || '' : ''; return { ids: c.ids.slice(), album: f.album, albumArtist: f.albumArtist || f.artist.split(/ feat\.? | ft\.? /i)[0].trim(), year: all2('year'), composer: all2('composer'), wiki: wikiOf(c.ids), art: f.art }; };
+const joinAlbum = async (to, ids, more2 = '') => {
+  const l = ids.map(i => songs.get(i)).filter(s => s && !to.ids.includes(s.id)); if (!l.length) { toast(more2 || 'Those songs are already on this album'); return render(); } const was = l.map(s => ({ ...s })), mates = to.ids.map(i => songs.get(i)).filter(Boolean), disc = Math.max(0, ...mates.map(s => s.disc || 0)); let n = Math.max(0, ...mates.filter(s => (s.disc || 0) === disc).map(s => s.track || 0));
+  if (!mates.some(s => s.track)) { n = 0; for (const s of mates) { s.track = ++n; await put('songs', s); } } if (mates[0] && !mates[0].albumArtist) for (const s of mates) { s.albumArtist = to.albumArtist; await put('songs', s); }
+  for (const s of l) { s.album = to.album; s.albumArtist = to.albumArtist; if (to.year) s.year = to.year; if (to.composer) s.composer = to.composer; if (to.wiki) s.wiki = to.wiki; else delete s.wiki; s.art = to.art; s.disc = disc; s.track = ++n; s.ed = Date.now(); await put('songs', s); }
+  if (npOpen) showNP(false); if (P.tab === 'albums') { const k = albumKey(l[0]); pages = pages.length ? [{ kind: 'item', key: k, ids: to.ids, top: 0 }] : []; spot.albums = k; } render(P.tab === 'albums' ? albumKey(l[0]) : undefined); media(); nowUI();
+  toast([T('{0} added to {1}', count(l.length, 'song'), to.album), more2].filter(Boolean).join('. '), 0, 0, more2 ? null : ['Undo', async () => { for (const q of was) if (songs.has(q.id)) { const o = songs.get(q.id); for (const k of ['album', 'albumArtist', 'year', 'composer', 'wiki', 'art', 'disc', 'track']) if (q[k] === undefined) delete o[k]; else o[k] = q[k]; o.ed = Date.now(); await put('songs', o); } pages = []; render(); media(); nowUI(); }]);
+};
+const intoSheet = c => { const to = intoOf(c); pop(T('Add to {0}', c.name), opts([['plus', 'New songs from Files', 'none'], ['note', 'Songs already in Isai', 'none']]) + '<p class="sub" style="margin:12px 10px 4px">They take this album’s name, year, composer and cover. Song titles and singers stay their own.</p>', p => { const [a, b] = p.querySelectorAll('.opt'); a.onclick = () => { shut(); into = to; const f = $('#files'); f.value = ''; f.click(); }; b.onclick = () => intoPick(to); }); };
+const intoPick = to => { const a = sorted().filter(s => !to.ids.includes(s.id)); if (!a.length) return toast('Every song is already on this album'); pop(T('Add to {0}', to.album), `<label class="find soft" style="margin:0 4px 8px">${ico('search')}<input type="search" id="pq" placeholder="Search songs" aria-label="Search songs"></label><p class="sub" style="margin:0 10px 8px">Songs move here from the album they’re on now.</p><div>${a.map(s => `<label class="row pick" data-s="${esc((s.title + ' ' + s.artist + ' ' + s.album).toLowerCase())}"><img src="${url(s.art)}" alt="" loading="lazy"><span class="tx"><b class="cut">${esc(s.title)}</b><span class="sub cut">${esc([s.artist, s.album].filter(Boolean).join(', '))}</span></span><input type="checkbox" value="${s.id}"></label>`).join('')}</div><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok" disabled style="opacity:.5">Add songs</button></div>`, p => {
+  const ok = p.querySelector('#ok'), on = () => [...p.querySelectorAll('.pick input:checked')].map(x => x.value); p.querySelector('#pq').oninput = e => p.querySelectorAll('.pick').forEach(r => r.hidden = !r.dataset.s.includes(e.target.value.toLowerCase())); p.addEventListener('change', () => { if (!ok.isConnected) return; const n = on().length; ok.disabled = !n; ok.style.opacity = n ? '' : .5; ok.textContent = n ? T('Add {0}', count(n, 'song')) : T('Add songs'); }); ok.onclick = () => { const l = on(); shut(); joinAlbum(to, l); };
+}); };
+
+/* ---------- new versions: CHANGELOG.md holds both the number and the words ---------- */
+let NOTES = [], fresh = null, lookedAt = 0, upping = false; const have = () => NOTES[0]?.v || VERSION, canUpdate = () => !framed && !!navigator.serviceWorker?.controller;
+const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
+const readNotes = t => {
+  const out = []; let e, g; for (const l of t.split(/\r?\n/)) { let m;
+    if (m = l.match(/^##\s*\[?v?(\d+\.\d+\.\d+)\]?(?:\s*[-–—(]?\s*(\d{4}-\d\d-\d\d))?/)) { out.push(e = { v: m[1], d: m[2] || '', intro: [], g: [] }); g = null; }
+    else if (!e || !l.trim()) continue; else if (m = l.match(/^###\s*(.+)/)) e.g.push(g = { h: m[1].trim(), l: [] });
+    else if (m = l.match(/^\s*[-*]\s+(.+)/)) { if (!g) e.g.push(g = { h: '', l: [] }); g.l.push(m[1]); } else if (g?.l.length && /^\s/.test(l)) g.l[g.l.length - 1] += ' ' + l.trim(); else (g ? g.l : e.intro).push(l.trim());
+  } return out;
+};
+const bold = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`([^`]+)`/g, '$1');
+const noteHTML = n => `<div class="nw" data-raw><p style="font-weight:700;font-size:20px" data-raw>Isai ${esc(n.v)}</p>${n.d ? `<p class="nd" data-raw>${new Date(n.d + 'T12:00').toLocaleDateString(LOC(), { day: 'numeric', month: 'long', year: 'numeric' })}</p>` : ''}${n.intro.map(x => `<p data-raw>${bold(x)}</p>`).join('')}${n.g.map(g => `${g.h ? `<h3 data-raw>${esc(T(g.h))}</h3>` : ''}<ul>${g.l.map(x => `<li data-raw>${bold(x)}</li>`).join('')}</ul>`).join('')}</div>`;
+const newsSheet = () => { if (!NOTES.length) return; CFG.seen = have(); saveCFG(); pop('What’s new', noteHTML(NOTES[0]) + `<div class="btns" style="margin-top:14px">${NOTES.length > 1 ? '<button class="pill soft" id="old">Earlier updates</button>' : ''}<button class="pill solid" data-a="shut">Continue</button></div>`, p => { const o = p.querySelector('#old'); if (o) o.onclick = () => { pop('Earlier updates', NOTES.slice(1).map(noteHTML).join('')); }; }); };
+const readyCard = () => {
+  const c = $('.upd'); if (!fresh || upping || !audio.paused || (CFG.later?.v === fresh.v && Date.now() - CFG.later.at < 864e5)) { if (!upping) c?.remove(); return; } if (c?.dataset.v === fresh.v) return; c?.remove();
+  const d = document.createElement('div'); d.className = 'upd glass'; d.dataset.v = fresh.v; d.setAttribute('role', 'status'); d.innerHTML = `<span><b>${esc(T('Isai {0} is ready', fresh.v))}</b><small>${esc(T('Takes a second. Your songs stay put.'))}</small></span><button class="pill later">${esc(T('Later'))}</button><button class="pill solid">${esc(T('Update'))}</button>`;
+  const [l, u] = d.querySelectorAll('button'); l.onclick = () => { CFG.later = { v: fresh.v, at: Date.now() }; saveCFG(); d.remove(); }; u.onclick = () => updateNow(d); $('#dock').prepend(d);
+  if (!calm.matches) d.animate([{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,1.1,.35,1)' });
+};
+const updateNow = async d => {
+  if (upping) return; upping = true; d.querySelectorAll('button').forEach(b => b.disabled = true); d.querySelector('small').textContent = T('Updating…'); audio.pause();
+  try {
+    await put('kv', { id: 'player', ...P, pos: loading ? P.pos : audio.currentTime || P.pos }); const w = navigator.serviceWorker.controller; if (!w) throw 0;
+    const a = await new Promise((res, rej) => { const c = new MessageChannel(), t = setTimeout(rej, 90000); c.port1.onmessage = e => { clearTimeout(t); res(e.data); }; w.postMessage({ update: fresh.v }, [c.port2]); }); if (!a.ok) throw 0; location.reload();
+  } catch { upping = false; d.remove(); toast('Couldn’t update. Check your connection and try again.'); setTimeout(readyCard, 6000); }
+};
+const lookForUpdate = async loud => {
+  if (!canUpdate() || upping || (!loud && (document.hidden || Date.now() - lookedAt < 3e5))) return; lookedAt = Date.now();
+  try { const q = await fetch('CHANGELOG.md?fresh=' + Date.now(), { cache: 'no-store' }); if (!q.ok) throw 0; const n = readNotes(await q.text())[0]; if (n && NOTES.length && newer(n.v, have())) { fresh = n; if (loud) { CFG.later = null; shut(); } readyCard(); } else if (loud) toast('You have the newest version'); navigator.serviceWorker.getRegistration().then(g => g?.update()).catch(() => {}); }
+  catch { if (loud) toast('Couldn’t check. Are you online?'); }
+};
+const startNotes = async () => {
+  try { const q = await fetch('CHANGELOG.md'); if (q.ok) NOTES = readNotes(await q.text()); } catch {} if (!NOTES.length) return;
+  if (!CFG.seen && CFG.opens < 2 && !songs.size) { CFG.seen = have(); saveCFG(); } else if (CFG.seen !== have()) setTimeout(function f(n = 0) { if ($('#veil').classList.contains('open') || npOpen || deskOpen || opening2) { if (n < 20) setTimeout(f, 1500, n + 1); return; } newsSheet(); }, calm.matches ? 900 : 1600);
+  setTimeout(lookForUpdate, 5000); setInterval(lookForUpdate, 18e5); document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(lookForUpdate, 1500); }); addEventListener('online', () => setTimeout(lookForUpdate, 1500));
+  audio.addEventListener('play', readyCard); audio.addEventListener('pause', () => setTimeout(readyCard, 1500));
+};
 
 /* ---------- actions ---------- */
 const usedList = () => { const l = P.tab === 'lists' && centred?.own && lists.get(centred.own); if (l) { l.last = Date.now(); put('lists', l).catch(() => {}); } };
 const A = {
-  plhelp: listHelp, golists() { shut(); pages = []; P.tab = 'lists'; $('#main').scrollTop = 0; render(); },
+  signin() { emailSheet(ACC?.email); }, account: accSheet, syncnow() { sync(true); }, showkey() { pop('Your recovery key', `<p class="rk" data-raw>${showKey(ACC.key)}</p><p class="sub" style="margin:0 10px 12px">Anyone with this key and your email could open your profile. Keep it private.</p><div class="btns"><button class="pill soft" id="cp">Copy key</button><button class="pill solid" data-a="shut">Done</button></div>`, p => p.querySelector('#cp').onclick = () => copyKey(showKey(ACC.key))); }, signout: signOut, delacc: delAcc, privacy: privacySheet, me: meSheet, news: newsSheet, upcheck() { lookForUpdate(true); }, plhelp: listHelp, golists() { shut(); pages = []; P.tab = 'lists'; $('#main').scrollTop = 0; render(); },
   net() { CFG.mode = isOnline() ? 'offline' : 'online'; const first = !CFG.hintNet; CFG.hintNet = true; saveCFG(); render(); toast(first ? (isOnline() ? 'Online: music from Spotify and YouTube Music' : 'Offline: only the songs on this device') : isOnline() ? 'Online' : 'Offline'); if (!calm.matches) $(isOnline() ? '#online' : '#home').animate([{ opacity: 0, transform: `translateX(${isOnline() ? 40 : -40}px)` }, { opacity: 1, transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.2,.9,.3,1)' }); },
   layout() { CFG.layout = CFG.layout === 'tiles' ? 'deck' : 'tiles'; saveCFG(); $('#main').scrollTop = 0; render(); if (!calm.matches) $(CFG.layout === 'tiles' ? '#grid' : '#deck').animate([{ opacity: 0, transform: 'scale(.94)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,.9,.3,1)' }); },
   pback: pageBack, person(b) { const n = b.dataset.n; if (!personOf(n)) return; shut(); if (npOpen) showNP(false); openPage({ kind: 'person', name: n }); }, tileopen(b) { const x = items[+b.dataset.i]; openPage({ kind: 'item', key: x.key, ids: x.ids }); }, prole(b) { pages[pages.length - 1].role = b.dataset.r; render(); }, splay() { playFrom(shown, 0, false); }, pface() { faceSheet(pages[pages.length - 1].name); }, pmenu() { personMenu(pages[pages.length - 1].name); }, allpeople: peopleSheet,
-  lang(b) { useLang(b.dataset.l); }, langs: langSheet, backup: backupSheet, files() { shut(); const f = $('#files'); f.value = ''; f.click(); }, folder() { shut(); const f = $('#dirs'); f.value = ''; f.click(); }, anyfile() { shut(); const f = $('#any'); f.value = ''; f.click(); },
+  lang(b) { useLang(b.dataset.l); }, langs: langSheet, backup: backupSheet, aadd() { intoSheet(centred); }, wlook() { const c = centred; shut(); lookAlbum(c.ids, true); }, wsee() { detailsSheet(centred.ids, FOUND.get(centred.key)); }, wmore() { aboutSheet(centred); }, files() { shut(); into = null; const f = $('#files'); f.value = ''; f.click(); }, folder() { shut(); const f = $('#dirs'); f.value = ''; f.click(); }, anyfile() { shut(); const f = $('#any'); f.value = ''; f.click(); },
   olink() { addLink(); }, olk(b) { openLink(ON.links[b.dataset.i]); }, opl(b) { openLink(ON.pl[b.dataset.i]); }, spc: spSheet, spoff() { ask('Disconnect Spotify?', 'Your Spotify playlists will leave Isai. Nothing changes in Spotify.', 'Disconnect', () => { ON.tok = null; ON.pl = []; ON.at = 0; spErr = ''; saveON(); render(); }); },
   hopen() { cur() ? showNP(true) : mixSheet(hmix[0]); }, hplay() { cur() ? toggle() : playFrom(hmix[0].ids, 0, false); }, hrec(b) { jump(hrec[b.dataset.i]); }, hnew(b) { jump(hnew[b.dataset.i]); }, hmix(b) { mixSheet(hmix[b.dataset.i]); }, 
   hgen(b) { genre = hgen[b.dataset.i].name; P.tab = 'songs'; pages = []; $('#main').scrollTop = 0; render(); save(); }, dnext() { dealNext(); }, dplay() { playFrom([...disc.slice(discAt), ...disc.slice(0, discAt)], 0, false); }, noname() { CFG.asked = true; saveCFG(); $('#ask')?.remove(); },
@@ -2653,7 +3048,7 @@ const A = {
   async drop(b) { const l = lists.get(centred.own); l.ids = l.ids.filter(i => i !== b.closest('.row').dataset.id); await put('lists', l); render(l.id); },
   card(b) { const i = +b.dataset.i; if (items[i] !== centred) return glide(i); if (centred.ids.length) centred.ids.includes(cur()?.id) ? showNP(true) : playFrom(centred.ids, P.shuffle ? null : 0); },
   cplay() { usedList(); playFrom(centred.ids, 0, false); }, cshuf() { usedList(); playFrom(centred.ids, null, true); }, cadd() { addTo(centred.own); },
-  cmenu() { const c = centred; target = c.ids.slice(); pop(raw(c.name), opts(c.own ? [['plus', 'Add or remove songs', 'cadd'], c.ids.length > 0 && ['grip', 'Reorder songs', 'cedit'], ['note', 'Edit name and cover', 'cname'], ['deckI', 'Use a photo as cover', 'cart'], ['x', 'Delete playlist', 'cdel']] : [['next', 'Play next', 'mnext'], ['queue', 'Add to queue', 'mqueue'], ['plus', 'Add to a playlist', 'mlist'], ['note', 'Edit details', 'medit'], ['spark', 'Tidy names', 'mtidy'], ['deckI', 'Edit album art', 'mart'], ['x', c.ids.length > 1 ? 'Delete album' : 'Delete song', 'mdel']])); },
+  cmenu() { const c = centred; target = c.ids.slice(); pop(raw(c.name), opts(c.own ? [['plus', 'Add or remove songs', 'cadd'], c.ids.length > 0 && ['grip', 'Reorder songs', 'cedit'], ['note', 'Edit name and cover', 'cname'], ['deckI', 'Use a photo as cover', 'cart'], ['x', 'Delete playlist', 'cdel']] : [['next', 'Play next', 'mnext'], ['queue', 'Add to queue', 'mqueue'], ['plus', 'Add to a playlist', 'mlist'], ['note', 'Edit details', 'medit'], isAlbum(c) && ['plus', 'Add songs to this album', 'aadd'], isAlbum(c) && ['globe', 'Look up album details', 'wlook'], ['spark', 'Tidy names', 'mtidy'], ['deckI', 'Edit album art', 'mart'], ['x', c.ids.length > 1 ? 'Delete album' : 'Delete song', 'mdel']])); },
   cedit() { shut(); editing = true; detail(); }, done() { editing = false; detail(); }, cname() { nameList(centred.own); }, cart() { editArt(centred.ids, centred.own); },
   cdel() { const c = centred; ask('Delete playlist?', T('{0} will be deleted. Its songs stay in your library.', c.name), 'Delete playlist', async () => { lists.delete(c.own); await del('lists', c.own); sweepArts(); render(); }); },
   mnext() { shut(); enqueue(target, true); }, mqueue() { shut(); enqueue(target); }, mlist() { pickList(target); }, medit() { editInfo(target); }, mart() { editArt(target); },
@@ -2665,9 +3060,9 @@ const A = {
   repeat() { P.repeat = { off: 'all', all: 'one', one: 'off' }[P.repeat]; warm(); nowUI(); save(); },
   sort() { P.sort = { title: 'artist', artist: 'recent', recent: 'title' }[P.sort]; songsView(); save(); toast({ title: 'Sorted by title', artist: 'Sorted by artist', recent: 'Newest first' }[P.sort]); }
 };
-const fav = async id => { const s = songs.get(id); s.fav = !s.fav; await put('songs', s); nowUI(); if (P.tab === 'lists') render(); toast(s.fav ? 'Added to favorites' : 'Removed from favorites'); };
+const fav = async id => { const s = songs.get(id); s.fav = !s.fav; await put('songs', s); stirSync(); nowUI(); if (P.tab === 'lists') render(); toast(s.fav ? 'Added to favorites' : 'Removed from favorites'); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) A[b.dataset.a]?.(b); });
-for (const q of ['#files', '#dirs', '#any']) $(q).addEventListener('change', e => e.target.files.length && importFiles([...e.target.files]));
+for (const q of ['#files', '#dirs', '#any']) $(q).addEventListener('change', e => { const to = q === '#files' ? into : null; into = null; if (e.target.files.length) importFiles([...e.target.files], to); });
 $('#q').addEventListener('input', () => { limit = 150; songsView(); });
 $('#deck').addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); glide((glideF ? aim : Math.round(at)) + d); } });
 let scrF = 0; $('#main').addEventListener('scroll', () => { swaySoon(); scrF ||= requestAnimationFrame(() => { scrF = 0; windowRows(); letterNow(); }); }, { passive: true });
@@ -2684,13 +3079,14 @@ addEventListener('drop', async e => { e.preventDefault(); document.body.classLis
     const on = await get('kv', 'online'); if (on) { delete on.id; Object.assign(ON, on); }
     const st = await get('kv', 'stats'); if (st) STATS.days = st.days || {}; for (const d of Object.keys(STATS.days).sort().slice(0, -60)) delete STATS.days[d];
     const pp = await get('kv', 'people'); if (pp?.all) Object.assign(PEOPLE, pp.all);
-    const k = await get('kv', 'player'); if (k) { delete k.id; const id = k.queue[k.qi]; Object.assign(P, k); P.queue = k.queue.filter(i => songs.has(i)); P.base = k.base.filter(i => songs.has(i)); P.qi = Math.max(0, P.queue.indexOf(id)); }
+    const ab = await get('kv', 'about'); if (ab) { ABOUT.all = ab.all || {}; ABOUT.no = ab.no || {}; } const k = await get('kv', 'player'); if (k) { delete k.id; const id = k.queue[k.qi]; Object.assign(P, k); P.queue = k.queue.filter(i => songs.has(i)); P.base = k.base.filter(i => songs.has(i)); P.qi = Math.max(0, P.queue.indexOf(id)); }
   } catch (e) { console.warn(e); }
   if (canVol && CFG.vol != null) audio.volume = CFG.vol;
   const spot0 = location.hash.slice(1); P.tab = ['albums', 'songs', 'lists'].includes(spot0) ? spot0 : 'home'; CFG.opens = (CFG.opens || 0) + 1; saveCFG();
   const back2 = await spReturn(); collect(); setLang(CFG.lang); useFont(); useGlass(); visUI(); render(); setTimeout(catchUp, 4000); if (cur()) { warm(); media(); } document.fonts?.load('800 40px Bricolage').catch(() => {}).then(() => { if (P.tab === 'home') greetUI(); if (back2) $('#intro').style.display = 'none'; else hello(); });
   if (isIOS && !installed && !framed) { const n = $('#install'); n.hidden = false; n.innerHTML = '<b>Add Isai to your Home Screen first.</b> Songs you add here in Safari won’t show up in the installed app. <button data-a="help" style="text-decoration:underline;font-weight:600;min-height:44px">Show me how</button>'; }
   if ('serviceWorker' in navigator && !framed) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if (!framed) startNotes(); startAcc(); if (CFG.tilt && CFG.glass === 'clear') { if (window.DeviceOrientationEvent?.requestPermission) addEventListener('click', () => leanOn(), { once: true }); else leanOn(); }
 })();
 }
 </script>
