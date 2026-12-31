@@ -8,13 +8,16 @@ A private, offline music player that runs in the browser and installs on your Ho
 2. Add an entry at the top of `CHANGELOG.md` with a new version number and what changed.
 3. Commit to `main`.
 
-Within a few minutes, everyone who opens Isai sees "Isai 15.0.1 is ready" and can tap **Update**. The same words appear on the What's new page. Without a new number in `CHANGELOG.md`, nobody is told and nobody gets the change.
+Within a few minutes, everyone who opens Isai sees a message such as "Isai 15.3 beta 2 is ready" and can tap **Update**. The same words appear on the What's new page. Without a new number in `CHANGELOG.md`, nobody is told and nobody gets the change.
 
-Version numbers have three parts:
+Isai is in beta, so every new version has `-beta` and a number at the end:
 
-- **Major** (15.0.0): a big release
-- **Minor** (15.1.0): a new feature
-- **Patch** (15.0.1): a fix
+- **15.3.0-beta.1**: the first test version of 15.3.0
+- **15.3.0-beta.2**: fixes and changes to it
+- **15.4.0-beta.1**: the first test version with the next new features
+- **15.4.0**: no `-beta` means an official release
+
+The three main parts are **major** (16.0.0, a big release), **minor** (15.4.0, new features) and **patch** (15.4.1, a fix). Always go up: Isai only offers a version that is higher than the one installed, and a beta counts as lower than its official release. Versions up to 15.2.1 came before this naming and were betas too.
 
 ## Files
 

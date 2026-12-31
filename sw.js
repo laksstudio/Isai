@@ -3,10 +3,13 @@
 // You don't need to edit this file for a new version: add an entry at the top of CHANGELOG.md instead.
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'font.woff2', 'icon-180.png', 'icon-512.png', 'CHANGELOG.md'];
 const POINT = 'isai-now';                       // remembers which complete copy is in use
-const topVersion = t => t.match(/^##\s*\[?v?(\d+\.\d+\.\d+)/m)?.[1];
+const topVersion = t => t.match(/^##\s*\[?v?(\d+\.\d+\.\d+(?:-[a-z]+\.\d+)?)/m)?.[1];
 
-let now;
-const current = async () => now ||= await (await (await caches.open(POINT)).match('now'))?.text();
+// Which copy to open. If the noted one is gone, use any complete copy, so Isai always opens.
+const current = async () => {
+  const v = await (await (await caches.open(POINT)).match('now'))?.text(); if (v && await caches.has('isai-' + v)) return v;
+  return (await caches.keys()).find(k => k.startsWith('isai-') && k !== POINT)?.slice(5);
+};
 
 // Download a whole version first, and only switch to it when every file has arrived.
 const fill = async want => {
@@ -14,9 +17,10 @@ const fill = async want => {
     const r = await fetch(f + tag, { cache: 'no-store' }); if (!r.ok || r.redirected) throw new Error(f + ' ' + r.status); return [f, r];
   }));
   const log = got.find(g => g[0] === 'CHANGELOG.md')[1], v = topVersion(await log.clone().text());
-  if (!v || (want && v !== want)) throw new Error('That version isn’t complete yet');
+  if (!v || (want && v !== want && !v.startsWith(want + '-')))   // versions before the betas ask for 15.3.0 and get 15.3.0-beta.1
+    throw new Error('That version isn’t complete yet');
   const c = await caches.open('isai-' + v); for (const [f, r] of got) await c.put(f, r);
-  await (await caches.open(POINT)).put('now', new Response(v)); now = v; return v;
+  await (await caches.open(POINT)).put('now', new Response(v)); return v;
 };
 const tidy = async () => { const v = await current(); if (!v) return; for (const k of await caches.keys()) if (/^(sleeve|isai)-/.test(k) && k !== POINT && k !== 'isai-' + v) await caches.delete(k); };
 

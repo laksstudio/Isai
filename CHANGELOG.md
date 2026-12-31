@@ -2,6 +2,20 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.3.0-beta.1 - 2026-12-31
+
+Isai now finds pictures of your artists by itself.
+
+### New
+
+- **Pictures for every artist.** Say yes once, and Isai adds a photo from Wikipedia for each artist it is sure about. New artists get theirs when you add songs. Only names are sent.
+- **Change any of them.** Tap the camera on an artist's page. A picture you choose is never replaced. "Not the right person?" goes back to initials for good.
+- **Beta versions.** Isai is still being made, so updates are now called betas.
+
+### Better
+
+- **Faces fit the circle.** Tall photos start at the top instead of cutting off the head.
+
 ## 15.2.1 - 2026-12-31
 
 ### Fixed
