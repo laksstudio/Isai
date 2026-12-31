@@ -1,6 +1,6 @@
 // Keeps the app itself on the phone so it opens with no signal.
 // Songs live in the browser's database, not here.
-const CACHE = 'isai-14';
+const CACHE = 'isai-14.2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'font.woff2', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

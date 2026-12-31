@@ -155,6 +155,7 @@ input::placeholder{color:inherit;opacity:.75}
 
 <div id="home" hidden></div><div id="online" hidden></div>
 <div id="tools" hidden><label class="find glass"><svg class="i"><use href="#search"/></svg><input id="q" type="search" placeholder="Search songs" aria-label="Search songs" autocomplete="off"></label><button class="ib glass" data-a="shufall" aria-label="Shuffle all songs"><svg class="i"><use href="#shuf"/></svg></button><button class="ib glass" data-a="sort" aria-label="Sort songs"><svg class="i"><use href="#sort"/></svg></button></div>
+<button id="tdb" class="pill glass" data-a="tidyall" hidden><svg class="i"><use href="#spark"/></svg><span>Tidy names</span></button>
 <div id="gen" role="group" aria-label="Genre" hidden></div>
 <section id="page" hidden></section>
 <div id="deck" tabindex="0" role="group" aria-label="Cover deck, use left and right arrows"></div>
@@ -263,7 +264,7 @@ nav.glass{position:fixed;left:14px;top:14px;bottom:14px;width:204px;height:auto;
 .dropping::after{content:attr(data-drop);position:fixed;inset:14px;z-index:99;border-radius:30px;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--b-b);box-shadow:inset 0 0 0 3px var(--acc)}
 }
 @media (max-width:359px){.flip2{width:66px}.flip2[aria-checked=true] i{transform:translateX(22px)}header{gap:7px;padding-inline:14px}header .ib{width:44px}}
-html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}html:not([lang=en]) nav button{font-size:12px}.railed #tools{padding-right:32px}.railed #gen{margin-right:30px}@media (min-width:900px) and (min-height:520px){.ask{margin-inline:20px}}
+html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}html:not([lang=en]) nav button{font-size:12px}.athome #addb{order:-1}.athome #ttl{order:-2}#addb.gone{visibility:hidden}[data-look=light] #pop .btns.foot{background:#f6f4f8}[data-look=dark] #pop .btns.foot{background:#2a2a30}html:not([lang=en]) #pop .btns.foot .pill{font-size:15px;padding-inline:8px}#tdb:not([hidden]){display:flex}#tdb{width:calc(100% - 28px);margin:0 auto 12px;justify-content:center}.railed #tdb{width:calc(100% - 44px);margin-left:14px!important}.tdg{margin:0 4px 10px;border-radius:20px;background:var(--fill);padding:4px 14px}.tdg h3{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;font-size:16px;font-weight:700}.tdg h3 button{min-height:44px;padding:0 0 0 14px;font-size:14px;font-weight:600;text-decoration:underline;flex:none}.tdr{display:flex;width:100%;text-align:start;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 62px}.tdx{flex:1;min-width:0}.tdx s{display:block;font-size:14px;opacity:.72;overflow-wrap:anywhere}.tdx b{display:block;font-size:16px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}.tdx small{display:block;font-size:13px;opacity:.72}.tck{width:28px;height:28px;border-radius:14px;flex:none;display:grid;place-items:center;box-shadow:inset 0 0 0 2px var(--fill),inset 0 0 0 2px var(--line)}.tck svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}.tdr[aria-checked=true] .tck{background:var(--key);color:var(--on);box-shadow:none}.tdr[aria-checked=true] .tck svg{opacity:1}.tdr[aria-checked=false] s{text-decoration:none;opacity:1}.tdr[aria-checked=false] b{opacity:.72;font-weight:500}.tst.act{display:flex;align-items:center;gap:14px;padding:7px 8px 7px 20px;pointer-events:auto}.tst.act .pill{position:relative;height:44px;padding:0 18px}.railed #tools{padding-right:32px}.railed #gen{margin-right:30px}@media (min-width:900px) and (min-height:520px){.ask{margin-inline:20px}}
 </style>
 <div id="dock">
 <div id="mini" class="mini glass glow" hidden><button class="go" data-a="open" aria-label="Open player"><img alt=""><span class="tx"><b class="cut"></b><span class="sub cut"></span></span></button><button class="ib" data-a="toggle"></button><button class="ib" data-a="next" aria-label="Next song"><svg class="i f"><use href="#next"/></svg></button></div>
@@ -824,6 +825,27 @@ My music|என் இசை
 and everything you’ve added still plays.|நீங்கள் சேர்த்தவை எல்லாம் ஒலிக்கும்.
 Classical|செவ்வியல்
 Instrumental|கருவி இசை
+name|பெயர்|పేరు|പേര്|ಹೆಸರು
+names|பெயர்கள்|పేర్లు|പേരുകൾ|ಹೆಸರುಗಳು
+Tidy names|பெயர்களைச் சீராக்கு|పేర్లు సరిచేయి|പേരുകൾ ശരിയാക്കുക|ಹೆಸರು ಸರಿಪಡಿಸಿ
+Tidy {0}|{0}: சீராக்கு|{0} సరిచేయి|{0} ശരിയാക്കുക|{0} ಸರಿಪಡಿಸಿ
+Tidy new songs|புதிய பாடல்களைச் சீராக்கு|కొత్త పాటలు సరిచేయి|പുതിയ പാട്ടുകൾ ശരിയാക്കുക|ಹೊಸ ಹಾಡು ಸರಿಪಡಿಸಿ
+Clean up names as you add songs|பாடல்களைச் சேர்க்கும்போதே பெயர்களைச் சீராக்கும்|పాటలు జోడించేటప్పుడే పేర్లు సరిచేస్తుంది|ചേർക്കുമ്പോൾ തന്നെ പേരുകൾ ശരിയാക്കും|ಸೇರಿಸುವಾಗಲೇ ಹೆಸರು ಸರಿಪಡಿಸುತ್ತದೆ
+Titles|தலைப்புகள்|శీర్షికలు|തലക്കെട്ടുകൾ|ಶೀರ್ಷಿಕೆಗಳು
+Credits|கலைஞர்கள்|కళాకారులు|കലാകാരർ|ಕಲಾವಿದರು
+Albums and genres|ஆல்பங்களும் வகைகளும்|ఆల్బమ్‌లు, రకాలు|ആൽബങ്ങളും വിഭാഗങ്ങളും|ಆಲ್ಬಂ ಮತ್ತು ಪ್ರಕಾರ
+Same person, two spellings|ஒருவர், இரண்டு எழுத்துகள்|ఒకే వ్యక్తి, రెండు రకాలు|ഒരാൾ, രണ്ട് എഴുത്ത്|ಒಬ್ಬರೇ, ಎರಡು ಕಾಗುಣಿತ
+Tap anything you want to keep as it is. Guesses start unticked.|மாற்ற வேண்டாதவற்றைத் தட்டுங்கள். உறுதியில்லாதவை தேர்வாகாமல் இருக்கும்.|మార్చకూడని వాటిని నొక్కండి. ఖచ్చితం కానివి ఎంపిక కావు.|മാറ്റേണ്ടാത്തവയിൽ തൊടുക. ഉറപ്പില്ലാത്തവ തിരഞ്ഞെടുത്തിട്ടില്ല.|ಬದಲಿಸಬಾರದ್ದನ್ನು ಒತ್ತಿ. ಖಚಿತವಲ್ಲದವು ಆಯ್ಕೆಯಾಗಿಲ್ಲ.
+Untick all|எதுவும் வேண்டாம்|అన్నీ తీసేయి|ഒന്നും വേണ്ട|ಯಾವುದೂ ಬೇಡ
+Tick all|அனைத்தும்|అన్నీ ఎంచు|എല്ലാം|ಎಲ್ಲಾ
+Left empty|காலியாக இருக்கும்|ఖాళీగా ఉంటుంది|ഒഴിഞ്ഞിരിക്കും|ಖಾಲಿ ಇರುತ್ತದೆ
+Empty|காலி|ఖాళీ|ഒഴിവ്|ಖಾಲಿ
+Every name already looks tidy.|எல்லாப் பெயர்களும் ஏற்கனவே சீராக உள்ளன.|అన్ని పేర్లు ఇప్పటికే సరిగా ఉన్నాయి.|എല്ലാ പേരുകളും ശരിയാണ്.|ಎಲ್ಲಾ ಹೆಸರು ಈಗಾಗಲೇ ಸರಿಯಾಗಿವೆ.
+Undo the last tidy|கடைசியாகச் சீராக்கியதைத் திரும்பப் பெறு|చివరి మార్పును రద్దు చేయి|അവസാന മാറ്റം പഴയപടിയാക്കുക|ಕೊನೆಯ ಬದಲಾವಣೆ ಹಿಂತೆಗೆ
+Show names you kept before|முன்பு விட்டவற்றைக் காட்டு|ముందు ఉంచినవి చూపు|മുൻപ് നിലനിർത്തിയവ കാണിക്കുക|ಹಿಂದೆ ಉಳಿಸಿದವನ್ನು ತೋರಿಸಿ
+{0} put back|பழையபடி மாறியவை: {0}|{0} తిరిగి మార్చబడ్డాయి|{0} പഴയപടിയായി|{0} ಹಿಂದಿನಂತೆ ಮಾಡಲಾಗಿದೆ
+Checking names|பெயர்களைச் சரிபார்க்கிறது|పేర్లు చూస్తోంది|പേരുകൾ നോക്കുന്നു|ಹೆಸರು ನೋಡಲಾಗುತ್ತಿದೆ
+Nothing to undo|திரும்பப் பெற எதுவும் இல்லை|రద్దు చేయడానికి ఏమీ లేదు|പഴയപടിയാക്കാൻ ഒന്നുമില്ല|ಹಿಂತೆಗೆಯಲು ಏನೂ ಇಲ್ಲ
 </script>
 <script>
 {
@@ -851,7 +873,7 @@ const loc = h => D ? h.replace(/(<[^>]*>)([^<>]+)(?=<|$)/g, (m, tag, x) => { if 
 const raw = t => '\u2060' + t;           // a library name used as a title: keep it as it is
 const framed = window.top !== window;
 const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-const VERSION = 14, inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+const VERSION = 14.2, inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
 document.documentElement.style.setProperty('--air', inApp ? '10px' : '0px');
 // If the page is still short a moment after opening, ask for the full height in plain pixels too.
 const fill = () => { if (inApp) document.documentElement.style.minHeight = innerHeight > innerWidth && screenTall() - innerHeight > 1 ? screenTall() + 'px' : document.documentElement.style.minHeight && innerHeight > innerWidth ? screenTall() + 'px' : ''; };
@@ -899,7 +921,7 @@ const memo = f => { const c = new Map(); let v = -1; return (...a) => { if (v !=
 const P = { queue: [], qi: 0, base: [], shuffle: false, repeat: 'off', pos: 0, sort: 'title', tab: 'home' };
 let sleep = null, npOpen = false, editing = false, centred = null, items = [], shown = [], limit = 150;
 // Choices made in Settings
-const CFG = { mode: 'offline', name: '', greet: 'mix', lang: 'en', layout: 'deck', lite: false, intro: true, opens: 0, font: 'isai', glass: 'clear', look: 'light', tint: 'isai', paper: true, vis: false, face: 'digital', h24: /h23|h24/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || ''), awake: true, side: true, eqOn: false, eq: [0, 0, 0, 0, 0, 0, 0], eqName: 'Flat' };
+const CFG = { mode: 'offline', name: '', greet: 'mix', lang: 'en', layout: 'deck', lite: false, autoTidy: true, intro: true, opens: 0, font: 'isai', glass: 'clear', look: 'light', tint: 'isai', paper: true, vis: false, face: 'digital', h24: /h23|h24/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || ''), awake: true, side: true, eqOn: false, eq: [0, 0, 0, 0, 0, 0, 0], eqName: 'Flat' };
 // Apart from Isai's own, these all come with iPhone, so they work offline with nothing to download. Tamil text uses the phone's Tamil font.
 const FONTS = { isai: ['Isai', 'Bricolage'], sf: ['San Francisco', '-apple-system, system-ui'], round: ['Rounded', 'ui-rounded, "SF Pro Rounded"'], york: ['New York', 'ui-serif, "New York"'], avenir: ['Avenir', '"Avenir Next"'], futura: ['Futura', 'Futura'], gill: ['Gill Sans', '"Gill Sans"'], optima: ['Optima', 'Optima'], georgia: ['Georgia', 'Georgia'], didot: ['Didot', 'Didot'], type: ['Typewriter', '"American Typewriter"'], mono: ['Mono', 'ui-monospace, Menlo'] };
 const hasFont = k => { if (k === 'isai' || k === 'sf') return true; const g = document.createElement('canvas').getContext('2d'), w = f => { g.font = '40px ' + f; return g.measureText('Isai mgWQ 0123').width; }, f = FONTS[k][1]; return ['serif', 'sans-serif', 'monospace'].some(b => Math.abs(w(f + ',' + b) - w(b)) > .5) && !(w(f + ',serif') !== w(f + ',monospace')); };
@@ -1179,7 +1201,8 @@ const addSong = async (name, buf, type, preset) => {
   const t = preset || readTags(buf);
   const base = tidy(name.replace(/\.\w+$/, '').replace(/^\d{1,3}[\s._-]+(?=\D)/, ''), t.artist), cut = t.artist ? [base] : base.split(' - ');
   const s = { id: uid(), title: t.title || (cut.length > 1 ? cut.slice(1).join(' - ') : base) || 'Untitled', artist: t.artist || (cut.length > 1 ? cut[0] : ''), album: t.album || '', albumArtist: t.albumArtist || '', track: parseInt(t.track) || 0, disc: parseInt(t.disc) || 0, genre: cleanGenre(t.genre), composer: t.composer || '', lyricist: t.lyricist || '', file: name, size: buf.byteLength, added: Date.now(), fav: false, demo: !!preset };
-  for (const o of songs.values()) if (o.size === s.size && (o.file === name || (o.title === s.title && o.artist === s.artist))) return 'dup';
+  if (!preset) autoTidy(s); const plain = strict(tidy(s.title, s.artist));
+  for (const o of songs.values()) if (o.size === s.size && (o.file === name || strict(tidy(o.title, o.artist)) === plain)) return 'dup';
   try { s.dur = await probe(blob); }
   catch { // the phone's player says no: see whether its decoder can still read the file, and if so convert it when played
     if (mime === 'audio/mp4' && locked(buf)) throw new Error('locked');
@@ -1443,7 +1466,7 @@ const songsView = () => {
   const gs = known('genre').filter(g => g.n), g = $('#gen'), left = g.scrollLeft; if (!gs.some(x => x.name === genre)) genre = '';
   g.hidden = !gs.length; g.innerHTML = [{ name: '' }, ...gs].map(x => `<button data-a="genre" data-g="${esc(x.name)}" aria-pressed="${x.name === genre}">${esc(T(x.name || 'All'))}</button>`).join(''); g.scrollLeft = left;
   const q = $('#q').value.trim().toLowerCase(), l = sorted().filter(s => (!genre || split(s.genre).includes(genre)) && (!q || (s.title + ' ' + s.artist + ' ' + s.album + ' ' + (s.genre || '') + ' ' + (s.composer || '') + ' ' + (s.lyricist || '')).toLowerCase().includes(q)));
-  shown = l.map(s => s.id); drawList();
+  shown = l.map(s => s.id); drawList(); tidyBtn();
   $('#foot').textContent = l.length ? count(l.length, 'song') : T('No songs match that search.'); letters2(P.sort === 'recent' ? [] : l.map(s => P.sort === 'artist' ? s.artist : s.title), 'v', i => { const v = $('#list'), m = $('#main'); m.scrollTop += v.getBoundingClientRect().top - m.getBoundingClientRect().top + i * ROWH - 90; });
 };
 const cover = p => p.custom || P.tab === 'albums' || new Set(p.ids.slice(0, 4).map(i => songs.get(i)?.art)).size < 4 ? (p.art ? `<img alt="" src="${url(p.art, 'm')}" data-m="${p.art}" decoding="async">` : `<span class="none">${ico('queue')}</span>`) : `<span class="mos">${p.ids.slice(0, 4).map(i => `<img alt="" src="${url(songs.get(i).art)}">`).join('')}</span>`;
@@ -1591,11 +1614,12 @@ const render = key => {
   document.body.classList.toggle('athome', home && !pg); if (home && !pg) greetUI(); else { $('#ttl').textContent = pg ? '' : T({ home: '', albums: 'Albums', songs: 'Songs', lists: 'Playlists' }[P.tab]); $('#ttl').removeAttribute('aria-label'); }
   document.querySelectorAll('nav button').forEach(b => b.dataset.t === P.tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   const addB = $('#addb'), net = home && isOnline() && !pg; addB.dataset.a = P.tab === 'lists' ? 'newlist' : 'add'; addB.setAttribute('aria-label', T(P.tab === 'lists' ? 'New playlist' : 'Add songs'));
-  moveBlob(); hush2('#bk', !pg); hush2('#net', !home || !!pg); hush2('#lay', !deck || none || !!pg); $('#lay').innerHTML = ico(tiles ? 'deckI' : 'tilesI'); $('#lay').setAttribute('aria-label', T(tiles ? 'Show as a deck' : 'Show as tiles')); addB.hidden = none || !!pg || net; netUI();
+  moveBlob(); hush2('#bk', !pg); hush2('#net', !home || !!pg); hush2('#lay', !deck || none || !!pg); $('#lay').innerHTML = ico(tiles ? 'deckI' : 'tilesI'); $('#lay').setAttribute('aria-label', T(tiles ? 'Show as a deck' : 'Show as tiles')); addB.hidden = none && !net || !!pg; addB.classList.toggle('gone', net); netUI();
   hush2('#online', !net); hush2('#empty', !none || net); hush2('#home', !home || none || net || !!pg); hush2('#tools', none || deck || home || !!pg); if (none || deck || home || pg) $('#gen').hidden = true;
   hush2('#deck', none || !deck || tiles || !!pg); hush2('#grid', none || !tiles || !!pg); hush2('#page', !pg); hush2('#info', none || (pg ? pg.kind !== 'item' : !deck || tiles)); $('#foot').hidden = none; $('#ppl').hidden = true; if (pg || none || home) { letters2([], 'v'); }
   if ($('#grid').hidden && $('#grid').firstChild) { gridEye?.disconnect(); $('#grid').innerHTML = ''; } if ($('#deck').hidden && $('#deck').firstChild) $('#deck').innerHTML = ''; if (($('#home').hidden) && $('#home').firstChild) { heroEye?.disconnect(); $('#home').innerHTML = ''; } if (!pg) $('#page').innerHTML = '';
   if (net) { shown = []; centred = null; $('#list').hidden = $('#foot').hidden = true; onlineView(); } else if (none) { shown = []; centred = null; drawList(); emptyUI(); } else if (pg) pg.kind === 'person' ? personView(pg) : itemView(pg); else if (home) homeView(); else if (tiles) { $('#foot').textContent = ''; gridView(key); } else deck ? deckView(key) : songsView();
+  if (P.tab !== 'songs' || pg || none) $('#tdb').hidden = true;
   fitTitle(); nowUI(); visGo();
 };
 const emptyUI = () => { $('#e1').textContent = T('Your music, kept with you'); $('#e-l').innerHTML = Object.entries(LANGS).map(([k, l]) => `<button data-a="lang" data-l="${k}" lang="${k}" aria-pressed="${k === lang}">${l[0]}</button>`).join(''); const i = $('#e-n'); $('#e-nf').hidden = !!CFG.name && document.activeElement !== i; if (document.activeElement !== i) i.value = CFG.name; };
@@ -2127,11 +2151,12 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) retur
 
 /* ---------- sheets, toast, drag to reorder ---------- */
 let toastT, back = null, onClose = null;
-const toast = (m, stay, part) => { m = T(m);
+const toast = (m, stay, part, act) => { m = T(m);
   const t = $('#toast'); let d = t.querySelector('.tst:not(.out)');
   if (!d || !d.dataset.stay) { t.innerHTML = '<div class="glass tst"><i style="width:0"></i><span></span></div>'; d = t.firstChild; }      // a running count updates in place
-  d.dataset.stay = stay ? 1 : ''; d.lastChild.textContent = m; requestAnimationFrame(() => d.firstChild.style.width = part ? part * 100 + '%' : 0);
-  clearTimeout(toastT); if (!stay) toastT = setTimeout(() => { d.classList.add('out'); setTimeout(() => d.remove(), calm.matches ? 0 : 280); }, 3600);
+  d.dataset.stay = stay ? 1 : ''; d.querySelector('span').textContent = m; requestAnimationFrame(() => d.firstChild.style.width = part ? part * 100 + '%' : 0);
+  d.querySelector('button')?.remove(); if (act) { const b = document.createElement('button'); b.className = 'pill solid'; b.textContent = T(act[0]); b.onclick = () => { d.remove(); act[1](); }; d.append(b); d.classList.add('act'); }
+  clearTimeout(toastT); if (!stay) toastT = setTimeout(() => { d.classList.add('out'); setTimeout(() => d.remove(), calm.matches ? 0 : 280); }, act ? 9000 : 3600);
 };
 const pop = (title, html, bind) => { title = title[0] === '\u2060' ? title.slice(1) : T(title); html = loc(html); const v = $('#veil'), p = $('#pop'); if (!v.classList.contains('open')) back = document.activeElement; onClose = null; p.style.cssText = ''; p.setAttribute('aria-label', title); p.innerHTML = `<div class="ph"><h2>${esc(title)}</h2><button class="ib" data-a="shut" aria-label="${T('Close')}">${ico('x')}</button></div><div class="pb">${html}</div>`; v.classList.add('open'); inertBg(true); p.focus({ preventScroll: true }); bind?.(p); };
 const inertBg = on => { document.body.classList.toggle('back', on); if (!on) visGo(); $('#main').inert = $('#dock').inert = on || npOpen || deskOpen; $('#np').inert = on || deskOpen || !npOpen; };
@@ -2235,7 +2260,88 @@ const editInfo = ids => {
   });
 };
 /* Shown after adding songs, and for "Edit details" on an album: everything for a whole album at once. */
-const tidy = (t, by) => { let v = t.replace(/_/g, ' ').replace(/^\s*\d{1,3}(?:\s*[.)]\s*|\s+-\s*|\s*-\s+)(?=\D)/, '').replace(/\s*[\[(][^\])]*(?:official|lyric|audio|video|\bhd\b|\bhq\b|kbps|www\.|\.(?:com|in|net|org|info))[^\])]*[\])]/gi, '').replace(/\s*[-–|]*\s*(?:www\.)?[\w-]+\.(?:com|in|net|org|info|co|mobi|fm|me|to)\b/gi, '').replace(/\s*[-–]?\s*\d{2,3}\s*kbps/gi, ''); if (by && v.toLowerCase().startsWith(by.toLowerCase() + ' - ')) v = v.slice(by.length + 3); return v.replace(/\s{2,}/g, ' ').replace(/^[\s\-–|]+|[\s\-–|]+$/g, '') || t; };
+/* ---------- tidy names: titles, credits and spellings, all worked out on this device ---------- */
+const SITE_ = '(?:mass[\\s-]?tamilans?|isai[\\s-]?mini|star[\\s-]?musiq|tamil[\\s-]?wire|kutty[\\s-]?web|sensongs(?:[\\s-]?mp3)?|naa[\\s-]?songs|pagal[\\s-]?(?:world|songs?)|dj[\\s-]?punjab|mr[\\s-]?jatt|songs[\\s-]?pk|tamil[\\s-]?(?:tunes|anda|dada|rockers|yogi|mp3(?:[\\s-]?songs?)?)|friends[\\s-]?tamil[\\s-]?mp3|(?:123|v|high)[\\s-]?musiq|mp3[\\s-]?(?:mad|khan|tau|skull)|web[\\s-]?music|atozmp3|cinemavilla|vmusiq)(?:\\.[a-z]{2,6}){0,2}';
+const DOM_ = '(?:https?:\\/\\/\\S+|www\\.[\\w.-]+(?:\\/\\S*)?|[\\w-]{3,}\\.(?:com|net|org|info|mobi|dev|site|online|club|xyz|pro|biz|co\\.in)\\b(?:\\/\\S*)?|[\\w-]{5,}\\.(?:in|co|fm|me|to|so|io|cc|tv|ws)\\b(?:\\/\\S*)?)';
+const RX = { box: new RegExp('\\s*[\\[({][^\\])}]*(?:\\b' + SITE_ + '|' + DOM_ + '|\\d{2,3}\\s*kbps|\\bofficial\\b|\\blyric(?:s|al)?\\b|\\b(?:full )?(?:audio|video)(?: song)?\\b|\\bhd\\b|\\bhq\\b)[^\\])}]*[\\])}]', 'gi'), site: [SITE_, DOM_].map(x => new RegExp('(?:[\\s\\-–|:~@]|\\b(?:downloaded?|from|by|visit)\\s)*(?<![\\p{L}\\p{N}])(?:(?:https?:\\/\\/)?(?:www\\.)?' + x + ')(?![\\p{L}\\p{N}])', 'giu')), from: /\s*[-–]?\s*(?:[\[({]\s*from\s+(?:the (?:film|movie)\s+)?["“”„'‘’]?([^\])}"“”]{1,60}?)["“”'’]?\s*[\])}]|\bfrom\s+(?:the (?:film|movie)\s+)?["“„]([^"“”„]{1,60}?)["”])/i };
+const deJunk = t => String(t || '').replace(/_/g, ' ').replace(RX.box, '').replace(RX.site[0], ' ').replace(RX.site[1], ' ').replace(/\s*[-–]?\s*\b\d{2,3}\s*kbps\b/gi, '').replace(/[\[({]\s*[\])}]/g, '').replace(/\s{2,}/g, ' ').replace(/^[\s\-–|:~,]+|[\s\-–|:~,]+$/g, '');
+const cap = w => w.toLowerCase().replace(/(^|[\s(\["“\-/.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+// Only names written all in capitals or all in small letters are changed. Short ones such as KGF or SPB stay.
+const caseUp = (t, who) => { if (!/[A-Za-z]/.test(t)) return t; const low = /\p{Ll}/u.test(t), up = /\p{Lu}/u.test(t); if (low && up) return t; if (low) return cap(t); const l = t.match(/\p{L}+/gu) || []; if (!l.some(w => w.length > (who ? 3 : 4)) && !(l.length > 1 && !who && l.join('').length > 5)) return t; return t.replace(/\p{L}[\p{L}'’]*/gu, w => w.length <= (who ? 3 : 1) || (w.length <= 4 && !/[AEIOUY]/.test(w)) || /^(?:II|III|IV|VI{0,3}|IX)$/.test(w) ? w : cap(w)); };
+const cleanTitle = (t, x = {}) => {
+  let v = String(t || '').replace(/\.(?:mp3|m4a|flac|wav|aac|ogg|opus)$/i, '').replace(/_/g, ' '), film = ''; v = v.replace(RX.from, (m, a, b) => (film = deJunk(a || b), ''));
+  v = deJunk(v).replace(/^\s*(?:\d{1,2}-)?\d{1,3}(?:\s*[.)]\s*|\s+-\s*|\s*-\s+)(?=\D)/, '').replace(/^0\d\s+(?=\D)/, ''); if (x.track) v = v.replace(new RegExp('^0*' + x.track + '\\s+(?=\\p{L}{3})', 'u'), '');
+  const is = q => q && [x.album, film, ...split(x.artist), ...split(x.composer), ...split(x.albumArtist)].some(n => n && n.length > 2 && strict(n) === strict(q)); let p = v.split(/\s+[-–|]\s+/); while (p.length > 1 && is(p[0])) p.shift(); while (p.length > 1 && is(p[p.length - 1])) p.pop(); if (p.length < v.split(/\s+[-–|]\s+/).length) v = p.join(' - ');
+  v = v.replace(/^[\s\-–|]+|[\s\-–|]+$/g, ''); return { title: /[\p{L}\p{N}]/u.test(v) ? caseUp(v) : t, film };
+};
+const tidy = (t, by) => cleanTitle(t, { artist: by }).title || t;
+const strict = n => String(n || '').toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]/gu, '');
+const DUO = /^(?:vishal.*shekhar|shankar.*ganesh|vis[wv]anathan.*ramamo+rthy|laxmikant.*pyarelal|kalyanji.*anandji|nadeem.*shravan|jatin.*lalit|ajay.*atul|salim.*sulaiman|sachin.*jigar|vivek.*mervin|anand.*milind|simon.*garfunkel|earth.*fire)$/i;
+const cleanNames = (t, sureAnd) => {
+  let v = deJunk(t).replace(/^(?:singers?|vocals?|music(?: by| director)?|composers?|composed by|lyrics?(?: by)?|lyricist|artists?)\s*[:\-]\s*/i, '').replace(/\s*[;|]\s*/g, ', ').replace(/(\p{L}{3,})\s*\/\s*(?=\p{L})|\s+\/\s+/gu, (m, a) => (a || '') + ', ');
+  if (sureAnd) v = v.split(',').map(p => DUO.test(p.trim()) ? p : p.replace(/\s*&\s*/g, ', ')).join(','); const seen = new Set();
+  return v.split(',').map(p => caseUp(p.replace(/\s+/g, ' ').trim(), 1)).filter(p => p && !/^(?:<?unknown>?(?: artist)?|n\/a|none|null)$/i.test(p) && !seen.has(strict(p) || p) && seen.add(strict(p) || p)).join(', ');
+};
+const CRED = { artist: 'Singers', composer: 'Composer', lyricist: 'Lyricist', albumArtist: 'Album artist' };
+// What is certain for one song, and what is only a guess.
+const fixesOf = (s, isPerson) => {
+  const sure = {}, maybe = [], put2 = (k, v) => { if (v !== (s[k] || '')) sure[k] = v; };
+  for (const k in CRED) if (s[k]) { const v = cleanNames(s[k], k === 'artist'); put2(k, v); const w = v.split(',').map(p => DUO.test(p.trim()) ? p : p.replace(/\s+(?:&|and)\s+/gi, ', ')).join(','); if (w !== v) { if (split(w).every(isPerson)) put2(k, w); else maybe.push({ k, from: v, set: { [k]: w } }); } }
+  if (s.album) { const a = deJunk(s.album); put2('album', a ? caseUp(a) : ''); } if (s.genre) put2('genre', deJunk(s.genre));
+  const x = { ...s, ...sure }, c = cleanTitle(s.title, x); put2('title', c.title); if (c.film && !x.album) sure.album = caseUp(c.film);
+  if (!x.artist) { const p = c.title.split(/\s+[-–|]\s+/); if (p.length === 2) { const a = isPerson(p[0]), b = isPerson(p[1]), set = a && !b ? { title: p[1], artist: p[0] } : { title: p[0], artist: cleanNames(p[1], 1) }; if (a !== b) Object.assign(sure, set); else maybe.push({ k: 'title', from: c.title, set }); } }
+  return { sure, maybe };
+};
+const formal = n => n.replace(/(\p{Lu})\.\s*(?=\p{Lu}[\p{Ll}])/gu, '$1. ');
+const bestName = m => { const l = [...m].sort((a, b) => /\p{L}\./u.test(b[0]) - /\p{L}\./u.test(a[0]) || (/\p{Ll}/u.test(b[0]) - /\p{Ll}/u.test(a[0])) || b[1] - a[1] || cmp(a[0], b[0])); return formal(l[0][0]); };
+const tidyPlan = memo(() => {
+  const now = people(), isP = n => { const p = now.get(pkey(n)); return !!p && p.all.size > 1; }, out = new Map(), ppl = new Map(), no = new Set(CFG.tidyNo || []);
+  const add = (g, k, from, set, sure, id) => { const key = [k, from, ...Object.entries(set).flat()].join('\u0001') + (k === 'title' ? id : ''); if (no.has(key)) return; const o = out.get(key); o ? o.ids.push(id) : out.set(key, { key, g, k, from, set, sure, ids: [id] }); };
+  for (const s of songs.values()) {
+    const { sure, maybe } = fixesOf(s, isP), split1 = sure.artist && !s.artist && sure.title;
+    for (const k in sure) { if (split1 && k === 'artist') continue; add(k === 'title' ? 0 : CRED[k] ? 1 : 2, k, s[k] || '', split1 && k === 'title' ? { title: sure.title, artist: sure.artist } : { [k]: sure[k] }, 1, s.id); }
+    for (const m of maybe) add(m.k === 'title' ? 0 : 1, m.k, m.from, m.set, 0, s.id);
+    for (const k in CRED) for (const n of split(sure[k] ?? s[k])) { if (VAR.test(n)) continue; const q = strict(n); if (!q) continue; const m = ppl.get(q) || ppl.set(q, new Map()).get(q); m.set(n, (m.get(n) || 0) + 1); }
+  }
+  const canon = []; for (const [q, m] of ppl) { const to = bestName(m), olds = [...m.keys()].filter(n => n !== to); canon.push({ q, to, n: [...m.values()].reduce((a, b) => a + b, 0) }); if (m.size > 1 && olds.length) { const key = 'p\u0001' + olds.join('\u0001') + '\u0001' + to; if (!no.has(key)) out.set(key, { key, g: 3, who: olds, to, sure: 1 }); } }
+  canon.sort((a, b) => b.n - a.n); const gone = new Set(); let guess = 0;
+  for (let i = 0; i < canon.length && guess < 40; i++) for (let j = i + 1; j < canon.length && guess < 40; j++) { const a = canon[i], b = canon[j]; if (gone.has(b.q) || gone.has(a.q) || a.q[0] !== b.q[0] || Math.abs(a.q.length - b.q.length) > 4 || !alike(a.to, b.to)) continue; const key = 'p\u0001' + b.to + '\u0001' + a.to; if (no.has(key)) continue; gone.add(b.q); guess++; out.set(key, { key, g: 3, who: [b.to], to: a.to, sure: 0 }); }
+  return [...out.values()].sort((a, b) => a.g - b.g || b.sure - a.sure);
+});
+const FIELDS = ['title', 'artist', 'composer', 'lyricist', 'albumArtist', 'album', 'genre'];
+// New songs: the certain fixes are made on the way in, and a name you already have is spelled the way you have it.
+const autoTidy = s => {
+  if (!CFG.autoTidy) return s; const now = people(); Object.assign(s, fixesOf(s, n => now.has(pkey(n))).sure); const m = new Map(); for (const p of now.values()) if (!m.has(strict(p.name)) || p.all.size > m.get(strict(p.name)).all.size) m.set(strict(p.name), p);
+  for (const k in CRED) if (s[k]) s[k] = split(s[k]).map(n => m.get(strict(n))?.name || n).join(', '); return s;
+};
+const doTidy = alone(async list => {
+  const was = new Map(), start = new Map(), touch = s => { if (!start.has(s.id)) start.set(s.id, Object.fromEntries(FIELDS.map(f => [f, s[f] || '']))); };
+  for (const o of [...list].sort((a, b) => a.g - b.g || b.sure - a.sure)) if (o.who) {
+    const w = new Set(o.who); for (const s of songs.values()) for (const k in CRED) if (split(s[k]).some(n => w.has(n))) { touch(s); const l = split(s[k]).map(n => w.has(n) ? o.to : n); s[k] = l.filter((n, i) => l.findIndex(x => pkey(x) === pkey(n)) === i).join(', '); }
+    for (const n of o.who) if (PEOPLE[pkey(n)] && !PEOPLE[pkey(o.to)]) PEOPLE[pkey(o.to)] = PEOPLE[pkey(n)];
+  } else for (const id of o.ids) { const s = songs.get(id); if (!s || (s[o.k] || '') !== o.from) continue; touch(s); Object.assign(s, o.set); }
+  for (const [id, old] of start) { const s = songs.get(id), d = {}; for (const f of FIELDS) if (old[f] !== (s[f] || '')) d[f] = [old[f], s[f] || '']; if (Object.keys(d).length) { was.set(id, d); s.ed = Date.now(); await put('songs', s); } }
+  await put('kv', { id: 'tidy', songs: Object.fromEntries(was) }); savePeople(); libV++; pages = pages.filter(p => p.kind !== 'person'); render(); media(); return was.size;
+});
+const undoTidy = alone(async () => {
+  const k = await get('kv', 'tidy'); if (!k?.songs) return toast('Nothing to undo'); let n = 0;
+  for (const id in k.songs) { const s = songs.get(id); if (!s) continue; for (const f in k.songs[id]) { const [a, b] = k.songs[id][f]; if ((s[f] || '') === b) s[f] = a; } s.ed = Date.now(); await put('songs', s); n++; }
+  await del('kv', 'tidy'); CFG.tidyNo = []; saveCFG(); libV++; render(); media(); toast(T('{0} put back', count(n, 'song')));
+});
+const tidySheet = async scope => {
+  toast('Checking names', true); await new Promise(r => setTimeout(r, 40)); const inIt = scope && new Set(scope), nm = scope && new Set(scope.flatMap(i => Object.keys(CRED).flatMap(k => split(songs.get(i)?.[k])))), plan = tidyPlan().filter(o => !scope || (o.who ? o.who.some(n => nm.has(n)) : o.ids.some(i => inIt.has(i)))), old = await get('kv', 'tidy'); $('#toast').innerHTML = '';
+  const extra = `${old?.songs ? '<button class="skip" id="tu">Undo the last tidy</button>' : ''}${CFG.tidyNo?.length ? '<button class="skip" id="tk">Show names you kept before</button>' : ''}`, more2 = p => { p.querySelector('#tu')?.addEventListener('click', () => { shut(); undoTidy(); }); p.querySelector('#tk')?.addEventListener('click', () => { CFG.tidyNo = []; saveCFG(); libV++; tidySheet(scope); }); };
+  if (!plan.length) return pop('Tidy names', `<p style="margin:0 8px 14px">Every name already looks tidy.</p>${extra}`, more2);
+  const on = new Set(plan.filter(o => o.sure).map(o => o.key)), G = ['Titles', 'Credits', 'Albums and genres', 'Same person, two spellings'], what = o => o.who ? '' : o.k === 'title' ? (o.set.artist ? T('Singers') + ': ' + o.set.artist : '') : [T(CRED[o.k] || (o.k === 'album' ? 'Album' : 'Genre')), o.ids.length > 1 ? count(o.ids.length, 'song') : cleanTitle(songs.get(o.ids[0]).title).title].join(', ');
+  pop('Tidy names', `<p style="margin:0 8px 12px">Tap anything you want to keep as it is. Guesses start unticked.</p>${G.map((g, i) => { const l = plan.filter(o => o.g === i); return l.length ? `<section class="tdg"><h3><span>${g}</span><button data-g="${i}" data-raw></button></h3>${l.map(o => { const to = o.who ? o.to : o.set[o.k], w = what(o); return `<button class="tdr" role="checkbox" aria-checked="${on.has(o.key)}" data-n="${plan.indexOf(o)}"><span class="tdx"><s data-raw>${esc(o.who ? o.who.join(', ') : o.from || T('Empty'))}</s><b data-raw>${esc(to || T('Left empty'))}</b>${w ? `<small data-raw>${esc(w)}</small>` : ''}</span><span class="tck"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span></button>`; }).join('')}</section>` : ''; }).join('')}<div style="text-align:center">${extra}</div><div class="btns foot"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="ok" data-raw></button></div>`, p => {
+    more2(p); const show = () => { p.querySelector('#ok').textContent = T('Tidy {0}', count(on.size, 'name')); p.querySelector('#ok').disabled = !on.size; p.querySelectorAll('[data-g]').forEach(b => { const l = plan.filter(o => o.g === +b.dataset.g); b.textContent = T(l.some(o => on.has(o.key)) ? 'Untick all' : 'Tick all'); }); };
+    const flip = (b, v) => { const k = plan[b.dataset.n].key; v ? on.add(k) : on.delete(k); b.setAttribute('aria-checked', v); };
+    p.querySelectorAll('.tdr').forEach(b => b.onclick = () => { flip(b, b.getAttribute('aria-checked') !== 'true'); show(); });
+    p.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { const l = [...b.closest('.tdg').querySelectorAll('.tdr')], v = !l.some(x => x.getAttribute('aria-checked') === 'true'); l.forEach(x => flip(x, v)); show(); }); show();
+    p.querySelector('#ok').onclick = async e => { e.currentTarget.disabled = true; const n = on.size; CFG.tidyNo = [...(CFG.tidyNo || []), ...plan.filter(o => !on.has(o.key)).map(o => o.key)].slice(-3000); saveCFG(); shut(); const c = await doTidy(plan.filter(o => on.has(o.key))); if (c != null) toast(T('{0} tidied', count(n, 'name')), 0, 0, ['Undo', undoTidy]); };
+  });
+};
+let tidyT; const tidyBtn = () => { const b = $('#tdb'); clearTimeout(tidyT); if (P.tab !== 'songs' || pages.length || !songs.size || $('#q').value) return b.hidden = true; tidyT = setTimeout(() => { b.hidden = P.tab !== 'songs' || !!pages.length || !!$('#q').value || !tidyPlan().some(o => o.sure); windowRows(); }, 350); };
 const albumEdit = (ids, fresh, draft) => {
   const all = l => l.every(x => x === l[0]) ? l[0] || '' : '';
   if (!draft) {
@@ -2374,7 +2480,7 @@ const more = async () => {
   pop('Settings', `<p class="lab">Home</p><div class="fld"><label for="s-n">Your name</label><input id="s-n" type="text" maxlength="24" value="${esc(CFG.name)}" placeholder="Your name" autocomplete="given-name" autocapitalize="words" enterkeyhint="done"></div>${lang === 'en' ? `<p class="lab s">Greeting</p>${seg('greet', [['en', 'English'], ['ta', 'தமிழ்'], ['mix', 'Both']])}` : ''}${sw('intro', 'Opening animation', 'Greets you when Isai opens')}<p class="lab">Language</p>${opts([['globe', raw(LANGS[lang][0]), 'langs', 'Change']])}<p class="lab">Album layout</p><div class="seg lays" style="background:none;padding:0;box-shadow:none;height:auto">${lay('deck', 'Deck', '<g fill="currentColor"><rect x="8" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="86" y="17" width="26" height="40" rx="5" opacity=".22"/><rect x="22" y="12" width="28" height="50" rx="5" opacity=".4"/><rect x="70" y="12" width="28" height="50" rx="5" opacity=".4"/></g><rect x="32" y="8" width="56" height="58" rx="8" fill="var(--acc)"/>')}${lay('tiles', 'Tiles', '<g fill="currentColor"><rect x="27" y="3" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="3" width="31" height="31" rx="6" fill="var(--acc)"/><rect x="27" y="40" width="31" height="31" rx="6" opacity=".4"/><rect x="62" y="40" width="31" height="31" rx="6" opacity=".4"/></g>')}</div><p class="lab">Appearance</p>${seg('look', [['auto', 'Auto'], ['dark', 'Dark'], ['light', 'Paper']])}<p class="lab s">Accent color</p>${seg('tint', [['isai', 'Isai red'], ['cover', 'Album cover']])}<p class="lab s">Glass</p>${seg('glass', [['clear', 'Clear'], ['frost', 'Frosted']])}${sw('lite', 'Lighter effects', 'Less blur and movement. Smoother, and easier on the battery')}<p class="lab s">Font</p>${opts([['font', FONTS[CFG.font]?.[0] || 'Isai', 'font', 'Change']])}
 <p class="lab">Sound and motion</p>${opts([['vol', 'Speakers and volume', 'speakers'], ['eqI', 'Equalizer', 'eq', eqKey() ? CFG.eqName : 'Off'], ['moon', 'Sleep timer', 'sleep', sleep ? 'On' : 'Off']])}${sw('vis', 'Song animations', 'Show each song’s animation in the player instead of its cover')}
 <p class="lab">Desk mode</p>${opts([['deskI', 'Open desk mode', 'desk']])}<div style="height:6px"></div>${seg('face', [['digital', 'Digital'], ['analog', 'Analog'], ['flip', 'Flip']])}<div style="height:6px"></div>${sw('h24', '24-hour clock')}${sw('awake', 'Keep the screen on')}${sw('side', 'Open when turned sideways', 'While a song is loaded and rotation lock is off')}
-<p class="lab">Library</p>${opts([['plus', 'Bring in music', 'add'], ['up', 'Backup and sync', 'backup', CFG.lastPack ? new Date(CFG.lastPack).toLocaleDateString(LOC(), { day: 'numeric', month: 'short' }) : 'Never'], ['queue', 'New playlist', 'newlist'], people().size > 1 && ['men', 'People', 'allpeople'], !installed && !framed && ['down', isIOS ? 'Put it on your Home Screen' : 'Install Isai', 'help'], demo && ['x', 'Remove sample songs', 'undemo']])}<p class="sub" data-raw style="padding:14px 10px 0">${count(songs.size, 'song')}${used ? ', ' + T('about {0} stored', used) : ''}. ${T('Deleting the app deletes its songs, so make a backup now and then.')}<br>${T('Version {0}, screen {1} of {2}.', VERSION, innerHeight, screenTall())}</p>`, p => {
+<p class="lab">Library</p>${opts([['plus', 'Bring in music', 'add'], ['up', 'Backup and sync', 'backup', CFG.lastPack ? new Date(CFG.lastPack).toLocaleDateString(LOC(), { day: 'numeric', month: 'short' }) : 'Never'], ['queue', 'New playlist', 'newlist'], songs.size > 0 && ['spark', 'Tidy names', 'tidyall'], people().size > 1 && ['men', 'People', 'allpeople'], !installed && !framed && ['down', isIOS ? 'Put it on your Home Screen' : 'Install Isai', 'help'], demo && ['x', 'Remove sample songs', 'undemo']])}${sw('autoTidy', 'Tidy new songs', 'Clean up names as you add songs')}<p class="sub" data-raw style="padding:14px 10px 0">${count(songs.size, 'song')}${used ? ', ' + T('about {0} stored', used) : ''}. ${T('Deleting the app deletes its songs, so make a backup now and then.')}<br>${T('Version {0}, screen {1} of {2}.', VERSION, innerHeight, screenTall())}</p>`, p => {
     const sn = p.querySelector('#s-n'); sn.onchange = () => { CFG.name = sn.value.trim(); CFG.asked = true; saveCFG(); if (P.tab === 'home') render(); }; sn.onkeydown = e => e.key === 'Enter' && sn.blur();
     const changed = k => { if (k === 'layout') { pages = []; render(); } if (P.tab === 'home') greetUI(); saveCFG(); useGlass(); themed = ''; retheme(); visUI(); if (deskOpen) face(); };
     p.querySelectorAll('.seg button').forEach(b => b.onclick = () => { CFG[b.dataset.k] = b.dataset.v; b.parentNode.querySelectorAll('button').forEach(q => q.setAttribute('aria-pressed', q === b)); changed(b.dataset.k); });
@@ -2539,6 +2645,7 @@ const A = {
   vis() { CFG.vis = !CFG.vis; saveCFG(); visUI(); toast(CFG.vis ? sceneOf(cur()) : 'Album cover'); }, mscene() { scenePick(target[0]); }, sleep: sleepSheet, queue: queueSheet, toggle, prev, help: installHelp, next: () => next(),
   add: addSheet,
   demo: alone(async () => { for (let i = 0; i < DEMO.length; i++) { toast(T('Making sample {0} of {1}', i + 1, DEMO.length), true, (i + 1) / DEMO.length); await new Promise(r => setTimeout(r, 20)); const [title, artist, album, seed, motif, root] = DEMO[i]; try { await addSong(title + '.wav', synth(root, i), 'audio/wav', { title, artist, album, seed, motif, track: i + 1 }); } catch (e) { console.warn(e); } } render(); toast('Sample songs added'); }),
+  tidyall() { tidySheet(); }, mtidy() { tidySheet(target); },
   undemo() { shut(); remove([...songs.values()].filter(s => s.demo).map(s => s.id)); },
   tab(b) { if (P.tab === b.dataset.t && pages.length) { pages.length = 1; return pageBack(); } if (P.tab === b.dataset.t) return $('#main').scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' }); P.tab = b.dataset.t; pages = []; editing = false; limit = 150; $('#main').scrollTop = 0; render(); save(); if (!calm.matches) if (P.tab === 'home') riseHome(); else for (const [i, q] of ['#tools', '#gen', '#deck', '#grid', '#info', '#list', '#empty'].entries()) $(q).animate?.([{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], { duration: 380, delay: i * 22, easing: 'cubic-bezier(.2,.9,.3,1)', fill: 'backwards' }); },
   row(b) { usedList(); const i = +b.closest('.row').dataset.i; shown[i] === cur()?.id && P.queue.length ? showNP(true) : playFrom(shown, i); },
@@ -2546,7 +2653,7 @@ const A = {
   async drop(b) { const l = lists.get(centred.own); l.ids = l.ids.filter(i => i !== b.closest('.row').dataset.id); await put('lists', l); render(l.id); },
   card(b) { const i = +b.dataset.i; if (items[i] !== centred) return glide(i); if (centred.ids.length) centred.ids.includes(cur()?.id) ? showNP(true) : playFrom(centred.ids, P.shuffle ? null : 0); },
   cplay() { usedList(); playFrom(centred.ids, 0, false); }, cshuf() { usedList(); playFrom(centred.ids, null, true); }, cadd() { addTo(centred.own); },
-  cmenu() { const c = centred; target = c.ids.slice(); pop(raw(c.name), opts(c.own ? [['plus', 'Add or remove songs', 'cadd'], c.ids.length > 0 && ['grip', 'Reorder songs', 'cedit'], ['note', 'Edit name and cover', 'cname'], ['deckI', 'Use a photo as cover', 'cart'], ['x', 'Delete playlist', 'cdel']] : [['next', 'Play next', 'mnext'], ['queue', 'Add to queue', 'mqueue'], ['plus', 'Add to a playlist', 'mlist'], ['note', 'Edit details', 'medit'], ['deckI', 'Edit album art', 'mart'], ['x', c.ids.length > 1 ? 'Delete album' : 'Delete song', 'mdel']])); },
+  cmenu() { const c = centred; target = c.ids.slice(); pop(raw(c.name), opts(c.own ? [['plus', 'Add or remove songs', 'cadd'], c.ids.length > 0 && ['grip', 'Reorder songs', 'cedit'], ['note', 'Edit name and cover', 'cname'], ['deckI', 'Use a photo as cover', 'cart'], ['x', 'Delete playlist', 'cdel']] : [['next', 'Play next', 'mnext'], ['queue', 'Add to queue', 'mqueue'], ['plus', 'Add to a playlist', 'mlist'], ['note', 'Edit details', 'medit'], ['spark', 'Tidy names', 'mtidy'], ['deckI', 'Edit album art', 'mart'], ['x', c.ids.length > 1 ? 'Delete album' : 'Delete song', 'mdel']])); },
   cedit() { shut(); editing = true; detail(); }, done() { editing = false; detail(); }, cname() { nameList(centred.own); }, cart() { editArt(centred.ids, centred.own); },
   cdel() { const c = centred; ask('Delete playlist?', T('{0} will be deleted. Its songs stay in your library.', c.name), 'Delete playlist', async () => { lists.delete(c.own); await del('lists', c.own); sweepArts(); render(); }); },
   mnext() { shut(); enqueue(target, true); }, mqueue() { shut(); enqueue(target); }, mlist() { pickList(target); }, medit() { editInfo(target); }, mart() { editArt(target); },
