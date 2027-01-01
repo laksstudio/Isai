@@ -2,6 +2,16 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.4 - 2027-01-01
+
+Fixes for album covers and swiping back.
+
+### Fixed
+
+- **Small player.** The cover keeps its shape when a song has many singers.
+- **Recently played and Recently added** show the whole cover, without cutting off the edges.
+- **Swipe to go back** picks up quick flicks more reliably.
+
 ## 15.4.0-beta.3 - 2027-01-01
 
 Playback speed, swipe to go back and a tidier player.

@@ -2,7 +2,7 @@
 <html lang="en" data-look="light">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dFHJinb/BScAV6kxo8jVrshDY8VXAARZvwU9dRE0yXM='; style-src 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: https://*.wikimedia.org https://*.scdn.co https://*.spotifycdn.com https://i.ytimg.com https://coverartarchive.org https://archive.org https://*.archive.org; media-src 'self' blob: data: https:; connect-src 'self' blob: data: https://en.wikipedia.org https://*.wikimedia.org https://musicbrainz.org https://coverartarchive.org https://archive.org https://*.archive.org https://open.spotify.com https://accounts.spotify.com https://api.spotify.com https://www.youtube.com https://*.api.radio-browser.info https://api.kexp.org https://tracklist-api.kcrw.com; frame-src https://open.spotify.com https://www.youtube.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-35uH7HBRICAR3QGBdP/lNaaxf+8gmiDZ62w61ACh3IQ='; style-src 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: https://*.wikimedia.org https://*.scdn.co https://*.spotifycdn.com https://i.ytimg.com https://coverartarchive.org https://archive.org https://*.archive.org; media-src 'self' blob: data: https:; connect-src 'self' blob: data: https://en.wikipedia.org https://*.wikimedia.org https://musicbrainz.org https://coverartarchive.org https://archive.org https://*.archive.org https://open.spotify.com https://accounts.spotify.com https://api.spotify.com https://www.youtube.com https://*.api.radio-browser.info https://api.kexp.org https://tracklist-api.kcrw.com; frame-src https://open.spotify.com https://www.youtube.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="A private, offline music player with live radio, for iPhone, Mac and PC.">
 <meta property="og:type" content="website">
@@ -192,7 +192,7 @@ input::placeholder{color:inherit;opacity:.75}
 #dock::before{content:"";position:absolute;z-index:-1;inset:-34px -16px calc(-1*max(var(--sb) - 8px,12px));background:linear-gradient(transparent,var(--bg) 88%);opacity:.72;pointer-events:none}
 .mini{touch-action:none;border-radius:26px;height:66px;display:flex;align-items:center;padding:0 8px 0 9px;gap:2px}
 .mini .go{flex:1;display:flex;align-items:center;gap:12px;height:100%}
-.mini img{width:48px;height:48px;border-radius:14px;object-fit:cover}
+.mini img{flex:none;width:48px;height:48px;border-radius:14px;object-fit:cover}
 .mini b{font-weight:600;font-size:17px}
 nav{border-radius:32px;height:64px;display:grid;grid-template-columns:repeat(4,1fr);padding:5px}
 nav button{border-radius:27px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-weight:600;font-size:13px}
@@ -1169,7 +1169,7 @@ const loc = h => D ? h.replace(/(<[^>]*>)([^<>]+)(?=<|$)/g, (m, tag, x) => { if 
 const raw = t => '\u2060' + t;           // a library name used as a title: keep it as it is
 const framed = window.top !== window;
 const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-const VERSION = '15.4.0-beta.3', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+const VERSION = '15.4.0-beta.4', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
 document.documentElement.style.setProperty('--air', inApp ? '10px' : '0px');
 // If the page is still short a moment after opening, ask for the full height in plain pixels too.
 const fill = () => { if (inApp) document.documentElement.style.minHeight = innerHeight > innerWidth && screenTall() - innerHeight > 1 ? screenTall() + 'px' : document.documentElement.style.minHeight && innerHeight > innerWidth ? screenTall() + 'px' : ''; };
@@ -2115,7 +2115,7 @@ const swipeBack = () => {
     if (!d.on) { if (Math.abs(y) > 12 && Math.abs(y) > Math.abs(x) || x < -12) { d = null; return; } if (x < 12 || x < Math.abs(y) * 1.4) return; if (!pages.length || editing) { d = null; return; } d.x0 += 12; begin(); }
     d.x = e.clientX; d.l.push([e.timeStamp, e.clientX]); if (d.l.length > 6) d.l.shift(); if (d.w) paint(Math.max(0, d.x - d.x0));
   });
-  const up = e => { if (!d || e.pointerId !== d.id) return; if (!d.on) { d = null; return; } const a = d.l[0], b = d.l[d.l.length - 1], v = b && b[0] > a[0] ? (b[1] - a[1]) / (b[0] - a[0]) : 0, x = d.x - d.x0; finish(e.type === 'pointerup' && v > -.25 && (x > innerWidth * .34 || v > .45 && x > 24)); };
+  const up = e => { if (!d || e.pointerId !== d.id) return; if (!d.on) { d = null; return; } const a = d.l[0], b = d.l[d.l.length - 1], v = b && b[0] > a[0] ? (b[1] - a[1]) / (b[0] - a[0]) : 0, x = d.x - d.x0; finish(e.type === 'pointerup' && v > -.25 && (x > innerWidth * .34 || v > .28 && x > 24)); };
   addEventListener('pointerup', up); addEventListener('pointercancel', up);
   m.addEventListener('click', e => { if (performance.now() - eat < 90) { e.stopPropagation(); e.preventDefault(); } }, true);
   document.addEventListener('visibilitychange', () => document.hidden && finish(false));
@@ -2228,7 +2228,7 @@ const homeView = () => {
 let heroEye = null;
 const setName = v => { CFG.name = v; CFG.asked = true; saveCFG(); if (P.tab === 'home') { render(); waveName(); } };
 // Covers lean gently as a row slides past, like flicking through a crate.
-const tiltRow = r => { if (calm.matches || WIDE.matches) return; const w = r.clientWidth, x = r.scrollLeft; const all2 = [...r.children].map(t => [t, t.offsetLeft, t.offsetWidth]), r0 = r.offsetLeft; for (const [t, tl, tw] of all2) { const o = (tl - r0 + tw / 2 - x - w / 2) / w, p = t.firstChild, a = clamp(o, -1, 1); p.style.transform = r.classList.contains('tilt') ? `perspective(700px) rotateY(${(-a * 24).toFixed(1)}deg) scale(${(1 - Math.abs(a) * .07).toFixed(3)})` : ''; const m = p.firstElementChild; if (m && !t.classList.contains('round') && m.tagName === 'IMG') m.style.transform = `translateX(${(-a * 7).toFixed(1)}%) scale(1.16)`; } };
+const tiltRow = r => { if (calm.matches || WIDE.matches) return; const w = r.clientWidth, x = r.scrollLeft; const all2 = [...r.children].map(t => [t, t.offsetLeft, t.offsetWidth]), r0 = r.offsetLeft; for (const [t, tl, tw] of all2) { const o = (tl - r0 + tw / 2 - x - w / 2) / w, p = t.firstChild, a = clamp(o, -1, 1); p.style.transform = r.classList.contains('tilt') ? `perspective(700px) rotateY(${(-a * 24).toFixed(1)}deg) scale(${(1 - Math.abs(a) * .07).toFixed(3)})` : ''; } };
 const riseHome = (delay = 0) => { if (!calm.matches) [...$('#home').children].slice(0, 6).forEach((e, i) => e.animate([{ opacity: 0, transform: 'translateY(46px) scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: 620, delay: delay + i * 70, easing: 'cubic-bezier(.2,1.15,.35,1)', fill: 'backwards' })); };
 const mixSheet = m => pop(raw(m.name), `<div class="mx"><span></span><div><p class="sub">${esc(m.sub || '')}${m.sub ? '. ' : ''}${count(m.ids.length, 'song')}</p><button class="pill solid" id="mp">${ico('play', 1)}Play</button><button class="pill soft" id="ms">${ico('shuf')}Shuffle</button></div></div><div id="ml">${m.ids.slice(0, 200).map((id, i) => row(songs.get(id), i)).join('')}</div><div class="btns"><button class="pill soft" id="mk">${ico('plus')}Save as a playlist</button></div>`, p => {
   const c = canvasOf(300), d = m.d || { ...autoDesign(m.name), t: true }, spot = p.querySelector('.mx>span'); if (m.art) spot.innerHTML = `<img alt="" src="${url(m.art, true)}">`; else { drawDesign(c.getContext('2d'), 300, d, m.name); spot.append(c); }
