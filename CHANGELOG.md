@@ -2,6 +2,19 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.5 - 2027-01-01
+
+Search everything from Home.
+
+### New
+
+- **Search.** Tap the search bar on Home to find songs, artists, albums, playlists and radio stations in one place. It works offline, and nothing you type leaves your device.
+- **Recent searches.** What you opened last is one tap away. Tap the x to remove one.
+
+### Better
+
+- **Forgiving search.** Ilayaraja finds Ilaiyaraaja, and words work in any order. This also works on the Songs tab and on a computer.
+
 ## 15.4.0-beta.4 - 2027-01-01
 
 Fixes for album covers and swiping back.
