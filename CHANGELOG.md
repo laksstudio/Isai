@@ -2,6 +2,19 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.1 - 2026-12-31
+
+Isai now has live radio.
+
+### New
+
+- **Radio tab.** Live stations in Tamil, Hindi, English, Telugu, Malayalam and Kannada. Tap one to play it. It works even before you add any songs.
+- **Search stations.** Find thousands more by name, city or language.
+- **Your stations.** Tap the heart, and a station stays at the top of the Radio tab.
+- **Live player.** A big view with pause and the sleep timer. Play a song, and the radio stops by itself.
+
+Radio needs the internet and uses about 60 MB an hour. The equalizer works on your own songs, not on radio.
+
 ## 15.3.0-beta.1 - 2026-12-31
 
 Isai now finds pictures of your artists by itself.
