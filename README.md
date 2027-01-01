@@ -49,6 +49,6 @@ Isai is still being made, and things may change. See [what's new](CHANGELOG.md).
 
 ## Credits
 
-Radio stations come from [Radio Browser](https://www.radio-browser.info). The font is Bricolage Grotesque, under the [SIL Open Font License](OFL.txt).
+Radio stations come from [Radio Browser](https://www.radio-browser.info). The font is Bricolage Grotesque, under the [SIL Open Font License](font-bricolage-grotesque.txt).
 
 Working on Isai? See [how to release a version](RELEASING.md).

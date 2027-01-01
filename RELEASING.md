@@ -24,4 +24,4 @@ The three main parts are **major** (16.0.0, a big release), **minor** (15.4.0, n
 - `sw.js`: keeps Isai working with no signal, and installs updates
 - `manifest.webmanifest`, `font.woff2`, `icon-*.png`: name, font and icons
 - `README.md`, `screens-*`, `preview.jpg`: the GitHub page and the picture shown when you share the link
-- `OFL.txt`: license for the font
+- `font-bricolage-grotesque.txt`: license for the font
