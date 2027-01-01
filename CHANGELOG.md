@@ -2,6 +2,25 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.6 - 2027-01-01
+
+The right lyricist for each song, and an easier way to add covers.
+
+### New
+
+- **Pictures from Google.** In Edit album art, tap Find online, then Search Google Images. Copy a picture, come back and tap Paste picture. Google sees the album's name only when you tap.
+- **When Isai opens.** Start on Home, Search, Radio or your last song. It's in Settings.
+- **Shortcuts on the icon** for Android, Mac and PC: Continue listening, Search, Radio and Favorites.
+
+### Better
+
+- **Lyricists song by song.** When every song carries the same long list, Isai finds who wrote each one on Wikipedia. You see every song before anything changes.
+- **Better song matching.** Different spellings and short titles are matched using the song's length too.
+
+### Fixed
+
+- **"Are you online?"** no longer appears when you are. Isai tries again by itself, then says what's wrong.
+
 ## 15.4.0-beta.5 - 2027-01-01
 
 Search everything from Home.
