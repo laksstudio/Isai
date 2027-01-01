@@ -11,6 +11,13 @@ const current = async () => {
   return (await caches.keys()).find(k => k.startsWith('isai-') && k !== POINT)?.slice(5);
 };
 
+// Isai only runs the script named by its fingerprint. A page whose two don't match wouldn't open, so never switch to it.
+const sameMark = async t => {
+  const want = t.match(/script-src '(sha256-[^']+)'/)?.[1]; if (!want) return true;
+  const code = t.slice(t.lastIndexOf('<script>') + 8, t.lastIndexOf('</scr' + 'ipt>')).replace(/\r\n?/g, '\n');
+  const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(code))); return want === 'sha256-' + btoa(String.fromCharCode(...h));
+};
+
 // Download a whole version first, and only switch to it when every file has arrived.
 const fill = async want => {
   const tag = '?v=' + (want || Date.now()), got = await Promise.all(FILES.map(async f => {
@@ -19,6 +26,7 @@ const fill = async want => {
   const log = got.find(g => g[0] === 'CHANGELOG.md')[1], v = topVersion(await log.clone().text());
   if (!v || (want && v !== want && !v.startsWith(want + '-')))   // versions before the betas ask for 15.3.0 and get 15.3.0-beta.1
     throw new Error('That version isn’t complete yet');
+  if (!await sameMark(await got.find(g => g[0] === 'index.html')[1].clone().text())) throw new Error('That version isn’t complete yet');
   const c = await caches.open('isai-' + v); for (const [f, r] of got) await c.put(f, r);
   await (await caches.open(POINT)).put('now', new Response(v)); return v;
 };

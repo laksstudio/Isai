@@ -2,6 +2,26 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.2 - 2026-12-31
+
+Song credits, smoother movement and stronger security.
+
+### New
+
+- **Credits.** Tap the small i beside the singers to see who sang, composed and wrote a song. Tap a person to open their page, or add who's missing.
+- **What's on the radio.** KEXP and KCRW show the song that's playing. When a station sends a cover, you see that too.
+- **Lighter effects has an Auto setting.** Isai turns them on by itself only if your device struggles.
+
+### Better
+
+- **Smoother Home.** It takes about 30% less work to scroll, with the same look.
+- **Long singer names** scroll one way and come around again, instead of running back and forth.
+- **More secure.** Only Isai's own code can run, and everything in a backup file is checked before it's used.
+
+### Fixed
+
+- **Your stations.** The ring is no longer cut off, and station names fit.
+
 ## 15.4.0-beta.1 - 2026-12-31
 
 Isai now has live radio.

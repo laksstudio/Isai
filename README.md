@@ -1,27 +1,54 @@
+<img src="icon-180.png" width="88" alt="Isai icon">
+
 # Isai
 
-A private, offline music player that runs in the browser and installs on your Home Screen: https://laksstudio.github.io/Isai/
+A private, offline music player with live radio, for iPhone, Mac and PC.
 
-## Releasing a new version
+**[Open Isai](https://laksstudio.github.io/Isai/)**
 
-1. Change the files you want, such as `index.html`.
-2. Add an entry at the top of `CHANGELOG.md` with a new version number and what changed.
-3. Commit to `main`.
+Isai means "music" in Tamil. Add your own songs, and they play anywhere, even with no signal. No account, no ads, no tracking.
 
-Within a few minutes, everyone who opens Isai sees a message such as "Isai 15.3 beta 2 is ready" and can tap **Update**. The same words appear on the What's new page. Without a new number in `CHANGELOG.md`, nobody is told and nobody gets the change.
+![Isai on a phone: albums, the player and live radio](screens-phone.webp)
 
-Isai is in beta, so every new version has `-beta` and a number at the end:
+## What it does
 
-- **15.3.0-beta.1**: the first test version of 15.3.0
-- **15.3.0-beta.2**: fixes and changes to it
-- **15.4.0-beta.1**: the first test version with the next new features
-- **15.4.0**: no `-beta` means an official release
+- **Plays your own songs** with no internet: MP3, M4A, AAC, FLAC, WAV and more, if your browser supports the format
+- **Live radio** in Tamil, Hindi, English, Telugu, Malayalam and Kannada
+- **Organizes itself:** albums, artists, song credits, and playlists by genre, artist and decade
+- **Cleans up song names** and can look up album details, covers and artist pictures
+- **Sounds and looks your way:** equalizer, sleep timer, desk clock, light and dark themes
+- **Five languages:** English, Tamil, Telugu, Malayalam and Kannada
 
-The three main parts are **major** (16.0.0, a big release), **minor** (15.4.0, new features) and **patch** (15.4.1, a fix). Always go up: Isai only offers a version that is higher than the one installed, and a beta counts as lower than its official release. Versions up to 15.2.1 came before this naming and were betas too.
+![Isai on a computer](screens-desktop.jpg)
 
-## Files
+## Install it
 
-- `index.html`: the whole app
-- `CHANGELOG.md`: version number and What's new text
-- `sw.js`: keeps Isai working with no signal, and installs updates
-- `manifest.webmanifest`, `font.woff2`, `icon-*.png`: name, font and icons
+- **iPhone or iPad:** open Isai in Safari, tap **Share**, then **Add to Home Screen**
+- **Mac:** open it in Safari, then choose **File**, **Add to Dock**
+- **PC, or Chrome on a Mac:** open it in Chrome or Edge and click the install icon in the address bar
+
+Then tap **+** and choose your songs.
+
+## Your privacy
+
+Your songs stay on your device unless you send them. Isai goes online only for these:
+
+- **Updates:** checks this site for a new version
+- **Album lookups:** the album's name goes to Wikipedia, MusicBrainz and the Cover Art Archive
+- **Artist pictures:** artist names go to Wikipedia and Wikimedia Commons
+- **Radio:** the station can see that you're connected and may be asked which song is on, and searches go to Radio Browser
+- **Online mode:** plays from Spotify and YouTube Music, which follow their own rules
+
+Lookups are off until you say yes. Radio sends nothing until you play or search.
+
+Songs are stored in your browser, so clearing its website data removes them. Keep your original files, and use **Backup** in Settings.
+
+## It's a beta
+
+Isai is still being made, and things may change. See [what's new](CHANGELOG.md). Found a problem? [Report it here](https://github.com/laksstudio/Isai/issues).
+
+## Credits
+
+Radio stations come from [Radio Browser](https://www.radio-browser.info). The font is Bricolage Grotesque, under the [SIL Open Font License](OFL.txt).
+
+Working on Isai? See [how to release a version](RELEASING.md).
