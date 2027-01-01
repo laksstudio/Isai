@@ -1714,24 +1714,27 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) put('
 // Live stations play through their own sound element, so songs, queue and equalizer stay as they were.
 const LNG = { ta: 'Tamil', hi: 'Hindi', en: 'English', te: 'Telugu', ml: 'Malayalam', kn: 'Kannada' };
 const RADIO = [
-  ['d043ea2a-fedb-4c2e-ba93-93609352aa00', 'Radio Mirchi 98.3', 'Chennai', 'ta', '98.3', 'https://listen.openstream.co/4543/audio'],
-  ['577b5acc-a005-4d7b-8f15-62d729878dc3', 'Hello FM 106.4', 'Chennai', 'ta', '106.4', 'https://listen.openstream.co/4428/audio'],
-  ['581375b5-583e-487e-9330-5aa0a79ce4bf', 'Radio City 91.1', 'Chennai', 'ta', '91.1', 'https://listen.openstream.co/4426/audio'],
-  ['486ea90c-e280-45ed-8ea7-03c08a80a826', 'Kalai FM', '', 'ta', 'KF', 'https://stream.zenolive.com/2vghnwshsqzuv.aac'],
+  ['449ceec0-fe58-4f94-9b8a-8ff576ef63c2', 'FM Gold', 'Chennai', 'ta', 'FMG', 'https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8'],
+  ['14cd4b46-55f1-4ab8-ac01-279b8980d6fb', 'Akashvani Tamil Nadu', '', 'ta', 'ATN', 'https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8'],
+  ['3a3dfcb3-d476-4471-8963-53139122a8e2', 'Akashvani FM', 'Tiruchirappalli', 'ta', 'AFM', 'https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8'],
+  ['0a527458-bd36-4a8f-bcdf-d07b2d77dce4', 'Akashvani', 'Tirunelveli', 'ta', 'AT', 'https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8'],
   ['5307adf1-a402-49bf-91eb-d2a4fdcbec81', 'Vividh Bharati', 'Mumbai', 'hi', 'VB', 'https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8'],
-  ['3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c', 'BIG 92.7 FM', 'Mumbai', 'hi', '92.7', 'https://stream.zeno.fm/dbstwo3dvhhtv'],
-  ['5ad79793-dbc8-4376-8a3f-c348e2a42cc3', 'Radio Mirchi 98.3', 'Delhi', 'hi', '98.3', 'https://stream.zeno.fm/wgaznsmt92quv'],
+  ['c8d60651-b42a-471b-8c88-9aa0565bf717', 'FM Gold', 'Delhi', 'hi', 'FMG', 'https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi03/air003_Auto.m3u8'],
+  ['23e678ab-0eee-446b-a5fb-42c0093e305f', 'Vividh Bharati Delhi', 'Delhi', 'hi', 'VBD', 'https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi04/air004_Auto.m3u8'],
   ['dd02972f-8d91-449d-8d64-bd636a4a9ed0', 'KEXP 90.3', 'Seattle', 'en', '90.3', 'https://kexp.streamguys1.com/kexp160.aac'],
   ['8dab6197-8529-4ae7-9fa3-01bfa4f8a25a', 'KCRW 89.9', 'Los Angeles', 'en', '89.9', 'https://streams.kcrw.com/kcrw_aac'],
   ['18e31f25-53c8-4213-a1ec-dccc0443a788', 'KCRW Eclectic 24', 'Los Angeles', 'en', 'E24', 'https://streams.kcrw.com/e24_mp3'],
   ['rp-main', 'Radio Paradise', 'California', 'en', 'RP', 'https://stream.radioparadise.com/aac-128'],
   ['rp-mellow', 'Radio Paradise Mellow', 'California', 'en', 'RPM', 'https://stream.radioparadise.com/mellow-128'],
-  ['960cf833-0601-11e8-ae97-52543be04c81', 'SomaFM Groove Salad', 'San Francisco', 'en', 'GS', 'https://ice4.somafm.com/groovesalad-128-mp3'],
-  ['96394224-0601-11e8-ae97-52543be04c81', 'SomaFM Indie Pop Rocks', 'San Francisco', 'en', 'IPR', 'https://ice6.somafm.com/indiepop-128-aac'],
   ['4d0ffd4f-ad19-4f8a-8327-cd2ff889f5d3', 'Vividh Bharati', 'Vijayawada', 'te', 'VB', 'https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8'],
   ['fef53827-b49b-4115-b2d9-259f8f9ff705', 'FM Rainbow', 'Hyderabad', 'te', 'FMR', 'https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8'],
+  ['9ef97b1b-7c31-4d16-a912-d948e6d023c8', 'Vividh Bharati', 'Kerala', 'ml', 'VB', 'https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8'],
+  ['75474941-ca42-4cd5-bb28-0d732b358fe7', 'Real FM', 'Kozhikode', 'ml', 'RFM', 'https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8'],
+  ['bda1b668-5939-4dde-80ba-442f47bfa516', 'Akashvani', 'Thrissur', 'ml', 'AT', 'https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8'],
   ['15d870bb-86aa-4f97-8360-b586f71886d4', 'Radio Digital Malayali', '', 'ml', 'RDM', 'https://radio.digitalmalayali.in/listen/stream/radio.mp3'],
-  ['1b398bca-29ea-446d-80c2-5ae69fa12b85', 'Vividh Bharati Kannada', 'Bengaluru', 'kn', 'VB', 'https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8']
+  ['1b398bca-29ea-446d-80c2-5ae69fa12b85', 'Vividh Bharati Kannada', 'Bengaluru', 'kn', 'VB', 'https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8'],
+  ['aa0d6391-f16d-4280-8588-7e786f845cfd', 'Akashvani', 'Dharwad', 'kn', 'AD', 'https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8'],
+  ['37ec9359-cf8f-4744-9a6b-8f63e7797a07', 'Akashvani', 'Mangalore', 'kn', 'AM', 'https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8']
 ].map(([id, n, p, l, t, u]) => ({ id, n, p, l, t, u }));
 const RHUE = [['#b5281c', '#5f0d10'], ['#1f5fa8', '#102c59'], ['#157a5c', '#0a3a30'], ['#9a3a86', '#4b194f'], ['#9c5210', '#532507'], ['#5546b5', '#281e66'], ['#0f6e80', '#073846'], ['#b02a5b', '#561034'], ['#4b681a', '#263709'], ['#6b4a3a', '#35231b']];
 const rad = new Audio(); rad.preload = 'none';
