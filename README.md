@@ -16,7 +16,7 @@ Isai means "music" in Tamil. Add your own songs, and they play anywhere, even wi
 - **Live radio** in Tamil, Hindi, English, Telugu, Malayalam and Kannada
 - **Organizes itself:** albums, artists, song credits, and playlists by genre, artist and decade
 - **Cleans up song names** and can look up album details, covers and artist pictures
-- **Sounds and looks your way:** equalizer, sleep timer, desk clock, light and dark themes
+- **Sounds and looks your way:** equalizer, playback speed, sleep timer, desk clock, light and dark themes
 - **Five languages:** English, Tamil, Telugu, Malayalam and Kannada
 
 ![Isai on a computer](screens-desktop.jpg)

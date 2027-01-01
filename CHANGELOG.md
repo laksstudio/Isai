@@ -2,6 +2,24 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.3 - 2027-01-01
+
+Playback speed, swipe to go back and a tidier player.
+
+### New
+
+- **Speed.** Tap Speed in the player to slow a song to half or play it up to twice as fast. Voices keep their pitch.
+- **Swipe to go back.** On an album, artist or playlist, swipe from left to right. The page follows your finger.
+
+### Better
+
+- **Shuffle and Repeat** now sit beside the play buttons. Repeat shows a small 1 when it repeats one song.
+
+### Fixed
+
+- **Volume on iPhone.** iPhones don't let web apps change the volume, so the slider that did nothing is gone. Use the side buttons. Choose speaker still works.
+- **Volume on a computer** now changes the radio too.
+
 ## 15.4.0-beta.2 - 2026-12-31
 
 Song credits, smoother movement and stronger security.
