@@ -161,6 +161,7 @@ input::placeholder{color:inherit;opacity:.75}
 <section id="empty" hidden><svg class="mark" viewBox="78 44 296 376" role="img" aria-label="Isai" fill="none" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"><path d="M206 191C228 188 244 202 244 219C244 236 231 246 216 246C198 246 186 231 186 211C186 182 208 161 239 161C278 161 301 190 301 230C301 300 236 403 137 403C108 403 93 393 93 374C93 330 150 286 235 286C296 286 338 316 338 357C338 386 317 398 285 398C190 398 119 300 119 200C119 120 172 62 247 62C318 62 358 110 358 183V300" stroke="currentColor" stroke-opacity=".2"/><path class="ln" d="M206 191C228 188 244 202 244 219C244 236 231 246 216 246C198 246 186 231 186 211C186 182 208 161 239 161C278 161 301 190 301 230C301 300 236 403 137 403C108 403 93 393 93 374C93 330 150 286 235 286C296 286 338 316 338 357C338 386 317 398 285 398C190 398 119 300 119 200C119 120 172 62 247 62C318 62 358 110 358 183V300" pathLength="100" stroke="currentColor"/><path class="gl" d="M206 191C228 188 244 202 244 219C244 236 231 246 216 246C198 246 186 231 186 211C186 182 208 161 239 161C278 161 301 190 301 230C301 300 236 403 137 403C108 403 93 393 93 374C93 330 150 286 235 286C296 286 338 316 338 357C338 386 317 398 285 398C190 398 119 300 119 200C119 120 172 62 247 62C318 62 358 110 358 183V300" pathLength="100" stroke="#fff" stroke-width="5" opacity="0"/><circle cx="154.9" cy="101.0" r="27" fill="url(#bead)"/><ellipse cx="147.9" cy="90.0" rx="9" ry="5.500" fill="#fff" opacity=".6" transform="rotate(-28 147.9 90.0)"/></svg><h2 id="e1">Your music, kept with you</h2><p id="e2">Add songs from your files. They play without a signal, and nothing leaves this device.</p><div class="lgs" id="e-l" role="group" aria-label="Language"></div><div class="fld" id="e-nf"><label for="e-n">What should Isai call you?</label><input id="e-n" type="text" placeholder="Your name" autocomplete="given-name" autocapitalize="words" enterkeyhint="done" maxlength="24"></div><button class="pill solid" data-a="files">Add songs</button><br><button class="skip" data-a="add">More ways to bring music</button><br><button class="skip" data-a="demo">Try it with sample songs</button></section>
 
 <div id="home" hidden></div><div id="online" hidden></div>
+<section id="radio" aria-label="Radio" hidden><label class="find glass"><svg class="i"><use href="#search"/></svg><input id="rq" type="search" placeholder="Search stations" aria-label="Search stations" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60"></label><div id="rlang" role="group" aria-label="Language"></div><div id="rmine"></div><div id="rlist" aria-live="polite"></div><p class="rnote">Stations come from Radio Browser, a free public list. Some may be off the air at times.</p></section>
 <div id="tools" hidden><label class="find glass"><svg class="i"><use href="#search"/></svg><input id="q" type="search" placeholder="Search songs" aria-label="Search songs" autocomplete="off"></label><button class="ib glass" data-a="shufall" aria-label="Shuffle all songs"><svg class="i"><use href="#shuf"/></svg></button><button class="ib glass" data-a="sort" aria-label="Sort songs"><svg class="i"><use href="#sort"/></svg></button></div>
 <button id="tdb" class="pill glass" data-a="tidyall" hidden><svg class="i"><use href="#spark"/></svg><span>Tidy names</span></button>
 <div id="gen" role="group" aria-label="Genre" hidden></div>
@@ -304,7 +305,8 @@ html:not([lang=en]) .ext button{font-size:11px;letter-spacing:-.35px}@media not 
 </style>
 <div id="dock">
 <div id="mini" class="mini glass glow" hidden><button class="go" data-a="open" aria-label="Open player"><img alt=""><span class="tx"><b class="cut"></b><span class="sub cut"></span></span></button><button class="ib" data-a="toggle"></button><button class="ib" data-a="next" aria-label="Next song"><svg class="i f"><use href="#next"/></svg></button></div>
-<nav class="glass glow" aria-label="Library"><i class="blob" aria-hidden="true"></i><button data-a="tab" data-t="home"><svg class="i"><use href="#homeI"/></svg>Home</button><button data-a="tab" data-t="albums"><svg class="i"><use href="#deckI"/></svg>Albums</button><button data-a="tab" data-t="songs"><svg class="i"><use href="#note"/></svg>Songs</button><button data-a="tab" data-t="lists"><svg class="i"><use href="#queue"/></svg>Playlists</button><div class="rl"><h2>Your playlists</h2><div class="rls"></div><button class="rme" data-a="more"></button></div></nav>
+<div id="rmini" class="mini glass glow" hidden><button class="go" data-a="ropen" aria-label="Open radio"><span class="rt"></span><span class="tx"><b class="cut"></b><span class="sub cut"></span></span></button><button class="ib" data-a="rtoggle"></button><button class="ib rx" data-a="rclose" aria-label="Close radio"><svg class="i"><use href="#x"/></svg></button></div>
+<nav class="glass glow" aria-label="Library"><i class="blob" aria-hidden="true"></i><button data-a="tab" data-t="home"><svg class="i"><use href="#homeI"/></svg>Home</button><button data-a="tab" data-t="albums"><svg class="i"><use href="#deckI"/></svg>Albums</button><button data-a="tab" data-t="songs"><svg class="i"><use href="#note"/></svg>Songs</button><button data-a="tab" data-t="lists"><svg class="i"><use href="#queue"/></svg>Playlists</button><button data-a="tab" data-t="radio"><svg class="i"><use href="#radioI"/></svg>Radio</button><div class="rl"><h2>Your playlists</h2><div class="rls"></div><button class="rme" data-a="more"></button></div></nav>
 </div>
 
 <section id="np" aria-label="Now playing" inert>
@@ -430,11 +432,24 @@ ol.tip{margin:0 6px 14px;padding-inline-start:22px;line-height:1.5}
 @media(min-width:900px) and (min-height:520px){#grid.ls .lsy{margin-top:0!important}}
 .btag{display:inline-block;vertical-align:2px;margin-inline-start:8px;padding:2px 9px;border-radius:12px;background:var(--fill);font-size:13px;font-weight:700;letter-spacing:0}
 .fgr button[aria-pressed=true] .fi{box-shadow:0 0 0 3px var(--ink)}.facs{display:flex;justify-content:center;margin:4px 0 16px}.facs .face{--z:60px;width:60px;height:60px;flex:none;margin-inline-start:-12px}.facs .face:first-child{margin-inline-start:0}
-</style>
+nav{grid-template-columns:repeat(5,1fr)}.blob{width:calc((100% - 10px)/5)}nav button{min-width:0}@media not all and (min-width:900px) and (min-height:520px){html:not([lang=en]) nav button{letter-spacing:-.3px;font-size:clamp(10.200px,2.95vw,12px)}}
+#radio{padding:0 14px}#radio .find{margin-bottom:12px}#rlang{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:3px 14px}#rlang::-webkit-scrollbar{display:none}#rlang button{height:44px;padding:0 17px;border-radius:22px;background:var(--fill);font-weight:600;font-size:16px;flex:none}#rlang button[aria-pressed=true]{background:var(--key);color:var(--on)}
+#radio h2{font-size:21px;line-height:1.25;font-weight:800;letter-spacing:-.4px;margin:24px 4px 12px}.rt{flex:none;width:var(--z,56px);height:var(--z,56px);border-radius:16px;background:linear-gradient(150deg,var(--c1),var(--c2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:calc(var(--z,56px)*.3);letter-spacing:-.5px;box-shadow:inset 0 1px 0 #ffffff55}
+.rs{display:flex;align-items:center;min-height:76px;border-top:1px solid var(--line)}.rs:first-child{border-top:0}.rs .go{flex:1;min-width:0;min-height:76px;display:flex;align-items:center;gap:14px;padding:8px 0 8px 12px;text-align:start}.rs .tx{flex:1;min-width:0}.rs b{display:block;font-weight:600;font-size:17px;line-height:1.3}.rs .sub{display:block;line-height:1.35}.rs>.ib{margin-inline-end:6px}.rs [aria-pressed=true],.rs.on .tx b{color:color-mix(in srgb,var(--acc) 78%,var(--ink))}.rs [aria-pressed=true] svg{fill:currentColor}
+.rb3{display:inline-flex;gap:3px;align-items:end;height:13px;margin-inline-end:7px}.rb3 i{width:3.5px;height:13px;border-radius:2px;background:var(--acc);transform-origin:bottom;animation:rbar 1s ease-in-out infinite alternate}.rb3 i:nth-child(2){animation-duration:.7s}.rb3 i:nth-child(3){animation-duration:1.25s}@keyframes rbar{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.rmy{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:3px 18px}.rmy::-webkit-scrollbar{display:none}.rmy button{flex:none;width:80px;text-align:center}.rmy .rt{--z:76px;border-radius:38px;margin:0 auto 7px}.rmy b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:13px;font-weight:600;line-height:1.3}.rmy button.on .rt{outline:3px solid var(--acc);outline-offset:2px}
+.rnote{margin:16px 8px 0;font-size:14px;line-height:1.4;opacity:.82}.rmsg{margin:0;padding:22px 18px;font-size:16px;line-height:1.4}.rmore{width:100%;margin-top:14px}.rmore.pill{white-space:normal;height:auto;min-height:48px;padding-block:8px}
+#rmini .rt{--z:48px;border-radius:14px;font-size:14.500px}#rmini .tx{min-width:0;flex:1;text-align:start}#rmini .go{min-width:0}#rmini .tx b,#rmini .tx .sub{display:block}.rdot{display:inline-block;width:8px;height:8px;border-radius:4px;background:var(--acc);margin-inline-end:7px;vertical-align:1px}.radon #mini{position:absolute;left:0;right:0;top:0;visibility:hidden}
+#rp{position:fixed;inset:0;z-index:45;color:#fff;background:linear-gradient(170deg,var(--c1),var(--c2) 72%),#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,5vh,44px);padding:calc(var(--st) + 64px) 24px calc(var(--sb) + 30px);transform:translateY(102%);visibility:hidden;transition:transform .42s cubic-bezier(.2,.9,.3,1),visibility 0s .42s;touch-action:none;outline:0;overflow:hidden}#rp.open{transform:none;visibility:visible;transition-delay:0s}#rp::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28)}#rp>*{position:relative}
+#rp>.ib{position:absolute;left:16px;top:calc(var(--st) + 14px);width:50px;height:50px;border-radius:25px;background:#ffffff26}#rp .ib{color:#fff}.rbig{flex:none;width:min(270px,70vw,38vh);aspect-ratio:1;border-radius:44px;display:grid;place-items:center;font-weight:800;font-size:min(82px,21vw,11.500vh);letter-spacing:-2px;background:linear-gradient(150deg,color-mix(in srgb,var(--c1) 82%,#fff),var(--c1));box-shadow:0 30px 70px #0007,inset 0 2px 0 #ffffff66}.rinf{width:100%;max-width:440px;text-align:center}#rp p{margin:0}.rst{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.3);border-radius:18px;padding:8px 16px;font-weight:700;font-size:15px;line-height:1.3}.rst i{flex:none;width:9px;height:9px;border-radius:5px;background:#fff}.rst.on i{animation:pu 1.4s ease-in-out infinite}#rp h2{font-size:28px;line-height:1.2;font-weight:800;letter-spacing:-.5px;margin:16px 0 4px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.rpl{font-size:17px;line-height:1.35}.rct{display:flex;align-items:center;justify-content:center;gap:30px;margin-top:clamp(18px,4vh,36px)}.rct .ib{width:58px;height:58px;border-radius:29px}.rct .ib svg{width:31px;height:31px}.rct [aria-pressed=true]{background:#ffffff26}.rct [data-a=rheart][aria-pressed=true] svg{fill:#fff}.rgo{width:84px;height:84px;border-radius:42px;background:#fff;color:#141417;display:grid;place-items:center}.rgo svg{width:38px;height:38px}.rzz{margin-top:18px!important;font-size:15px;min-height:22px}#rp :focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(orientation:landscape) and (max-height:500px){#rp{flex-direction:row;gap:40px;padding-block:calc(var(--st) + 14px) calc(var(--sb) + 14px)}.rbig{width:min(240px,58vh);font-size:15vh}#rp h2{margin-top:10px;font-size:24px;-webkit-line-clamp:2}.rct{margin-top:12px}.rinf{max-width:380px}.rzz{margin-top:6px!important}}
+@media(min-width:900px) and (min-height:520px){#dock::before{bottom:-16px}.rbig{width:min(380px,42vh);font-size:min(116px,13vh)}#rp h2{font-size:34px}#radio{padding:0 16px;max-width:1180px}#radio>.find{max-width:460px}#rlang,.rmy{margin-inline:0;padding-inline:3px}.rsl{display:grid;grid-template-columns:1fr 1fr}.rsl .rs:nth-child(2){border-top:0}.rmore{width:auto;min-width:280px}body[data-tab=radio] header .find{display:none}.sided.radon #main{padding-bottom:116px}.sided.radon #dock::before{display:block}.sided.radon #rmini{display:flex}.rs .go:hover{background:var(--sel)}}
+@media(prefers-reduced-motion:reduce){#rp{transition:none}.rb3 i,.rst.on i{animation:none}}</style>
 <section id="desk" aria-label="Desk mode" inert><div id="dk"><canvas id="dv" aria-hidden="true"></canvas><div class="dtp"><button class="ib glass" data-a="undesk" aria-label="Close desk mode"><svg class="i"><use href="#x"/></svg></button><button class="ib glass" data-a="turn" aria-label="Turn sideways or upright"><svg class="i"><use href="#turn"/></svg></button><button class="ib glass" data-a="face" aria-label="Change clock"><svg class="i"><use href="#face"/></svg></button></div>
 <div class="ck" role="timer" aria-live="off"></div>
 <div class="ds"><img id="dart" alt=""><div class="dsr"><div><h2 class="cut"></h2><p class="sub cut"></p></div><button class="ib" data-a="npfav" aria-label="Favorite"></button></div><div class="dbar"><i></i><input type="range" min="0" max="1000" value="0" aria-label="Position in song"></div><div class="dct"><button class="ib" data-a="prev" aria-label="Previous song"><svg class="i f"><use href="#prev"/></svg></button><button class="ib" data-a="toggle"></button><button class="ib" data-a="next" aria-label="Next song"><svg class="i f"><use href="#next"/></svg></button></div></div>
 </div></section>
+<section id="rp" role="dialog" aria-modal="true" aria-label="Radio" tabindex="-1" inert><button class="ib" data-a="rshut" aria-label="Close radio player"><svg class="i"><use href="#down"/></svg></button><div class="rbig" aria-hidden="true"></div><div class="rinf"><p class="rst" role="status"></p><h2></h2><p class="rpl"></p><div class="rct"><button class="ib" data-a="rheart"></button><button class="rgo" data-a="rtoggle"></button><button class="ib" data-a="rsleep"></button></div><p class="rzz"></p></div></section>
 <div id="veil"><div id="pop" class="glass" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 <div id="toast" role="status"></div>
 <div id="clock"></div>
@@ -473,6 +488,7 @@ ol.tip{margin:0 6px 14px;padding-inline-start:22px;line-height:1.5}
 <symbol id="shuf" viewBox="0 0 24 24"><path d="M3 7h3c5 0 6 10 11 10h4M3 17h3c2 0 3.200-1.500 4.300-3.500M13.700 10.500C14.800 8.500 16 7 18 7h3M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
 <symbol id="rep" viewBox="0 0 24 24"><path d="M17 3l3.500 3.500L17 10M3.500 12V9.500a3 3 0 0 1 3-3h14M7 21l-3.500-3.500L7 14M20.500 12v2.500a3 3 0 0 1-3 3h-14"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></symbol>
+<symbol id="radioI" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="3"/><path d="M7 9l10-5"/><circle cx="8.5" cy="14.5" r="2.2"/><path d="M14 13h4M14 16.5h4"/></symbol>
 <symbol id="queue" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
 <symbol id="note" viewBox="0 0 24 24"><circle cx="7" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M10 18V6l10-2v12"/></symbol>
 <symbol id="deckI" viewBox="0 0 24 24"><rect x="7" y="5" width="10" height="14" rx="2"/><path d="M3.500 7.500v9M20.500 7.500v9"/></symbol>
@@ -1060,6 +1076,40 @@ Sends only artist names to Wikipedia. You can change any picture|கலைஞர
 Not the right person? Use initials|சரியான நபர் இல்லையா? முதலெழுத்துகள் பயன்படுத்து|సరైన వ్యక్తి కాదా? అక్షరాలు వాడు|ശരിയായ ആളല്ലേ? ആദ്യാക്ഷരങ്ങൾ മതി|ಸರಿಯಾದ ವ್ಯಕ್ತಿ ಅಲ್ಲವೇ? ಮೊದಲಕ್ಷರ ಬಳಸಿ
 Picked by Isai|இசை தேர்ந்தது|ఇసై ఎంచింది|ഇസൈ തിരഞ്ഞെടുത്തത്|ಇಸೈ ಆರಿಸಿದ್ದು
 Using initials|முதலெழுத்துகள் காட்டப்படும்|అక్షరాలు చూపుతోంది|ആദ്യാക്ഷരങ്ങൾ കാണിക്കുന്നു|ಮೊದಲಕ್ಷರ ತೋರಿಸುತ್ತಿದೆ
+Radio|ரேடியோ|రేడియో|റേഡിയോ|ರೇಡಿಯೋ
+Search stations|நிலையங்களைத் தேடுக|స్టేషన్లను వెతకండి|സ്റ്റേഷനുകൾ തിരയുക|ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಹುಡುಕಿ
+Stations come from Radio Browser, a free public list. Some may be off the air at times.|நிலையங்கள் Radio Browser என்ற இலவசப் பொதுப் பட்டியலிலிருந்து வருகின்றன. சில நேரங்களில் சில நிலையங்கள் ஒலிக்காமல் இருக்கலாம்.|స్టేషన్లు Radio Browser అనే ఉచిత పబ్లిక్ జాబితా నుండి వస్తాయి. కొన్ని అప్పుడప్పుడు ప్రసారంలో ఉండకపోవచ్చు.|സ്റ്റേഷനുകൾ Radio Browser എന്ന സൗജന്യ പൊതു പട്ടികയിൽ നിന്നാണ്. ചിലത് ചിലപ്പോൾ സംപ്രേഷണത്തിൽ ഉണ്ടാകണമെന്നില്ല.|ಸ್ಟೇಷನ್‌ಗಳು Radio Browser ಎಂಬ ಉಚಿತ ಸಾರ್ವಜನಿಕ ಪಟ್ಟಿಯಿಂದ ಬರುತ್ತವೆ. ಕೆಲವು ಆಗಾಗ ಪ್ರಸಾರದಲ್ಲಿ ಇಲ್ಲದಿರಬಹುದು.
+Open radio|ரேடியோவைத் திற|రేడియో తెరువు|റേഡിയോ തുറക്കുക|ರೇಡಿಯೋ ತೆರೆಯಿರಿ
+Close radio|ரேடியோவை மூடு|రేడియో మూసివేయి|റേഡിയോ അടയ്ക്കുക|ರೇಡಿಯೋ ಮುಚ್ಚಿ
+Close radio player|ரேடியோ பிளேயரை மூடு|రేడియో ప్లేయర్ మూసివేయి|റേഡിയോ പ്ലെയർ അടയ്ക്കുക|ರೇಡಿಯೋ ಪ್ಲೇಯರ್ ಮುಚ್ಚಿ
+Tamil|தமிழ்|తమిళం|തമിഴ്|ತಮಿಳು
+Hindi|இந்தி|హిందీ|ഹിന്ദി|ಹಿಂದಿ
+English|ஆங்கிலம்|ఇంగ్లీష్|ഇംഗ്ലീഷ്|ಇಂಗ್ಲಿಷ್
+Telugu|தெலுங்கு|తెలుగు|തെലുങ്ക്|ತೆಲುಗು
+Malayalam|மலையாளம்|మలయాళం|മലയാളം|ಮಲಯಾಳಂ
+Kannada|கன்னடம்|కన్నడ|കന്നഡ|ಕನ್ನಡ
+Connecting…|இணைக்கிறது…|కనెక్ట్ అవుతోంది…|ബന്ധിപ്പിക്കുന്നു…|ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…
+Live|நேரலை|లైవ్|തത്സമയം|ಲೈವ್
+Paused|நிறுத்தப்பட்டது|పాజ్ అయింది|നിർത്തി|ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ
+You’re offline|இணைய இணைப்பு இல்லை|మీరు ఆఫ్‌లైన్‌లో ఉన్నారు|നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്|ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ
+This station isn’t playing right now|இந்த நிலையம் இப்போது ஒலிக்கவில்லை|ఈ స్టేషన్ ఇప్పుడు ప్లే కావడం లేదు|ഈ സ്റ്റേഷൻ ഇപ്പോൾ പ്ലേ ആകുന്നില്ല|ಈ ಸ್ಟೇಷನ್ ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿಲ್ಲ
+Live from {0}|{0}: நேரலை|{0} నుండి లైవ్|{0}: തത്സമയം|{0} ಇಂದ ಲೈವ್
+Playing live|நேரலையில் ஒலிக்கிறது|లైవ్‌లో ప్లే అవుతోంది|തത്സമയം|ಲೈವ್ ಪ್ಲೇ ಆಗುತ್ತಿದೆ
+This browser can’t play this station. Try Safari|இந்த உலாவியால் இந்த நிலையத்தை இயக்க முடியாது. Safari-இல் முயலுங்கள்|ఈ బ్రౌజర్ ఈ స్టేషన్‌ను ప్లే చేయలేదు. Safariలో ప్రయత్నించండి|ഈ ബ്രൗസറിന് ഈ സ്റ്റേഷൻ പ്ലേ ചെയ്യാനാവില്ല. Safari പരീക്ഷിക്കുക|ಈ ಬ್ರೌಸರ್ ಈ ಸ್ಟೇಷನ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಲಾಗದು. Safari ಯಲ್ಲಿ ಪ್ರಯತ್ನಿಸಿ
+You can keep 50 stations. Remove one first|50 நிலையங்கள் வரை வைத்திருக்கலாம். முதலில் ஒன்றை நீக்குங்கள்|మీరు 50 స్టేషన్లు ఉంచుకోవచ్చు. ముందుగా ఒకటి తీసివేయండి|50 സ്റ്റേഷനുകൾ വരെ സൂക്ഷിക്കാം. ആദ്യം ഒന്ന് നീക്കുക|50 ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳಬಹುದು. ಮೊದಲು ಒಂದನ್ನು ತೆಗೆಯಿರಿ
+Added to your stations|உங்கள் நிலையங்களில் சேர்க்கப்பட்டது|మీ స్టేషన్లకు జోడించబడింది|നിങ്ങളുടെ സ്റ്റേഷനുകളിൽ ചേർത്തു|ನಿಮ್ಮ ಸ್ಟೇಷನ್‌ಗಳಿಗೆ ಸೇರಿಸಲಾಗಿದೆ
+Removed from your stations|உங்கள் நிலையங்களிலிருந்து நீக்கப்பட்டது|మీ స్టేషన్ల నుండి తీసివేయబడింది|നിങ്ങളുടെ സ്റ്റേഷനുകളിൽ നിന്ന് നീക്കി|ನಿಮ್ಮ ಸ್ಟೇಷನ್‌ಗಳಿಂದ ತೆಗೆಯಲಾಗಿದೆ
+Your stations|உங்கள் நிலையங்கள்|మీ స్టేషన్లు|നിങ്ങളുടെ സ്റ്റേഷനുകൾ|ನಿಮ್ಮ ಸ್ಟೇಷನ್‌ಗಳು
+Searching…|தேடுகிறது…|వెతుకుతోంది…|തിരയുന്നു…|ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+{0} station|{0} நிலையம்|{0} స్టేషన్|{0} സ്റ്റേഷൻ|{0} ಸ್ಟೇಷನ್
+{0} stations|{0} நிலையங்கள்|{0} స్టేషన్లు|{0} സ്റ്റേഷനുകൾ|{0} ಸ್ಟೇಷನ್‌ಗಳು
+Radio needs the internet. Connect and try again.|ரேடியோவுக்கு இணையம் தேவை. இணைத்துவிட்டு மீண்டும் முயலுங்கள்.|రేడియోకు ఇంటర్నెట్ అవసరం. కనెక్ట్ చేసి మళ్లీ ప్రయత్నించండి.|റേഡിയോയ്ക്ക് ഇന്റർനെറ്റ് വേണം. കണക്റ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.|ರೇಡಿಯೋಗೆ ಇಂಟರ್ನೆಟ್ ಬೇಕು. ಸಂಪರ್ಕಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+Couldn’t reach the station list. Try again in a moment.|நிலையங்களின் பட்டியலை அடைய முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலுங்கள்.|స్టేషన్ల జాబితాను చేరుకోలేకపోయాం. కాసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.|സ്റ്റേഷൻ പട്ടിക ലഭിച്ചില്ല. അൽപ്പസമയത്തിനകം വീണ്ടും ശ്രമിക്കുക.|ಸ್ಟೇಷನ್ ಪಟ್ಟಿಯನ್ನು ತಲುಪಲಾಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+No stations found. Try a city, a language or part of the name.|நிலையங்கள் எதுவும் இல்லை. ஓர் ஊர், மொழி அல்லது பெயரின் ஒரு பகுதியைத் தேடுங்கள்.|స్టేషన్లు దొరకలేదు. నగరం, భాష లేదా పేరులో కొంత భాగంతో వెతకండి.|സ്റ്റേഷനുകൾ കണ്ടെത്തിയില്ല. ഒരു നഗരമോ ഭാഷയോ പേരിന്റെ ഭാഗമോ തിരയുക.|ಯಾವುದೇ ಸ್ಟೇಷನ್ ಸಿಗಲಿಲ್ಲ. ನಗರ, ಭಾಷೆ ಅಥವಾ ಹೆಸರಿನ ಭಾಗದಿಂದ ಹುಡುಕಿ.
+Looking for stations…|நிலையங்களைத் தேடுகிறது…|స్టేషన్ల కోసం వెతుకుతోంది…|സ്റ്റേഷനുകൾ തിരയുന്നു…|ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+More {0} stations|மேலும் {0} நிலையங்கள்|మరిన్ని {0} స్టేషన్లు|കൂടുതൽ {0} സ്റ്റേഷനുകൾ|ಇನ್ನಷ್ಟು {0} ಸ್ಟೇಷನ್‌ಗಳು
+No more stations right now|இப்போது வேறு நிலையங்கள் இல்லை|ప్రస్తుతం మరిన్ని స్టేషన్లు లేవు|ഇപ്പോൾ കൂടുതൽ സ്റ്റേഷനുകളില്ല|ಸದ್ಯಕ್ಕೆ ಇನ್ನಷ್ಟು ಸ್ಟೇಷನ್‌ಗಳಿಲ್ಲ
+Radio plays straight from each station, so a station can see that you’re connected. What you search for, and the language when you ask for more stations, goes to Radio Browser. Nothing is sent until you play or search.|ரேடியோ ஒவ்வொரு நிலையத்திலிருந்தும் நேரடியாக ஒலிக்கிறது. அதனால் நீங்கள் இணைந்திருப்பதை அந்த நிலையம் அறியும். நீங்கள் தேடும் சொற்களும், மேலும் நிலையங்களைக் கேட்கும்போது அந்த மொழியும் Radio Browser-க்கு அனுப்பப்படும். நீங்கள் இயக்கும் வரை அல்லது தேடும் வரை எதுவும் அனுப்பப்படாது.|రేడియో ప్రతి స్టేషన్ నుండి నేరుగా ప్లే అవుతుంది, కాబట్టి మీరు కనెక్ట్ అయ్యారని ఆ స్టేషన్‌కు తెలుస్తుంది. మీరు వెతికే పదాలు, మరిన్ని స్టేషన్లు అడిగినప్పుడు ఆ భాష Radio Browserకు వెళ్తాయి. మీరు ప్లే చేసే లేదా వెతికే వరకు ఏదీ పంపబడదు.|റേഡിയോ ഓരോ സ്റ്റേഷനിൽ നിന്നും നേരിട്ടാണ് പ്ലേ ചെയ്യുന്നത്, അതിനാൽ നിങ്ങൾ കണക്റ്റ് ചെയ്തത് ആ സ്റ്റേഷന് കാണാം. നിങ്ങൾ തിരയുന്ന വാക്കുകളും, കൂടുതൽ സ്റ്റേഷനുകൾ ചോദിക്കുമ്പോൾ ആ ഭാഷയും Radio Browser-ലേക്ക് പോകുന്നു. പ്ലേ ചെയ്യുകയോ തിരയുകയോ ചെയ്യുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല.|ರೇಡಿಯೋ ಪ್ರತಿ ಸ್ಟೇಷನ್‌ನಿಂದ ನೇರವಾಗಿ ಪ್ಲೇ ಆಗುತ್ತದೆ, ಆದ್ದರಿಂದ ನೀವು ಸಂಪರ್ಕಗೊಂಡಿರುವುದು ಆ ಸ್ಟೇಷನ್‌ಗೆ ತಿಳಿಯುತ್ತದೆ. ನೀವು ಹುಡುಕುವ ಪದಗಳು, ಇನ್ನಷ್ಟು ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಕೇಳಿದಾಗ ಆ ಭಾಷೆ Radio Browser ಗೆ ಹೋಗುತ್ತವೆ. ನೀವು ಪ್ಲೇ ಮಾಡುವವರೆಗೆ ಅಥವಾ ಹುಡುಕುವವರೆಗೆ ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.
 </script>
 <script>
 {
@@ -1087,7 +1137,7 @@ const loc = h => D ? h.replace(/(<[^>]*>)([^<>]+)(?=<|$)/g, (m, tag, x) => { if 
 const raw = t => '\u2060' + t;           // a library name used as a title: keep it as it is
 const framed = window.top !== window;
 const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-const VERSION = '15.3.0-beta.1', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+const VERSION = '15.4.0-beta.1', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
 document.documentElement.style.setProperty('--air', inApp ? '10px' : '0px');
 // If the page is still short a moment after opening, ask for the full height in plain pixels too.
 const fill = () => { if (inApp) document.documentElement.style.minHeight = innerHeight > innerWidth && screenTall() - innerHeight > 1 ? screenTall() + 'px' : document.documentElement.style.minHeight && innerHeight > innerWidth ? screenTall() + 'px' : ''; };
@@ -1520,7 +1570,7 @@ const HUSH = (() => { const v = new DataView(new ArrayBuffer(44 + 1600)), w = (o
 const unlock = () => { if (unlocked) return; unlocked = hushing = true; audio.src = URL.createObjectURL(HUSH); audio.play().catch(() => {}); };   // iPhones only allow sound that starts inside a tap
 const start = u => { hushing = false; audio.src = u; loading = false; };
 const go = (i, play = true, pos = 0) => {
-  P.qi = i; P.pos = pos; const s = cur(), t = ++token; if (!s) { loading = false; audio.pause(); audio.removeAttribute('src'); nowUI(); return; }
+  if (play) radStop(); P.qi = i; P.pos = pos; const s = cur(), t = ++token; if (!s) { loading = false; audio.pause(); audio.removeAttribute('src'); nowUI(); return; }
   loading = true; const run = u => { if (t !== token) return; start(u); if (pos) audio.addEventListener('loadedmetadata', () => { if (t === token) audio.currentTime = pos; }, { once: true }); if (play) audio.play().catch(e => { if (e.name === 'NotAllowedError') toast('Tap play to start'); }); warm(); };
   if (urls.has(s.id)) { unlocked = unlocked || play; run(urlFor(s.id)); } else { if (play) unlock(); fileURL(s.id).then(run, e => { if (t !== token) return; loading = hushing = false; audio.pause(); audio.removeAttribute('src'); toast(e.message === 'missing' ? 'That song’s file is missing. Add it again' : T('{0} couldn’t be read ({1})', s.title, e.name || 'error')); }); }
   nowUI(); media(); save();
@@ -1634,19 +1684,19 @@ const setShuffle = on => { P.shuffle = on; const id = P.queue[P.qi]; if (id) { i
 const enqueue = (ids, soon) => { if (!P.queue.length) return playFrom(ids, 0); P.queue.splice(soon ? P.qi + 1 : P.queue.length, 0, ...ids); P.base.push(...ids); warm(); save(); toast(soon ? 'Playing next' : 'Added to queue'); };
 const dataURL = b => new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(b); });
 const media = async () => {
-  if (!('mediaSession' in navigator)) return; const s = cur(); if (!s) { navigator.mediaSession.metadata = null; return; }
+  if (!('mediaSession' in navigator)) return; if (RS) return radMedia(); const s = cur(); if (!s) { navigator.mediaSession.metadata = null; return; }
   const m = { title: s.title, artist: s.artist || 'Unknown artist', album: s.album };
   navigator.mediaSession.metadata = new MediaMetadata(m);
   const a = arts.get(s.art); if (!a) return; const src = await dataURL(a.full);
-  if (cur() === s) navigator.mediaSession.metadata = new MediaMetadata({ ...m, artwork: [{ src, sizes: '900x900', type: 'image/jpeg' }] });
+  if (cur() === s && !RS) navigator.mediaSession.metadata = new MediaMetadata({ ...m, artwork: [{ src, sizes: '900x900', type: 'image/jpeg' }] });
 };
 const place = () => { try { if (audio.duration > 0 && isFinite(audio.duration)) navigator.mediaSession?.setPositionState({ duration: audio.duration, position: Math.min(audio.currentTime, audio.duration), playbackRate: 1 }); } catch {} };
-if ('mediaSession' in navigator) for (const [k, f] of [['play', () => audio.paused && toggle()], ['pause', () => audio.pause()], ['nexttrack', () => next()], ['previoustrack', prev], ['seekto', d => { audio.currentTime = d.seekTime; place(); }]]) try { navigator.mediaSession.setActionHandler(k, f); } catch {}
+if ('mediaSession' in navigator) for (const [k, f] of [['play', () => RS ? radS !== 'on' && radAgain() : audio.paused && toggle()], ['pause', () => RS ? radPause() : audio.pause()], ['nexttrack', () => next()], ['previoustrack', prev], ['seekto', d => { audio.currentTime = d.seekTime; place(); }]]) try { navigator.mediaSession.setActionHandler(k, f); } catch {}
 try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
 audio.addEventListener('ended', () => { if (!hushing) next(true); });
 audio.addEventListener('playing', () => { if (hushing) return; fails = 0; if (audio.currentTime > 0) tries.n = 0; place(); });
-audio.addEventListener('play', () => { if (navigator.mediaSession) navigator.mediaSession.playbackState = 'playing'; playUI(); });
-audio.addEventListener('pause', () => { if (navigator.mediaSession) navigator.mediaSession.playbackState = 'paused'; playUI(); save(); });
+audio.addEventListener('play', () => { radStop(); if (navigator.mediaSession) navigator.mediaSession.playbackState = 'playing'; playUI(); });
+audio.addEventListener('pause', () => { if (navigator.mediaSession && !RS) navigator.mediaSession.playbackState = 'paused'; playUI(); save(); });
 audio.addEventListener('error', () => { if (!audio.getAttribute('src')) return; if (hushing) return; const s = cur(); if (!s) return;
   if (tries.id !== s.id) tries = { id: s.id, n: 0 };
   const code = audio.error?.code || 0, wasEq = urls.get(s.id)?.eq === audio.src; if (wasEq && !CFG.eq16) { CFG.eq16 = true; saveCFG(); } drop(s.id);        // a phone that refuses 24-bit files gets 16-bit ones from then on
@@ -1656,9 +1706,138 @@ audio.addEventListener('error', () => { if (!audio.getAttribute('src')) return; 
 audio.addEventListener('durationchange', () => { const s = cur(); if (s && !s.dur && isFinite(audio.duration)) { s.dur = audio.duration; put('songs', s); } });
 let lastSave = 0;
 audio.addEventListener('timeupdate', () => { if (loading) return; P.pos = audio.currentTime; listen(); tickSleep(); if (P.tab === 'home' && !npOpen) { const h = $('#hero .hp'), D = audio.duration || cur()?.dur; if (h && D) h.style.width = `calc((100% - 48px)*${clamp(P.pos / D, 0, 1)})`; } drawSeek(); if (deskOpen || document.body.classList.contains('sided')) deskBar(); if (Date.now() - lastSave > 5000) { lastSave = Date.now(); save(); } });
-const tickSleep = () => { if (sleep?.at && Date.now() >= sleep.at) { sleep = null; audio.pause(); toast('Sleep timer finished'); } sleepUI(); };
+const tickSleep = () => { if (sleep?.at && Date.now() >= sleep.at) { sleep = null; audio.pause(); if (RS) radPause(); toast('Sleep timer finished'); } sleepUI(); };
 setInterval(tickSleep, 5000);
 document.addEventListener('visibilitychange', () => { if (document.hidden) put('kv', { id: 'player', ...P }).catch(() => {}); });
+
+/* ---------- radio ---------- */
+// Live stations play through their own sound element, so songs, queue and equalizer stay as they were.
+const LNG = { ta: 'Tamil', hi: 'Hindi', en: 'English', te: 'Telugu', ml: 'Malayalam', kn: 'Kannada' };
+const RADIO = [
+  ['d043ea2a-fedb-4c2e-ba93-93609352aa00', 'Radio Mirchi 98.3', 'Chennai', 'ta', '98.3', 'https://listen.openstream.co/4543/audio'],
+  ['577b5acc-a005-4d7b-8f15-62d729878dc3', 'Hello FM 106.4', 'Chennai', 'ta', '106.4', 'https://listen.openstream.co/4428/audio'],
+  ['581375b5-583e-487e-9330-5aa0a79ce4bf', 'Radio City 91.1', 'Chennai', 'ta', '91.1', 'https://listen.openstream.co/4426/audio'],
+  ['486ea90c-e280-45ed-8ea7-03c08a80a826', 'Kalai FM', '', 'ta', 'KF', 'https://stream.zenolive.com/2vghnwshsqzuv.aac'],
+  ['5307adf1-a402-49bf-91eb-d2a4fdcbec81', 'Vividh Bharati', 'Mumbai', 'hi', 'VB', 'https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8'],
+  ['3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c', 'BIG 92.7 FM', 'Mumbai', 'hi', '92.7', 'https://stream.zeno.fm/dbstwo3dvhhtv'],
+  ['5ad79793-dbc8-4376-8a3f-c348e2a42cc3', 'Radio Mirchi 98.3', 'Delhi', 'hi', '98.3', 'https://stream.zeno.fm/wgaznsmt92quv'],
+  ['dd02972f-8d91-449d-8d64-bd636a4a9ed0', 'KEXP 90.3', 'Seattle', 'en', '90.3', 'https://kexp.streamguys1.com/kexp160.aac'],
+  ['8dab6197-8529-4ae7-9fa3-01bfa4f8a25a', 'KCRW 89.9', 'Los Angeles', 'en', '89.9', 'https://streams.kcrw.com/kcrw_aac'],
+  ['18e31f25-53c8-4213-a1ec-dccc0443a788', 'KCRW Eclectic 24', 'Los Angeles', 'en', 'E24', 'https://streams.kcrw.com/e24_mp3'],
+  ['rp-main', 'Radio Paradise', 'California', 'en', 'RP', 'https://stream.radioparadise.com/aac-128'],
+  ['rp-mellow', 'Radio Paradise Mellow', 'California', 'en', 'RPM', 'https://stream.radioparadise.com/mellow-128'],
+  ['960cf833-0601-11e8-ae97-52543be04c81', 'SomaFM Groove Salad', 'San Francisco', 'en', 'GS', 'https://ice4.somafm.com/groovesalad-128-mp3'],
+  ['96394224-0601-11e8-ae97-52543be04c81', 'SomaFM Indie Pop Rocks', 'San Francisco', 'en', 'IPR', 'https://ice6.somafm.com/indiepop-128-aac'],
+  ['4d0ffd4f-ad19-4f8a-8327-cd2ff889f5d3', 'Vividh Bharati', 'Vijayawada', 'te', 'VB', 'https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8'],
+  ['fef53827-b49b-4115-b2d9-259f8f9ff705', 'FM Rainbow', 'Hyderabad', 'te', 'FMR', 'https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8'],
+  ['15d870bb-86aa-4f97-8360-b586f71886d4', 'Radio Digital Malayali', '', 'ml', 'RDM', 'https://radio.digitalmalayali.in/listen/stream/radio.mp3'],
+  ['1b398bca-29ea-446d-80c2-5ae69fa12b85', 'Vividh Bharati Kannada', 'Bengaluru', 'kn', 'VB', 'https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8']
+].map(([id, n, p, l, t, u]) => ({ id, n, p, l, t, u }));
+const RHUE = [['#b5281c', '#5f0d10'], ['#1f5fa8', '#102c59'], ['#157a5c', '#0a3a30'], ['#9a3a86', '#4b194f'], ['#9c5210', '#532507'], ['#5546b5', '#281e66'], ['#0f6e80', '#073846'], ['#b02a5b', '#561034'], ['#4b681a', '#263709'], ['#6b4a3a', '#35231b']];
+const rad = new Audio(); rad.preload = 'none';
+let RS = null, radS = 'off', radOpen = false, radTry = 0, radT = 0, radN = 0, radWant = false, radLang = '', radAsk = null, radBack = null; const radSeen = new Map(), radMore = {};
+const canHls = !!rad.canPlayType('application/vnd.apple.mpegurl'), plays = s => !/\.m3u8(\?|$)/i.test(s.u) || canHls;
+const rhue = s => { const i = RADIO.findIndex(x => x.id === s.id); return RHUE[(i < 0 ? hash(s.id) : i) % RHUE.length]; };
+const rtext = s => s.t || s.n.match(/\d{2,3}\.\d/)?.[0] || (s.n.match(/[\p{L}\p{M}\p{N}]+/gu) || ['FM']).filter(w => !/^(radio|fm|the|station)$/i.test(w)).slice(0, 2).map(w => letters1(w)).join('').toUpperCase() || 'FM';
+const letters1 = w => { try { return [...new Intl.Segmenter().segment(w)][0].segment; } catch { return [...w][0]; } };
+const rvars = s => { const [a, b] = rhue(s); return `--c1:${a};--c2:${b}`; };
+const rtile = s => `<span class="rt" aria-hidden="true" style="${rvars(s)}">${esc(rtext(s))}</span>`;
+const rlang = s => LNG[s.l] ? T(LNG[s.l]) : s.l || '', rplace = s => [...new Set([s.p, rlang(s)].filter(Boolean))].join(', ');
+const rfavs = () => (Array.isArray(CFG.radioFav) ? CFG.radioFav : []).filter(s => s && typeof s.id === 'string' && typeof s.n === 'string' && /^https:\/\//.test(s.u)), isFav = s => rfavs().some(x => x.id === s?.id);
+const rsay = () => ({ wait: 'Connecting…', on: 'Live', stop: 'Paused', bad: navigator.onLine === false ? 'You’re offline' : 'This station isn’t playing right now' })[radS] || '';
+const radUI = () => {
+  const on = radS === 'on' || radS === 'wait', m = $('#rmini'), v = $('#rp'); document.body.classList.toggle('radon', !!RS); m.hidden = !RS;
+  if (RS) {
+    const t = m.querySelector('.rt'); t.style.cssText = v.style.cssText = rvars(RS); t.textContent = $('.rbig').textContent = rtext(RS); m.querySelector('b').textContent = v.querySelector('h2').textContent = RS.n;
+    const say = T(rsay()); m.querySelector('.sub').innerHTML = (radS === 'on' ? '<i class="rdot"></i>' : '') + esc(radS === 'on' && RS.p ? T('Live from {0}', RS.p) : say);
+    const st = v.querySelector('.rst'), h = (radS === 'on' ? '<i></i>' : '') + esc(say); if (st.innerHTML !== h) st.innerHTML = h; st.classList.toggle('on', radS === 'on'); v.querySelector('.rpl').textContent = rplace(RS);
+    for (const b of document.querySelectorAll('[data-a=rtoggle]')) { b.innerHTML = ico(on ? 'pause' : 'play', 1); b.setAttribute('aria-label', T(on ? 'Pause' : 'Play')); } m.querySelector('.rx').hidden = on;
+    const f = v.querySelector('[data-a=rheart]'), y = isFav(RS); f.innerHTML = ico('heart', y); f.setAttribute('aria-pressed', y); f.setAttribute('aria-label', T('Favorite'));
+  } else if (radOpen) radShow(false);
+  radRows(); radSleepUI();
+};
+const radSleepUI = () => { const b = $('[data-a=rsleep]'); if (!b.firstChild) b.innerHTML = ico('moon'); const at = sleep?.at; b.setAttribute('aria-label', T('Sleep timer')); b.setAttribute('aria-pressed', !!at); const t = at ? T('Stopping in {0} minutes', Math.max(1, Math.ceil((at - Date.now()) / 60000))) : '', z = $('.rzz'); if (z.textContent !== t) z.textContent = t; };
+const radRows = () => { if (P.tab !== 'radio') return; for (const r of document.querySelectorAll('#radio [data-i]')) { if (r.dataset.a !== 'rplay') continue; const s = radSeen.get(r.dataset.i), me = RS?.id === s.id, on = me && radS === 'on', w = r.closest('.rs') || r; w.classList.toggle('on', me); me ? r.setAttribute('aria-current', 'true') : r.removeAttribute('aria-current'); const q = r.querySelector('.sub'); if (q) q.innerHTML = me ? (on ? '<span class="rb3" aria-hidden="true"><i></i><i></i><i></i></span>' : '') + esc(T(on ? 'Playing live' : rsay())) : esc(rplace(s)); } };
+const radMedia = () => {
+  if (!('mediaSession' in navigator) || !RS) return; const c = canvasOf(512), x = c.getContext('2d'), [a, b] = rhue(RS), g = x.createLinearGradient(0, 0, 300, 512); g.addColorStop(0, a); g.addColorStop(1, b); x.fillStyle = g; x.fillRect(0, 0, 512, 512);
+  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `800 ${rtext(RS).length > 3 ? 150 : 200}px Bricolage, sans-serif`; x.fillText(rtext(RS), 256, 268, 440);
+  const m = { title: RS.n, artist: rplace(RS), album: T('Radio') }; navigator.mediaSession.metadata = new MediaMetadata({ ...m, artwork: [{ src: c.toDataURL('image/jpeg', .9), sizes: '512x512', type: 'image/jpeg' }] });
+  radKeys(false); try { navigator.mediaSession.setPositionState(); } catch {}
+};
+// A live station has no next song and nothing to skip to.
+const radKeys = on => { for (const [k, f] of [['nexttrack', () => next()], ['previoustrack', prev], ['seekto', d => { audio.currentTime = d.seekTime; place(); }]]) try { navigator.mediaSession.setActionHandler(k, on ? f : null); } catch {} };
+const radSet = k => { radS = k; if (RS && navigator.mediaSession) navigator.mediaSession.playbackState = k === 'on' || k === 'wait' ? 'playing' : 'paused'; radUI(); };
+const radFree = () => { rad.pause(); if (rad.getAttribute('src')) { rad.removeAttribute('src'); rad.load(); } };
+const radGo = () => {
+  if (!RS) return; clearTimeout(radT); const my = ++radN; radWant = true; audio.pause(); if (navigator.onLine === false) { radFree(); return radSet('bad'); }
+  if (CFG.vol != null && canVol) rad.volume = CFG.vol; if (audio.sinkId && rad.setSinkId && rad.sinkId !== audio.sinkId) rad.setSinkId(audio.sinkId).catch(() => {});
+  rad.src = RS.u; radSet('wait'); radT = setTimeout(radSlip, 18000);
+  rad.play().catch(e => { if (my !== radN) return; if (e.name === 'NotAllowedError') radPause(); else if (e.name === 'NotSupportedError') radSlip(); });
+};
+// Lost the station: try again a few times by itself, each time waiting longer, then say so.
+const radSlip = () => { if (!RS || !radWant) return; clearTimeout(radT); radN++; radFree(); if (navigator.onLine !== false && radTry < 3) { radSet('wait'); radT = setTimeout(radGo, [800, 2500, 6000][radTry++]); } else radSet('bad'); };
+const radAgain = () => { radTry = 0; radGo(); };
+const radPlay = s => { if (!s || !/^https:\/\//.test(s.u)) return; if (RS?.id === s.id) return radS === 'on' || radS === 'wait' ? radShow(true) : radAgain(); if (!plays(s)) return toast('This browser can’t play this station. Try Safari'); RS = s; radTry = 0; if (sleep?.end) sleep = null; radGo(); radMedia(); };
+const radPause = () => { if (!RS) return; radWant = false; radN++; clearTimeout(radT); rad.pause(); radT = setTimeout(radFree, 6e4); radSet('stop'); };
+const radStop = () => { if (!RS) return; radWant = false; radN++; clearTimeout(radT); RS = null; radS = 'off'; radFree(); if ('mediaSession' in navigator) { radKeys(true); navigator.mediaSession.playbackState = audio.paused ? 'paused' : 'playing'; } media(); radUI(); };
+rad.addEventListener('playing', () => { if (!RS || !radWant) return; clearTimeout(radT); radSet('on'); });
+rad.addEventListener('timeupdate', () => { if (radS === 'on' && rad.currentTime > 8) radTry = 0; tickSleep(); });
+rad.addEventListener('waiting', () => { if (!radWant || radS !== 'on') return; clearTimeout(radT); radT = setTimeout(radSlip, 12000); radSet('wait'); });
+for (const k of ['ended', 'error']) rad.addEventListener(k, () => { if (rad.getAttribute('src') && radWant) radSlip(); });
+rad.addEventListener('pause', () => { if (radS === 'on' && radWant && !rad.ended && rad.getAttribute('src')) radPause(); });          // a phone call, or another app took over
+audio.addEventListener('volumechange', () => { rad.volume = audio.volume; });
+addEventListener('online', () => { if (RS && radWant && radS === 'bad') radAgain(); if (P.tab === 'radio') radioView(); }); addEventListener('offline', () => { if (P.tab === 'radio') radioView(); });
+const radShow = o => {
+  if (o && !RS || o === radOpen) return; radOpen = o; const v = $('#rp'); if (o) radBack = document.activeElement; v.style.transform = v.style.transition = ''; v.classList.toggle('open', o); inertBg(false); if (o) v.focus({ preventScroll: true }); else if (radBack?.isConnected && radBack.checkVisibility?.()) radBack.focus({ preventScroll: true });
+};
+{
+  const v = $('#rp'); let d = null;
+  v.addEventListener('pointerdown', e => { if (!e.target.closest('button')) d = { id: e.pointerId, y: e.clientY, t: e.timeStamp }; });
+  v.addEventListener('pointermove', e => { if (d?.id !== e.pointerId) return; const y = Math.max(0, e.clientY - d.y); if (y > 6 && !d.on) { d.on = true; try { v.setPointerCapture(e.pointerId); } catch {} v.style.transition = 'none'; } if (d.on) v.style.transform = `translateY(${y}px)`; });
+  for (const k of ['pointerup', 'pointercancel']) v.addEventListener(k, e => { if (d?.id !== e.pointerId) return; const y = e.clientY - d.y, sp = y / Math.max(1, e.timeStamp - d.t), on = d.on; d = null; if (!on) return; v.style.transition = ''; void v.offsetWidth; if (k === 'pointerup' && (y > 120 || sp > .6 && y > 30)) radShow(false); else v.style.transform = ''; });
+}
+const radFav = s => { if (!s) return; const l = rfavs(), i = l.findIndex(x => x.id === s.id); if (i >= 0) l.splice(i, 1); else { if (l.length >= 50) return toast('You can keep 50 stations. Remove one first'); l.unshift({ id: s.id, n: s.n, p: s.p, l: s.l, t: s.t, u: s.u }); } CFG.radioFav = l; saveCFG(); toast(i < 0 ? 'Added to your stations' : 'Removed from your stations'); radMine(); for (const b of document.querySelectorAll('#radio [data-a=rfav]')) heartUI(b); radUI(); };
+const heartUI = b => { const s = radSeen.get(b.dataset.i), y = isFav(s); b.innerHTML = ico('heart', y); b.setAttribute('aria-pressed', y); b.setAttribute('aria-label', T('Favorite') + ', ' + s.n); };
+const radList = l => `<div class="lsg glass rsl">${l.map(s => { radSeen.set(s.id, s); return `<div class="rs"><button class="go" data-a="rplay" data-i="${esc(s.id)}">${rtile(s)}<span class="tx"><b class="cut">${esc(s.n)}</b><span class="sub cut"></span></span></button><button class="ib" data-a="rfav" data-i="${esc(s.id)}"></button></div>`; }).join('')}</div>`;
+const radMine = () => { const l = rfavs(), b = $('#rmine'); b.hidden = !l.length || !!$('#rq').value.trim(); b.innerHTML = l.length ? `<h2>${T('Your stations')}</h2><div class="rmy">${l.map(s => { radSeen.set(s.id, s); return `<button data-a="rplay" data-i="${esc(s.id)}">${rtile(s)}<b class="cut">${esc(s.n)}</b></button>`; }).join('')}</div>` : ''; };
+const radioView = () => {
+  radLang = LNG[radLang] ? radLang : LNG[CFG.radioLang] ? CFG.radioLang : LNG[lang] ? lang : 'en'; const first = ['ta', 'hi', 'en', 'te', 'ml', 'kn'], q = $('#rq').value.trim(), off = navigator.onLine === false;
+  $('#rlang').innerHTML = first.map(k => `<button data-a="rlang" data-l="${k}" aria-pressed="${!q && k === radLang}">${T(LNG[k])}</button>`).join(''); const at = $('#rlang [aria-pressed=true]'); if (at) $('#rlang').scrollLeft = at.offsetLeft - 60; radMine();
+  let h = ''; const sad = t => `<div class="lsg glass"><p class="rmsg">${esc(T(t))}</p></div>`, more = radMore[radLang];
+  if (q) { const a = radAsk; h = `<h2>${!a || a.busy ? T('Searching…') : T(a.l.length === 1 ? '{0} station' : '{0} stations', a.l.length)}</h2>` + (!a ? '' : a.l.length ? radList(a.l) : a.busy ? '' : sad(a.bad ? off ? 'Radio needs the internet. Connect and try again.' : 'Couldn’t reach the station list. Try again in a moment.' : 'No stations found. Try a city, a language or part of the name.')) + (a?.bad ? `<button class="pill glass rmore" data-a="rretry">${T('Try again')}</button>` : ''); }
+  else {
+    const own = RADIO.filter(s => s.l === radLang && plays(s)), all = own.concat((more?.l || []).filter(s => !own.some(x => x.u === s.u || x.id === s.id)));
+    h = `<h2>${T(LNG[radLang])}</h2>` + (off ? sad('Radio needs the internet. Connect and try again.') : '') + (all.length ? radList(all) : '') + (more?.l ? '' : `<button class="pill glass rmore" data-a="rmore"${more?.busy ? ' disabled' : ''}>${T(more?.busy ? 'Looking for stations…' : 'More {0} stations', T(LNG[radLang]))}</button>`);
+  }
+  $('#rlist').innerHTML = h; document.querySelectorAll('#radio [data-a=rfav]').forEach(heartUI); radUI();
+};
+// Radio Browser is run by volunteers on several servers. Use the first one that answers.
+let rbAt = 0; const RBS = ['de1', 'de2', 'fi1', 'all'];
+const rbGet = async q => {
+  for (let i = 0; i < RBS.length; i++) { const n = (rbAt + i) % RBS.length, c = new AbortController(), t = setTimeout(() => c.abort(), 9000);
+    try { const r = await fetch(`https://${RBS[n]}.api.radio-browser.info/json/stations/search?${new URLSearchParams({ is_https: 'true', hidebroken: 'true', order: 'clickcount', reverse: 'true', limit: '100', ...q })}`, { signal: c.signal, credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!r.ok) throw 0; const l = await r.json(); if (!Array.isArray(l)) throw 0; rbAt = n; return l; } catch { if (navigator.onLine === false) break; } finally { clearTimeout(t); } }
+  throw new Error('radio');
+};
+const rkind = { MP3: 'audio/mpeg', AAC: 'audio/aac', 'AAC+': 'audio/aac', OGG: 'audio/ogg', FLAC: 'audio/flac' };
+const rbClean = l => {
+  const seen = new Set(), out = []; let names; try { names = new Intl.DisplayNames([lang === 'en' ? 'en' : lang + '-IN', 'en'], { type: 'region' }); } catch {}
+  for (const x of l) {
+    const u = String(x?.url_resolved || x?.url || ''), n = String(x?.name || '').replace(/[\s_]+/g, ' ').trim().slice(0, 70), c = String(x?.codec || '').toUpperCase(); if (!/^https:\/\//.test(u) || !n || !x.stationuuid || x.lastcheckok === 0) continue;
+    if (x.hls && !canHls || rkind[c] && !x.hls && !rad.canPlayType(rkind[c])) continue; const k = n.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, ''), own = RADIO.find(s => s.id === x.stationuuid || s.u === u); if (seen.has(k) || seen.has(u)) continue; seen.add(k); seen.add(u); if (own) { if (!out.includes(own)) out.push(own); continue; }
+    const la = String(x.language || '').split(',')[0].trim().toLowerCase(), code = Object.keys(LNG).find(k => LNG[k].toLowerCase() === la); let p = String(x.state || '').trim(); if (!p && /^[A-Z]{2}$/.test(x.countrycode)) try { p = names?.of(x.countrycode) || ''; } catch {}
+    out.push({ id: String(x.stationuuid), n, p: p.slice(0, 50), l: code || la.replace(/(^|\s)\p{L}/gu, m => m.toUpperCase()).slice(0, 30), u });
+  }
+  return out;
+};
+const moreRadio = async () => { const k = radLang; if (radMore[k]?.busy || radMore[k]?.l) return; radMore[k] = { busy: true }; if (P.tab === 'radio') radioView(); try { const l = rbClean(await rbGet({ language: LNG[k].toLowerCase() })); radMore[k] = { l: l.map(s => s.l === k || RADIO.includes(s) ? s : { ...s, l: k }) }; if (!l.length) toast('No more stations right now'); } catch { delete radMore[k]; toast(navigator.onLine === false ? 'Radio needs the internet. Connect and try again.' : 'Couldn’t reach the station list. Try again in a moment.'); } if (P.tab === 'radio') radioView(); };
+let radQT = 0;
+const radSearch = async (v, now) => {
+  const q = v.trim(); clearTimeout(radQT); if (q.length < 2) { radAsk = null; return radioView(); } const low = q.toLowerCase(), near = RADIO.filter(s => plays(s) && `${s.n} ${s.p} ${LNG[s.l]} ${T(LNG[s.l])}`.toLowerCase().includes(low)), a = radAsk = { q, l: near, busy: true }; radioView();
+  await new Promise(r => radQT = setTimeout(r, now ? 0 : 550)); if (radAsk !== a) return; const code = Object.keys(LNG).find(k => LNG[k].toLowerCase() === low || T(LNG[k]).toLowerCase() === low), say = code ? LNG[code].toLowerCase() : low;
+  const got = await Promise.allSettled(code ? [rbGet({ language: say })] : [rbGet({ name: q, limit: '60' }), rbGet({ state: q, limit: '40' }), rbGet({ language: say, limit: '40' })]); if (radAsk !== a) return;
+  a.busy = false; a.bad = got.every(x => x.status === 'rejected'); const all = near.concat(rbClean(got.flatMap(x => x.value || []))); a.l = all.filter((s, i) => all.findIndex(y => y.id === s.id) === i).slice(0, 100); radioView();
+};
+$('#rq').addEventListener('input', e => radSearch(e.target.value)); $('#rq').addEventListener('keydown', e => { if (e.key === 'Enter') { e.target.blur(); radSearch(e.target.value, true); } });
 
 /* ---------- library views ---------- */
 const albumKey = s => (s.album.trim() + '|' + (s.albumArtist || s.artist.split(/ feat\.? | ft\.? /i)[0]).trim()).toLowerCase();
@@ -1757,7 +1936,7 @@ const leanOn = async ask => {      // iPhone asks about motion once per opening,
 const swaySoon = () => { slid ||= requestAnimationFrame(sway); };
 let blobAt = -1;
 const moveBlob = () => {
-  const n = ['home', 'albums', 'songs', 'lists'].indexOf(P.tab), b = $('.blob'); if (n === blobAt) return; const o = blobAt; blobAt = n; b.style.transform = `translateX(${n * 100}%)`;
+  const n = ['home', 'albums', 'songs', 'lists', 'radio'].indexOf(P.tab), b = $('.blob'); if (n === blobAt) return; const o = blobAt; blobAt = n; b.style.transform = `translateX(${n * 100}%)`;
   if (o < 0 || calm.matches || !b.animate) return; const d = Math.sign(n - o) * 7;
   b.animate([{ transform: `translateX(${o * 100}%)` }, { transform: `translateX(${(o + n) * 50}%) scale(${1.18 + .12 * Math.abs(n - o)},.8)`, offset: .32 }, { transform: `translateX(${n * 100 + d}%) scale(.95,1.07)`, offset: .62 }, { transform: `translateX(${n * 100 - d * .3}%) scale(1.02,.98)`, offset: .82 }, { transform: `translateX(${n * 100}%)` }], { duration: 620, easing: 'ease-out' });
 };
@@ -1869,17 +2048,17 @@ const fitTitle = () => { const t = $('#ttl'); if (document.body.classList.contai
 const netUI = () => { const b = $('#net'), on = isOnline(); b.setAttribute('aria-checked', on); b.firstChild.innerHTML = ico(on ? 'sig' : 'note'); };
 const hush2 = (id, on) => { $(id).hidden = on; };
 const render = key => {
-  const none = !songs.size, home = P.tab === 'home', deck = P.tab === 'albums' || P.tab === 'lists', pg = pages[pages.length - 1], tiles = deck && (CFG.layout === 'tiles' || P.tab === 'lists');
+  const none = !songs.size, radio = P.tab === 'radio', home = P.tab === 'home', deck = P.tab === 'albums' || P.tab === 'lists', pg = pages[pages.length - 1], tiles = deck && (CFG.layout === 'tiles' || P.tab === 'lists');
   if (key && tiles && !pg) { pages = [{ kind: 'item', key, top: 0 }]; return render(); }
   if (pg && none) { pages = []; return render(); }
-  document.body.classList.toggle('athome', home && !pg); moreUI(); if (home && !pg) greetUI(); else { $('#ttl').textContent = pg ? '' : T({ home: '', albums: 'Albums', songs: 'Songs', lists: 'Playlists' }[P.tab]); $('#ttl').removeAttribute('aria-label'); }
+  document.body.classList.toggle('athome', home && !pg); moreUI(); if (home && !pg) greetUI(); else { $('#ttl').textContent = pg ? '' : T({ home: '', albums: 'Albums', songs: 'Songs', lists: 'Playlists', radio: 'Radio' }[P.tab]); $('#ttl').removeAttribute('aria-label'); }
   document.querySelectorAll('nav button').forEach(b => b.dataset.t === P.tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   const addB = $('#addb'), net = home && isOnline() && !pg; addB.dataset.a = P.tab === 'lists' ? 'newlist' : 'add'; addB.setAttribute('aria-label', T(P.tab === 'lists' ? 'New playlist' : 'Add songs'));
-  moveBlob(); hush2('#bk', !pg); hush2('#net', !home || !!pg); hush2('#lay', P.tab !== 'albums' || none || !!pg); $('#lay').innerHTML = ico(tiles ? 'deckI' : 'tilesI'); $('#lay').setAttribute('aria-label', T(tiles ? 'Show as a deck' : 'Show as tiles')); addB.hidden = none && !net || !!pg; addB.classList.toggle('gone', net); netUI();
-  hush2('#online', !net); hush2('#empty', !none || net); hush2('#home', !home || none || net || !!pg); hush2('#tools', none || deck || home || !!pg); if (none || deck || home || pg) $('#gen').hidden = true;
-  hush2('#deck', none || !deck || tiles || !!pg); hush2('#grid', none || !tiles || !!pg); hush2('#page', !pg); hush2('#info', none || (pg ? pg.kind !== 'item' : !deck || tiles)); $('#foot').hidden = none; $('#ppl').hidden = true; if (pg || none || home) { letters2([], 'v'); }
+  moveBlob(); hush2('#bk', !pg); hush2('#net', !home || !!pg); hush2('#lay', P.tab !== 'albums' || none || !!pg); $('#lay').innerHTML = ico(tiles ? 'deckI' : 'tilesI'); $('#lay').setAttribute('aria-label', T(tiles ? 'Show as a deck' : 'Show as tiles')); addB.hidden = none && !net || !!pg || radio; hush2('#radio', !radio); addB.classList.toggle('gone', net); netUI();
+  hush2('#online', !net); hush2('#empty', !none || net || radio); hush2('#home', !home || none || net || !!pg); hush2('#tools', none || deck || home || radio || !!pg); if (none || deck || home || radio || pg) $('#gen').hidden = true;
+  hush2('#deck', none || !deck || tiles || !!pg); hush2('#grid', none || !tiles || !!pg); hush2('#page', !pg); hush2('#info', none || (pg ? pg.kind !== 'item' : !deck || tiles)); $('#foot').hidden = none; $('#ppl').hidden = true; if (pg || none || home || radio) { letters2([], 'v'); }
   if ($('#grid').hidden && $('#grid').firstChild) { gridEye?.disconnect(); $('#grid').innerHTML = ''; } if ($('#deck').hidden && $('#deck').firstChild) $('#deck').innerHTML = ''; if (($('#home').hidden) && $('#home').firstChild) { heroEye?.disconnect(); $('#home').innerHTML = ''; } if (!pg) $('#page').innerHTML = '';
-  if (net) { shown = []; centred = null; $('#list').hidden = $('#foot').hidden = true; onlineView(); } else if (none) { shown = []; centred = null; drawList(); emptyUI(); } else if (pg) pg.kind === 'person' ? personView(pg) : itemView(pg); else if (home) homeView(); else if (tiles) { $('#foot').textContent = ''; P.tab === 'lists' ? listsView() : gridView(key); } else deck ? deckView(key) : songsView();
+  if (radio) { shown = []; centred = null; $('#list').hidden = $('#foot').hidden = true; radioView(); } else if (net) { shown = []; centred = null; $('#list').hidden = $('#foot').hidden = true; onlineView(); } else if (none) { shown = []; centred = null; drawList(); emptyUI(); } else if (pg) pg.kind === 'person' ? personView(pg) : itemView(pg); else if (home) homeView(); else if (tiles) { $('#foot').textContent = ''; P.tab === 'lists' ? listsView() : gridView(key); } else deck ? deckView(key) : songsView();
   if (P.tab !== 'songs' || pg || none) $('#tdb').hidden = true;
   document.body.dataset.tab = P.tab; document.body.classList.toggle('empty', none); fitTitle(); railUI(); nowUI(); colsUI(); visGo();
 };
@@ -2005,7 +2184,7 @@ const about = async l => {        // title and picture, from each service's publ
 const netPic = l => { const own = () => { const c = canvasOf(360); drawDesign(c.getContext('2d'), 360, { ...autoDesign(l.name), t: true }, l.name); return c; }; if (!l.img || !navigator.onLine) return own(); const i = new Image(); i.alt = ''; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.replaceWith(own()); i.src = l.img; return i; };
 
 const openLink = l => {
-  audio.pause(); const saved = ON.links.includes(l), can = !framed && navigator.onLine;
+  audio.pause(); radStop(); const saved = ON.links.includes(l), can = !framed && navigator.onLine;
   pop(l.name || SVC[l.svc], `${can ? `<div class="emb ${l.svc}"><iframe title="${esc(SVC[l.svc])} player" src="${esc(embedURL(l))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>` : `<p style="margin:0 8px 14px">${framed ? 'This preview can’t load outside players. In the installed app, it plays right here.' : 'There’s no signal right now, so this can’t play. Your own songs still can.'}</p>`}
 <p class="sub" style="margin:12px 8px 6px">${l.svc === 'sp' ? 'On a phone, Spotify may only play short previews here. Open it in Spotify for full songs.' : 'YouTube stops when this closes or the screen locks. Open it in YouTube Music to keep listening.'}</p>
 <div class="btns"><a class="pill solid" href="${esc(webURL(l))}" target="_blank" rel="noopener">Open in ${SVC[l.svc]}</a></div>${saved ? '<div class="btns"><button class="pill soft" id="ln">Rename</button><button class="pill soft" id="lx">Remove</button></div>' : `<div class="btns"><button class="pill soft" id="lk">Keep in Saved</button></div>`}`, p => {
@@ -2139,7 +2318,7 @@ const nowUI = () => {
   playUI(); sleepUI(); eqUI(); echoUI(); deskSong(); sideUI(); drawSeek(); retheme(); if (npOpen) fit(); else prime(); if (visOn() && !Vis.f) visGo();
 };
 const playUI = () => { const on = !audio.paused; document.querySelectorAll('button[data-a=toggle]').forEach(b => { b.innerHTML = ico(on ? 'pause' : 'play', 1); b.setAttribute('aria-label', T(on ? 'Pause' : 'Play')); }); if (on && npOpen) wave(); if (deskOpen) stir(); heroUI(); };
-const sleepUI = () => { setTimeout(echoUI, 0); const b = $('[data-a=sleep]'); b.setAttribute('aria-pressed', !!sleep); b.lastChild.textContent = !sleep ? T('Sleep') : sleep.end ? T('At end') : T('{0} min', Math.max(1, Math.ceil((sleep.at - Date.now()) / 60000))); };
+const sleepUI = () => { setTimeout(echoUI, 0); radSleepUI(); const b = $('[data-a=sleep]'); b.setAttribute('aria-pressed', !!sleep); b.lastChild.textContent = !sleep ? T('Sleep') : sleep.end ? T('At end') : T('{0} min', Math.max(1, Math.ceil((sleep.at - Date.now()) / 60000))); };
 const G = { y: 0, x: 0, c: null, m: null };        // y: how far down the pane is, x: sideways swipe, c: cover's place, m: mini player's place
 const fit = () => { whoFit();
   const a = $('#art'), sh = $('#sheet'), c = $('#cov').style; G.top = sh.offsetTop; const wide = matchMedia('(orientation:landscape) and (max-height:500px)').matches || matchMedia('(min-width:900px) and (min-height:520px)').matches; NP.n.classList.toggle('wide', wide);
@@ -2477,7 +2656,7 @@ const toast = (m, stay, part, act) => { m = T(m);
   clearTimeout(toastT); if (!stay) toastT = setTimeout(() => { d.classList.add('out'); setTimeout(() => d.remove(), calm.matches ? 0 : 280); }, act ? 9000 : 3600);
 };
 const pop = (title, html, bind) => { title = title[0] === '\u2060' ? title.slice(1) : T(title); html = loc(html); const v = $('#veil'), p = $('#pop'); if (!v.classList.contains('open')) back = document.activeElement; onClose = null; p.style.cssText = ''; p.setAttribute('aria-label', title); p.innerHTML = `<div class="ph"><h2>${esc(title)}</h2><button class="ib" data-a="shut" aria-label="${T('Close')}">${ico('x')}</button></div><div class="pb">${html}</div>`; v.classList.add('open'); inertBg(true); p.focus({ preventScroll: true }); bind?.(p); };
-const inertBg = on => { document.body.classList.toggle('back', on); if (!on) visGo(); $('#main').inert = $('#dock').inert = $('#side').inert = on || npOpen || deskOpen; $('#np').inert = on || deskOpen || !npOpen; };
+const inertBg = on => { document.body.classList.toggle('back', on); if (!on) visGo(); $('#main').inert = $('#dock').inert = $('#side').inert = on || npOpen || deskOpen || radOpen; $('#np').inert = on || deskOpen || !npOpen; $('#rp').inert = on || !radOpen; };
 let popT; const shut = () => { const f = onClose; onClose = null; $('#veil').classList.remove('open'); clearTimeout(popT); popT = setTimeout(() => { if (!$('#veil').classList.contains('open')) $('#pop').innerHTML = ''; }, 600); inertBg(false); if (back?.isConnected) back.focus({ preventScroll: true }); f?.(); };
 {
   const vv = window.visualViewport, v = $('#veil');
@@ -2493,7 +2672,7 @@ let popT; const shut = () => { const f = onClose; onClose = null; $('#veil').cla
   p.addEventListener('pointerup', end); p.addEventListener('pointercancel', end);
 }
 $('#veil').addEventListener('click', e => e.target.id === 'veil' && shut());
-addEventListener('keydown', e => { if (e.key === 'Escape') $('#veil').classList.contains('open') ? shut() : deskOpen ? showDesk(false) : npOpen ? showNP(false) : pageBack(); else if ((e.metaKey || e.ctrlKey) && /^Arrow(Left|Right)$/.test(e.key) && !e.target.closest('input')) { e.preventDefault(); e.key === 'ArrowRight' ? next() : prev(); } else if ((e.metaKey || e.ctrlKey) && e.key === 'f' && songs.size) { e.preventDefault(); if (P.tab !== 'songs' || pages.length) A.tab({ dataset: { t: 'songs' } }); $('#q').focus(); } else if (e.key === ' ' && !e.target.closest('input,button')) { e.preventDefault(); toggle(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') $('#veil').classList.contains('open') ? shut() : radOpen ? radShow(false) : deskOpen ? showDesk(false) : npOpen ? showNP(false) : pageBack(); else if ((e.metaKey || e.ctrlKey) && /^Arrow(Left|Right)$/.test(e.key) && !e.target.closest('input')) { e.preventDefault(); if (!RS) e.key === 'ArrowRight' ? next() : prev(); } else if ((e.metaKey || e.ctrlKey) && e.key === 'f' && P.tab === 'radio') { e.preventDefault(); $('#rq').focus(); } else if ((e.metaKey || e.ctrlKey) && e.key === 'f' && songs.size) { e.preventDefault(); if (P.tab !== 'songs' || pages.length) A.tab({ dataset: { t: 'songs' } }); $('#q').focus(); } else if (e.key === ' ' && !e.target.closest('input,button')) { e.preventDefault(); RS ? A.rtoggle() : toggle(); } });
 const opts = list => list.filter(Boolean).map(([i, t, a, r]) => `<button class="opt" data-a="${a}">${ico(i)}${esc(T(t))}${r ? `<span class="r">${esc(T(r))}</span>` : ''}</button>`).join('');
 const ask = (title, text, yes, fn) => pop(title, `<p style="margin:0 8px 14px">${esc(T(text))}</p><div class="btns"><button class="pill soft" data-a="shut">Cancel</button><button class="pill solid" id="yes">${esc(T(yes))}</button></div>`, p => p.querySelector('#yes').onclick = () => { shut(); fn(); });
 const sortable = (box, moved) => box.querySelectorAll('.grip').forEach(g => {
@@ -2777,7 +2956,7 @@ const queueSheet = () => pop('Up next', '<div id="ql"></div>', p => {
     sortable(b, (f, t) => { const o = P.qi + 1; P.queue.splice(o + t, 0, P.queue.splice(o + f, 1)[0]); warm(); save(); draw(); });
   }; draw();
 });
-const sleepSheet = () => pop('Sleep timer', opts([...[10, 20, 30, 45, 60].map(m => ['moon', T('{0} minutes', m), 'sl' + m]), ['note', 'End of this song', 'slend'], sleep && ['x', 'Turn off', 'sloff']]), p => p.querySelectorAll('.opt').forEach(b => { const k = b.dataset.a.slice(2); b.dataset.a = 'none'; b.onclick = () => { sleep = k === 'off' ? null : k === 'end' ? { end: true } : { at: Date.now() + k * 60000 }; sleepUI(); shut(); toast(!sleep ? 'Sleep timer off' : sleep.end ? 'Stopping after this song' : T('Stopping in {0} minutes', k)); }; }));
+const sleepSheet = () => pop('Sleep timer', opts([...[10, 20, 30, 45, 60].map(m => ['moon', T('{0} minutes', m), 'sl' + m]), !RS && ['note', 'End of this song', 'slend'], sleep && ['x', 'Turn off', 'sloff']]), p => p.querySelectorAll('.opt').forEach(b => { const k = b.dataset.a.slice(2); b.dataset.a = 'none'; b.onclick = () => { sleep = k === 'off' ? null : k === 'end' ? { end: true } : { at: Date.now() + k * 60000 }; sleepUI(); shut(); toast(!sleep ? 'Sleep timer off' : sleep.end ? 'Stopping after this song' : T('Stopping in {0} minutes', k)); }; }));
 /* Speakers and volume. iPhones keep volume to the side buttons: a web app can neither read nor change it. */
 const canVol = (() => { const t = document.createElement('audio'); t.volume = .5; return Math.abs(t.volume - .5) < .01; })();
 const canPick = () => typeof audio.webkitShowPlaybackTargetPicker === 'function' ? 'airplay' : navigator.mediaDevices?.selectAudioOutput && audio.setSinkId ? 'sink' : '';
@@ -2949,7 +3128,7 @@ const sb = async (path, o = {}) => {
 };
 const took = j => { Object.assign(ACC, { at: j.access_token, rt: j.refresh_token, exp: Date.now() + (j.expires_in || 3600) * 1000 }); if (j.user) { ACC.uid = j.user.id; ACC.email = j.user.email || ACC.email; } };
 const token2 = async () => { if (ACC.exp - Date.now() > 90000) return; try { took(await sb('/auth/v1/token?grant_type=refresh_token', { b: { refresh_token: ACC.rt } })); await saveAcc(); } catch (e) { if (e.status === 400 || e.status === 401 || e.status === 403) throw new Error('signin'); throw e; } };
-const songKey = s => s.size + '|' + (s.file || s.title).normalize('NFC').toLowerCase(), SYNCF = ['title', 'artist', 'album', 'albumArtist', 'composer', 'lyricist', 'genre', 'year', 'track', 'disc', 'wiki'], SYNCC = ['lang', 'layout', 'look', 'tint', 'glass', 'font', 'intro', 'autoTidy', 'h24', 'face', 'vis', 'eqp', 'noAuto'];
+const songKey = s => s.size + '|' + (s.file || s.title).normalize('NFC').toLowerCase(), SYNCF = ['title', 'artist', 'album', 'albumArtist', 'composer', 'lyricist', 'genre', 'year', 'track', 'disc', 'wiki'], SYNCC = ['radioFav', 'radioLang', 'lang', 'layout', 'look', 'tint', 'glass', 'font', 'intro', 'autoTidy', 'h24', 'face', 'vis', 'eqp', 'noAuto'];
 const picOf = async id => { const a = arts.get(id); if (!a) return ''; ACC.pics ??= {}; if (ACC.pics[id]) return ACC.pics[id]; const i = await loadImg(a.mid || a.thumb || a.full), c = canvasOf(200); c.getContext('2d').drawImage(i, 0, 0, 200, 200); return ACC.pics[id] = c.toDataURL('image/jpeg', .82); };
 const artOf = async d => { for (const id in ACC.pics || {}) if (ACC.pics[id] === d && arts.has(id)) return id; if (!/^data:image\/jpeg;base64,/.test(d)) return; const i = await loadImg(new Blob([fromB64(d.split(',')[1])], { type: 'image/jpeg' })), c = canvasOf(480); c.getContext('2d').drawImage(i, 0, 0, 480, 480); const id = await saveArt(c); (ACC.pics ??= {})[id] = d; return id; };
 // Everything worth syncing, as small labeled pieces. Each piece carries the time it last changed, and the newest wins.
@@ -3021,7 +3200,7 @@ const delAcc = () => ask('Delete your account?', 'This erases your email address
 const accHTML = () => !SIGNIN ? '' : !ACC?.key ? `<div class="acc"><p><b>Sync your profile</b><br>Playlists, favorites and settings on all your devices. Isai works fine without it.</p>${opts([['me', 'Sign in', 'signin']])}</div>` : `<div class="acc">${opts([['me', raw(ACC.email), 'account', ACC.out ? 'Sign in again' : syncErr ? 'Not synced' : 'Synced']])}</div>`;
 const accUI = () => { const e = $('#pop .acc'); if (e && $('#pop .mec')) e.outerHTML = loc(accHTML()); };
 const accSheet = () => pop('Your profile', `<p style="margin:0 8px 12px" data-raw>${esc(ACC.email)}<br><span class="sub">${esc(ACC.out ? T('Sign in again to keep syncing') : syncedAt ? T('Synced at {0}', new Date(syncedAt).toLocaleTimeString(LOC(), { hour: 'numeric', minute: '2-digit' })) : T('Syncs by itself when you’re online'))}</span></p>${opts([ACC.out ? ['me', 'Sign in', 'signin'] : ['rep', 'Sync now', 'syncnow'], ['me', 'Show my recovery key', 'showkey'], ['back', 'Sign out', 'signout'], ['x', 'Delete my account', 'delacc']])}`);
-const privacySheet = () => pop('Privacy', `<div class="nw"><p><b>Your music is your business.</b></p><p>Isai works without an account. Your songs never leave your devices unless you send them.</p>${SIGNIN ? '<p>If you sign in: your playlists, favorites and settings are locked on your device before they sync. We can see your email address and when you synced, but not what you listen to.</p>' : ''}<p>If you turn on album lookups, the album’s name goes to Wikipedia, and to MusicBrainz and the Cover Art Archive when you look for covers.</p><p>If you turn on artist pictures or look for one, artist names go to Wikipedia and Wikimedia Commons.</p><p>Online mode plays from Spotify and YouTube Music, which follow their own rules.</p><p>No ads. No tracking. No selling data.</p>${SIGNIN ? '<p>Delete your account anytime, and your profile goes with it.</p>' : ''}</div><div class="btns"><button class="pill solid" data-a="shut">Done</button></div>`);
+const privacySheet = () => pop('Privacy', `<div class="nw"><p><b>Your music is your business.</b></p><p>Isai works without an account. Your songs never leave your devices unless you send them.</p>${SIGNIN ? '<p>If you sign in: your playlists, favorites and settings are locked on your device before they sync. We can see your email address and when you synced, but not what you listen to.</p>' : ''}<p>If you turn on album lookups, the album’s name goes to Wikipedia, and to MusicBrainz and the Cover Art Archive when you look for covers.</p><p>If you turn on artist pictures or look for one, artist names go to Wikipedia and Wikimedia Commons.</p><p>Radio plays straight from each station, so a station can see that you’re connected. What you search for, and the language when you ask for more stations, goes to Radio Browser. Nothing is sent until you play or search.</p><p>Online mode plays from Spotify and YouTube Music, which follow their own rules.</p><p>No ads. No tracking. No selling data.</p>${SIGNIN ? '<p>Delete your account anytime, and your profile goes with it.</p>' : ''}</div><div class="btns"><button class="pill solid" data-a="shut">Done</button></div>`);
 const startAcc = async () => { if (!SIGNIN) return; ACC = (await get('kv', 'account'))?.v || null; if (!ACC?.key) { ACC = null; return; } if (ACC.out) return; setTimeout(() => sync(), 4000); document.addEventListener('visibilitychange', () => { if (document.hidden ? dirty : Date.now() - syncedAt > 3e5) sync(); }); addEventListener('online', () => sync()); };
 const meFace = (size = 'm') => { const u = CFG.pic && arts.has(CFG.pic) && url(CFG.pic, size), n = CFG.name || ''; return `<span class="face" style="--h:${CFG.picH ?? 25}">${u ? `<img alt="" src="${u}" data-m="${CFG.pic}" decoding="async">` : n ? `<i>${esc(initials(n))}</i>` : ico('me')}</span>`; };
 const moreUI = () => { const b = $('#morb'), me = P.tab === 'home' && !pages.length, h = me ? meFace() : ico('gear'); if (b._h !== h) { b._h = h; b.innerHTML = h; b.classList.toggle('pf', me); } b.setAttribute('aria-label', T(me ? 'Your profile and settings' : 'Settings')); };
@@ -3274,13 +3453,15 @@ const A = {
   hgen(b) { genre = hgen[b.dataset.i].name; P.tab = 'songs'; pages = []; $('#main').scrollTop = 0; render(); save(); }, dnext() { dealNext(); }, dplay() { playFrom([...disc.slice(discAt), ...disc.slice(0, discAt)], 0, false); }, noname() { CFG.asked = true; saveCFG(); $('#ask')?.remove(); },
   none() {}, shut, more, font: fontSheet, eq: eqSheet, speakers: outputSheet, output: outputSheet, genre(b) { genre = b.dataset.g; limit = 150; songsView(); },
   desk() { shut(); showDesk(true); }, undesk() { showDesk(false); }, turn() { const w = $('#dk').classList.contains('wide'), nat = innerWidth > innerHeight; manual = w ? (nat ? 90 : 0) : (nat ? 0 : 90); deskFit(); visGo(); },
+  rlang(b) { radLang = CFG.radioLang = b.dataset.l; saveCFG(); $('#rq').value = ''; radAsk = null; radioView(); }, rplay(b) { radPlay(radSeen.get(b.dataset.i)); }, rfav(b) { radFav(radSeen.get(b.dataset.i)); }, rheart() { radFav(RS); }, rmore() { moreRadio(); }, rretry() { radSearch($('#rq').value, true); },
+  rtoggle() { if (RS) radS === 'on' || radS === 'wait' ? radPause() : radAgain(); }, ropen() { radShow(true); }, rshut() { radShow(false); }, rclose() { radStop(); $('nav [aria-current]')?.focus({ preventScroll: true }); }, rsleep() { sleepSheet(); },
   face() { CFG.face = FACES[(FACES.indexOf(CFG.face) + 1) % 3]; saveCFG(); face(); deskBar(); },
   vis() { CFG.vis = !CFG.vis; saveCFG(); visUI(); toast(CFG.vis ? sceneOf(cur()) : 'Album cover'); }, mscene() { scenePick(target[0]); }, sleep: sleepSheet, queue: queueSheet, toggle, prev, help: installHelp, next: () => next(),
   add: addSheet,
   demo: alone(async () => { for (let i = 0; i < DEMO.length; i++) { toast(T('Making sample {0} of {1}', i + 1, DEMO.length), true, (i + 1) / DEMO.length); await new Promise(r => setTimeout(r, 20)); const [title, artist, album, seed, motif, root] = DEMO[i]; try { await addSong(title + '.wav', synth(root, i), 'audio/wav', { title, artist, album, seed, motif, track: i + 1 }); } catch (e) { console.warn(e); } } render(); toast('Sample songs added'); }),
   tidyall() { tidySheet(); }, mtidy() { tidySheet(target); },
   undemo() { shut(); remove([...songs.values()].filter(s => s.demo).map(s => s.id)); },
-  tab(b) { if (WIDE.matches && b.dataset.t !== 'songs') $('#q').value = ''; if (P.tab === b.dataset.t && pages.length) { pages.length = 1; return pageBack(); } if (P.tab === b.dataset.t) return $('#main').scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' }); P.tab = b.dataset.t; pages = []; editing = false; limit = 150; $('#main').scrollTop = 0; render(); save(); if (!calm.matches) if (P.tab === 'home') riseHome(); else for (const [i, q] of ['#tools', '#gen', '#deck', '#grid', '#info', '#list', '#empty'].entries()) $(q).animate?.([{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], { duration: 380, delay: i * 22, easing: 'cubic-bezier(.2,.9,.3,1)', fill: 'backwards' }); },
+  tab(b) { if (WIDE.matches && b.dataset.t !== 'songs') $('#q').value = ''; if (P.tab === b.dataset.t && pages.length) { pages.length = 1; return pageBack(); } if (P.tab === b.dataset.t) return $('#main').scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' }); P.tab = b.dataset.t; pages = []; editing = false; limit = 150; $('#main').scrollTop = 0; render(); save(); if (!calm.matches) if (P.tab === 'home') riseHome(); else for (const [i, q] of ['#tools', '#gen', '#deck', '#grid', '#info', '#list', '#empty', '#rlang', '#rmine', '#rlist'].entries()) $(q).animate?.([{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], { duration: 380, delay: i * 22, easing: 'cubic-bezier(.2,.9,.3,1)', fill: 'backwards' }); },
   row(b) { usedList(); const i = +b.closest('.row').dataset.i; shown[i] === cur()?.id && P.queue.length ? showNP(true) : playFrom(shown, i); },
   menu(b) { songMenu(b.closest('.row').dataset.id); },
   async drop(b) { const l = lists.get(centred.own); l.ids = l.ids.filter(i => i !== b.closest('.row').dataset.id); await put('lists', l); render(l.id); },
@@ -3330,7 +3511,7 @@ addEventListener('drop', async e => { e.preventDefault(); document.body.classLis
     const ab = await get('kv', 'about'); if (ab) { ABOUT.all = ab.all || {}; ABOUT.no = ab.no || {}; } const k = await get('kv', 'player'); if (k) { delete k.id; const id = k.queue[k.qi]; Object.assign(P, k); P.queue = k.queue.filter(i => songs.has(i)); P.base = k.base.filter(i => songs.has(i)); P.qi = Math.max(0, P.queue.indexOf(id)); }
   } catch (e) { console.warn(e); }
   if (canVol && CFG.vol != null) audio.volume = CFG.vol; if (canVol) $('#svol').value = audio.volume;
-  const spot0 = location.hash.slice(1); P.tab = ['albums', 'songs', 'lists'].includes(spot0) ? spot0 : 'home'; CFG.opens = (CFG.opens || 0) + 1; saveCFG();
+  const spot0 = location.hash.slice(1); P.tab = ['albums', 'songs', 'lists', 'radio'].includes(spot0) ? spot0 : 'home'; CFG.opens = (CFG.opens || 0) + 1; saveCFG();
   const back2 = await spReturn(); collect(); setLang(CFG.lang); useFont(); useGlass(); visUI(); render(); setTimeout(catchUp, 4000); if (cur()) { warm(); media(); } document.fonts?.load('800 40px Bricolage').catch(() => {}).then(() => { if (P.tab === 'home') greetUI(); if (back2) $('#intro').style.display = 'none'; else hello(); });
   if (isIOS && !installed && !framed) { const n = $('#install'); n.hidden = false; n.innerHTML = '<b>Add Isai to your Home Screen first.</b> Songs you add here in Safari won’t show up in the installed app. <button data-a="help" style="text-decoration:underline;font-weight:600;min-height:44px">Show me how</button>'; }
   if ('serviceWorker' in navigator && !framed) navigator.serviceWorker.register('sw.js').catch(() => {});
