@@ -2,6 +2,19 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.11 - 2027-01-02
+
+Fixes for updating, covers and Google Images.
+
+### Better
+
+- **Google Images** now opens with words that find the right cover, like "Bombay movie album art".
+
+### Fixed
+
+- **Update** and **Later** work on Home again.
+- **Covers that went missing.** Safari could lose the small copy of a cover and show a question mark. Isai now makes it again from the large one.
+
 ## 15.4.0-beta.10 - 2027-01-02
 
 A better way through your albums, and a short tour for new people.

@@ -2,7 +2,7 @@
 <html lang="en" data-look="light">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KAG47zjFSjysi/97K0UzWQ1i2N9/wrhjnniruvKTGAs='; style-src 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: https://*.wikimedia.org https://*.scdn.co https://*.spotifycdn.com https://i.ytimg.com https://coverartarchive.org https://archive.org https://*.archive.org; media-src 'self' blob: data: https:; connect-src 'self' blob: data: https://en.wikipedia.org https://www.wikidata.org https://*.wikimedia.org https://musicbrainz.org https://coverartarchive.org https://archive.org https://*.archive.org https://open.spotify.com https://accounts.spotify.com https://api.spotify.com https://www.youtube.com https://*.api.radio-browser.info https://api.kexp.org https://tracklist-api.kcrw.com; frame-src https://open.spotify.com https://www.youtube.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QsUCSbfpUko5vOBEK7c/xqqTAl1iUqIB39FUa0Y9qqo='; style-src 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: https://*.wikimedia.org https://*.scdn.co https://*.spotifycdn.com https://i.ytimg.com https://coverartarchive.org https://archive.org https://*.archive.org; media-src 'self' blob: data: https:; connect-src 'self' blob: data: https://en.wikipedia.org https://www.wikidata.org https://*.wikimedia.org https://musicbrainz.org https://coverartarchive.org https://archive.org https://*.archive.org https://open.spotify.com https://accounts.spotify.com https://api.spotify.com https://www.youtube.com https://*.api.radio-browser.info https://api.kexp.org https://tracklist-api.kcrw.com; frame-src https://open.spotify.com https://www.youtube.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="A private, offline music player with live radio, for iPhone, Mac and PC.">
 <meta property="og:type" content="website">
@@ -480,7 +480,7 @@ nav{grid-template-columns:repeat(5,1fr)}.blob{width:calc((100% - 10px)/5)}nav bu
 .trb{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}.trb [data-a=tskip]{min-height:44px;min-width:56px;padding:0 6px;margin-inline-start:-6px;font-size:16px;font-weight:600;text-align:start}.trp{display:flex;gap:6px}.trp i{width:7px;height:7px;border-radius:4px;background:var(--ink);opacity:.24}.trp .on{width:20px;opacity:1}
 #tour.on .trr{opacity:1;transition:opacity .3s}#tour.on .trh{visibility:visible}#tour.on .trc{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition:opacity .25s,transform .45s cubic-bezier(.25,1.3,.45,1)}
 @media (max-width:359px){.trp{display:none}}@media (max-height:640px){.trc{padding:14px 16px 8px}.trc h2{font-size:19px}.trc p{font-size:15px;margin-top:2px}.trb{margin-top:6px}.trc .lgs{margin-top:8px}}
-@media (prefers-reduced-motion:reduce){#tour *,#tour.bye{transition:none!important;animation:none!important}}</style>
+@media (prefers-reduced-motion:reduce){#tour *,#tour.bye{transition:none!important;animation:none!important}}.nomini #dock .upd{pointer-events:auto}.nomini #dock:has(.upd) #mini{display:none}</style>
 <section id="desk" aria-label="Desk mode" inert><div id="dk"><canvas id="dv" aria-hidden="true"></canvas><div class="dtp"><button class="ib glass" data-a="undesk" aria-label="Close desk mode"><svg class="i"><use href="#x"/></svg></button><button class="ib glass" data-a="turn" aria-label="Turn sideways or upright"><svg class="i"><use href="#turn"/></svg></button><button class="ib glass" data-a="face" aria-label="Change clock"><svg class="i"><use href="#face"/></svg></button></div>
 <div class="ck" role="timer" aria-live="off"></div>
 <div class="ds"><img id="dart" alt=""><div class="dsr"><div><h2 class="cut"></h2><p class="sub cut"></p></div><button class="ib" data-a="npfav" aria-label="Favorite"></button></div><div class="dbar"><i></i><input type="range" min="0" max="1000" value="0" aria-label="Position in song"></div><div class="dct"><button class="ib" data-a="prev" aria-label="Previous song"><svg class="i f"><use href="#prev"/></svg></button><button class="ib" data-a="toggle"></button><button class="ib" data-a="next" aria-label="Next song"><svg class="i f"><use href="#next"/></svg></button></div></div>
@@ -1248,7 +1248,7 @@ const loc = h => D ? h.replace(/(<[^>]*>)([^<>]+)(?=<|$)/g, (m, tag, x) => { if 
 const raw = t => '\u2060' + t;           // a library name used as a title: keep it as it is
 const framed = window.top !== window;
 const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-const VERSION = '15.4.0-beta.10', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+const VERSION = '15.4.0-beta.11', inApp = navigator.standalone === true, screenTall = () => innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
 document.documentElement.style.setProperty('--air', inApp ? '10px' : '0px');
 // If the page is still short a moment after opening, ask for the full height in plain pixels too.
 const fill = () => { if (inApp) document.documentElement.style.minHeight = innerHeight > innerWidth && screenTall() - innerHeight > 1 ? screenTall() + 'px' : document.documentElement.style.minHeight && innerHeight > innerWidth ? screenTall() + 'px' : ''; };
@@ -1464,12 +1464,27 @@ const saveArt = async canvas => {
 };
 const loadImg = blob => new Promise((res, rej) => { const i = new Image(), u = URL.createObjectURL(blob); i.onload = () => { res(i); setTimeout(() => URL.revokeObjectURL(u), 1000); }; i.onerror = () => { URL.revokeObjectURL(u); rej(new Error('That picture could not be opened')); }; i.src = u; });
 // Older covers get their middle size and full set of colors a few at a time, while nothing else is going on.
+// Safari can lose a picture that was read from the database and saved there again. So save only fresh copies, and if one still won't open, make it again from a size that does.
+const loose = async b => { if (!b) return null; try { const c = new Blob([await b.arrayBuffer()], { type: 'image/jpeg' }); return c.size ? c : null; } catch { return null; } };
+const newArt = (id, o) => { const old = new Map(['f', 'm', 't'].map(k => [artURL.get(id + k), k]).filter(x => x[0])); arts.set(id, o); for (const [, k] of old) artURL.delete(id + k); const use = new Map([...old].map(([u, k]) => [u, url(id, k === 't' ? false : k === 'm' ? 'm' : true)]));
+  document.querySelectorAll('img').forEach(i => { const u = use.get(i.getAttribute('src')); if (u) i.src = u; }); for (const u of old.keys()) setTimeout(() => URL.revokeObjectURL(u), 3000); };
+const NOPIC = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#8b8b95" d="M0 0h48v48H0z"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 32V16l13-3v16"/><circle cx="16" cy="32" r="3"/><circle cx="29" cy="29" r="3"/></g></svg>');
+const mending = new Map(), mendArt = id => { if (!mending.has(id)) mending.set(id, (async () => {
+  const a = arts.get(id); if (!a) return false; let db = null; try { db = await get('arts', id); } catch {} const o = { id, pal: a.pal }, SZ = { full: [900, .88], mid: [420, .84], thumb: [180, .85] };
+  let best = null; for (const k of ['full', 'mid', 'thumb']) for (const b of [a[k], db?.[k]]) { if (o[k]) break; const c = await loose(b); if (!c) continue; try { const i = await loadImg(c); best ||= i; o[k] = c; } catch {} }
+  if (!best || arts.get(id) !== a) return false; for (const k in SZ) if (!o[k]) { const c = canvasOf(SZ[k][0]), g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(best, 0, 0, c.width, c.width); o[k] = await jpeg(c, SZ[k][1]); }
+  newArt(id, o); await put('arts', o).catch(() => {}); return true;
+})().catch(() => false)); return mending.get(id); };
+document.addEventListener('error', e => {
+  const i = e.target; if (i?.tagName !== 'IMG') return; const u = i.getAttribute('src') || ''; if (!u.startsWith('blob:')) return; let id = ''; for (const [k, v] of artURL) if (v === u) { id = k.slice(0, -1); break; } if (!id) return;
+  mendArt(id).then(ok => { if (i.getAttribute('src') === u) { if (!ok || !(i.src = url(id, i.dataset.m ? 'm' : i.clientWidth > 90)) || i.getAttribute('src') === u) i.src = NOPIC; } });
+}, true);
 const midQ = new Set(); let midOn = false;
 const needMid = id => { if (midQ.has(id)) return; midQ.add(id); if (!midOn) { midOn = true; setTimeout(makeMids, 300); } };
 const makeMids = async () => {
   let n = 0; for (const id of midQ) {
     midQ.delete(id); const a = arts.get(id); if (!a || (a.mid && a.pal?.v === 2)) continue; while (npMoving || glideF) await new Promise(r => setTimeout(r, 200));
-    try { const i = await loadImg(a.full), c = canvasOf(420), g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(i, 0, 0, 420, 420); a.mid ||= await jpeg(c, .84); a.pal = palette(c); await put('arts', a); n++; } catch {}
+    try { const i = await loadImg(a.full), c = canvasOf(420), g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(i, 0, 0, 420, 420); const o = { id, pal: palette(c), full: await loose(a.full), mid: await loose(a.mid) || await jpeg(c, .84), thumb: await loose(a.thumb) }; if (!o.thumb) { const t = canvasOf(180); t.getContext('2d').drawImage(i, 0, 0, 180, 180); o.thumb = await jpeg(t, .85); } if (!o.full || arts.get(id) !== a) continue; newArt(id, o); await put('arts', o); n++; } catch {}
     await new Promise(r => setTimeout(r, 30));
   }
   midOn = false; if (n) { document.querySelectorAll('img[data-m]').forEach(i => { const u = url(i.dataset.m, 'm'); if (u && i.src !== u) i.src = u; }); themed = ''; retheme(); }
@@ -3893,11 +3908,20 @@ const aboutUI = c => {
 const aboutSheet = c => { const w = wikiOf(c.ids), a = ABOUT.all[w]; if (!a) return; pop(raw(c.name), `<p style="margin:0 8px 12px;line-height:1.5;user-select:text;-webkit-user-select:text" data-raw>${esc(noGaps(a.text))}</p><p class="srcl" data-raw>${T('From {0}. Text is shared under CC BY-SA 4.0.', `<a href="${wikiLink(w)}" target="_blank" rel="noopener noreferrer">${esc(T('“{0}” on Wikipedia', w))}</a>`)}</p><div class="btns"><button class="pill soft" id="rm">Remove summary</button><button class="pill solid" data-a="shut">Done</button></div>`, p => p.querySelector('#rm').onclick = async () => { for (const i of c.ids) { const s = songs.get(i); s.wiki = '-'; s.ed = Date.now(); await put('songs', s); } if (![...songs.values()].some(s => s.wiki === w)) delete ABOUT.all[w]; saveAbout(); shut(); detail2(); }); };
 /* covers from the Cover Art Archive, a library run by MusicBrainz and the Internet Archive */
 const mbWords = name => { const w = bareW(name).split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean), one = w.join(''), near = z => z.length > 4 ? z + '~' : z, q = [`release:"${w.join(' ')}"`]; if (!w.length) return ''; if (w.length > 1) { q.push(`release:(${w.slice(0, 6).map(near).join(' AND ')})`); if (one.length < 24) q.push('release:' + near(one)); } else if (one.length > 5) q.push('release:' + near(one)); return q.join(' OR ').toLowerCase().replace(/ or /g, ' OR ').replace(/ and /g, ' AND '); };
+const INDIC = /[\u0900-\u0D7F]/, fromFilm = l => {                 // is this album a movie's?
+  const all = k => l.flatMap(x => split(x[k])), g = all('genre').join('|'), w = ABOUT.all[wikiOf(l.map(x => x.id))]?.text || ''; if (/carnatic|devotional|hindustani/i.test(g)) return false;
+  return /\b(film|movie|soundtrack|score|gaana|kollywood|bollywood|tollywood|tamil|telugu|malayalam|kannada|hindi)\b/i.test(g) || /\b(film|movie)\b/i.test(w.slice(0, 300)) || l.some(x => INDIC.test(x.album + x.title + x.artist) || /motion picture|soundtrack/i.test(x.album)) || [...all('composer'), ...all('artist'), ...all('albumArtist')].some(n => bioOf(n));
+};
+const coverWords = s => {
+  const clean = t => deJunk(t).replace(/[\[(][^\])]*(soundtrack|motion picture|score)[^\])]*[\])]|[-–:]?\s*\b(the )?(original )?(motion picture |movie |film )?(soundtrack|score)\b.*$/gi, '').replace(/\s+/g, ' ').trim(), by = split(s.albumArtist && !VAR.test(s.albumArtist) ? s.albumArtist : s.artist)[0] || '';
+  if (!s.album) return `${clean(s.title) || s.title} ${by} song album art`.replace(/\s+/g, ' '); const n = clean(s.album) || s.album, l = [...songs.values()].filter(x => x.album && albumKey(x) === albumKey(s));
+  return (fromFilm(l.length ? l : [s]) ? /\b(movie|film)$/i.test(n) ? n + ' album art' : n + ' movie album art' : `${n} ${by} album art`).replace(/\s+/g, ' ');
+};
 let mbAt = 0; const coversIn = async (z, b, s, use, again) => {
   if (!z.hidden) { z.hidden = true; b.setAttribute('aria-expanded', false); return; } if (CFG.wiki == null) return askWiki(again, again); const dz = $('#dz'); if (dz) dz.hidden = true; $('#pt')?.setAttribute('aria-expanded', false);
   z.hidden = false; b.setAttribute('aria-expanded', true); const name = deJunk(s.album || s.title), box = z;
   if (!box.firstChild) {
-    const word = `${name} ${s.year || ''} ${s.album ? 'album cover' : 'song cover'}`.replace(/\s+/g, ' ').trim();
+    const word = coverWords(s);
     box.innerHTML = `<div id="ozr"></div><div class="btns gim"><a class="pill soft" id="gim" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?udm=2&noiga=1&q=${encodeURIComponent(word)}">${ico('globe')}${T('Search Google Images')}</a>${navigator.clipboard?.read ? `<button class="pill soft" id="pas">${ico('plus')}${T('Paste picture')}</button>` : ''}</div><p class="sub gih">${T('Press and hold a picture there, tap Copy, close Google, then tap Paste picture. Only the album’s name is sent to Google.')}</p>`;
     const pas = box.querySelector('#pas'); if (pas) pas.onclick = async () => {
       let it; try { it = await navigator.clipboard.read(); } catch { return toast('Isai wasn’t allowed to paste. Save the picture and use Photo instead'); }
