@@ -2,6 +2,15 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.10 - 2027-01-02
+
+A better way through your albums, and a short tour for new people.
+
+### New
+
+- **Letter bar.** Slide the bar under the album covers. A bubble shows the letter and the covers jump to it. Flipping them by hand works as before, and the bar follows along.
+- **Show me around.** New people get a short tour of Isai, with a moving dot that shows what to tap and slide. You can play it any time from Settings.
+
 ## 15.4.0-beta.9 - 2027-01-02
 
 Calmer screens, and a tab bar you can play with.
