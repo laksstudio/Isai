@@ -7,6 +7,7 @@ A private, offline music player with live radio, for iPhone, Mac and PC.
 **[Open Isai](https://laksstudio.github.io/Isai/)**
 
 Isai means "music" in Tamil. Add your own songs, and they play anywhere, even with no signal. No account, no ads, no tracking.
+Supported languages include Tamil, Telugu, Malayalam and Kannada
 
 ![Isai on a phone: albums, the player and live radio](screens-phone.webp)
 
