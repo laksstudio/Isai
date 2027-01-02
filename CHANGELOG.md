@@ -2,6 +2,20 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.7 - 2027-01-01
+
+A few words about each artist.
+
+### New
+
+- **Artist bios.** Open an artist to read one line on what they're known for. Tap More for the rest. Bios of 98 singers, composers and lyricists come with Isai and work offline. They're in English for now.
+- **Bios for other artists.** Isai looks up facts on Wikipedia and Wikidata and puts them in its own words. It leaves the bio out when it isn't sure it has the right person.
+- **Hide a bio** from the artist's menu, or look one up there.
+
+### Better
+
+- **One switch for artists.** Artist pictures and bios share a switch in Settings. Only artist names are sent.
+
 ## 15.4.0-beta.6 - 2027-01-01
 
 The right lyricist for each song, and an easier way to add covers.

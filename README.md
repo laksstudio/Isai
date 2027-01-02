@@ -37,7 +37,7 @@ Your songs stay on your device unless you send them. Isai goes online only for t
 - **Updates:** checks this site for a new version
 - **Album lookups:** the album's name goes to Wikipedia, MusicBrainz and the Cover Art Archive
 - **Google Images:** the album's name goes to Google, only when you tap that button
-- **Artist pictures:** artist names go to Wikipedia and Wikimedia Commons
+- **Artist pictures and bios:** artist names go to Wikipedia, Wikidata and Wikimedia Commons
 - **Radio:** the station can see that you're connected and may be asked which song is on, and searches go to Radio Browser
 - **Online mode:** plays from Spotify and YouTube Music, which follow their own rules
 
