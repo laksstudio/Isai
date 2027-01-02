@@ -2,6 +2,21 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.8 - 2027-01-01
+
+Finding covers works better.
+
+### Better
+
+- **Find online keeps trying.** When the cover library is busy, Isai waits and asks again by itself.
+- **Spelling matters less.** Alai Payuthey now finds Alaipayuthey.
+- **Google Images is the next step** when the library doesn't have your album.
+
+### Fixed
+
+- **Google Images opens over Isai** on iPhone, not in the Google app.
+- **Checking new songs and editing an album:** the cover no longer slides under the boxes.
+
 ## 15.4.0-beta.7 - 2027-01-01
 
 A few words about each artist.
