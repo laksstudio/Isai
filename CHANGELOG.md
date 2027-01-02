@@ -2,6 +2,27 @@
 
 The newest version goes at the top. Isai reads this file: its first version number tells phones that an update is ready, and its words appear on the What's new page.
 
+## 15.4.0-beta.9 - 2027-01-02
+
+Calmer screens, and a tab bar you can play with.
+
+### New
+
+- **Slide the tab bubble.** Press it, slide it and let go. It stretches like a drop of glass and springs into place. Tapping still works.
+- **Go to album.** Tap the three dots on any song, or tap the album name in the player.
+
+### Better
+
+- **Album pages** show track numbers instead of the same cover on every line.
+- **Home** shows one player at a time. The small one comes back as you scroll down.
+- **The bottom of the screen** is calmer. Songs fade out behind the small player and the tab bar.
+- **Rows of buttons** fade at the edge, and messages stay clear of a page's title.
+
+### Fixed
+
+- **iPhone no longer asks about motion** when Isai opens. Light follows tilt asks only when you turn it on, and turns off when Isai closes.
+- **Empty brackets** are gone from album summaries.
+
 ## 15.4.0-beta.8 - 2027-01-01
 
 Finding covers works better.
